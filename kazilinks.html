@@ -306,6 +306,7 @@
 </section>
 
 <script src="data/jobs.js"></script>
+<script src="data/logos.js"></script>
 <script>
 (function () {
   const WA = 'https://wa.me/255757789319?text=';
@@ -375,7 +376,8 @@
       const secs = [].concat(j.sector || []).filter(k => SECTORS[k] && k !== 'gov');
       if (j.gov) secs.push('gov');
       if (!secs.length) secs.push('other');
-      return Object.assign({ id, secs, order: i }, j);
+      const logo = j.logo || (window.kaziLogo ? window.kaziLogo(j.org) : "");
+      return Object.assign({ id, secs, order: i }, j, logo ? { logo } : {});
     })
     .sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || day(b.posted) - day(a.posted) || a.order - b.order);
   const newest = all.slice().sort((a, b) => day(b.posted) - day(a.posted));

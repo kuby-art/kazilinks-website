@@ -783,3 +783,5 @@ button, input, select, textarea { font: inherit; letter-spacing: inherit; color:
   .jc-icons { gap: .35rem; }
   .jc-icons .btn-icon { width: 36px; height: 36px; }
 }
+
+.jc .org-mark { width: 48px; height: 48px; background: #fff; }
