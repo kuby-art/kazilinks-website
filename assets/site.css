@@ -699,6 +699,20 @@ button, input, select, textarea { font: inherit; letter-spacing: inherit; color:
 .panel h2 { max-width: 30ch; }
 @media (max-width: 1080px) { .menu-toggle { margin-left: auto; } .site-nav > .wrap > nav { display: contents; } }
 
+/* language switch (added by site.js) */
+.lang-toggle {
+  font: inherit; font-weight: 700; font-size: .85rem; color: var(--blue); background: #fff; cursor: pointer;
+  border: 1.5px solid var(--line); border-radius: 999px; padding: .45rem .9rem; white-space: nowrap;
+}
+.lang-toggle:hover { border-color: var(--blue); }
+.menu a { white-space: nowrap; }
+@media (min-width: 1081px) and (max-width: 1300px) {
+  .lang-sw .menu a { padding: .5rem .45rem; font-size: .86rem; }
+  .lang-sw .menu .btn { padding: .65rem .9rem; margin-left: .25rem; }
+}
+@media (min-width: 1081px) { .site-nav > .wrap > nav { margin-left: auto; } .site-nav > .wrap { justify-content: flex-start; } .lang-toggle { margin-left: -.5rem; } }
+@media (max-width: 1080px) { .lang-toggle { order: 1; margin-left: auto; } .menu-toggle { order: 2; margin-left: 0; } }
+
 /* plain text pages (privacy) */
 .prose { max-width: 72ch; }
 .prose h2 { font-size: 1.3rem; margin: 2.2rem 0 .5rem; }

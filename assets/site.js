@@ -42,3 +42,87 @@
     }
   });
 })();
+
+/* ── Language: English / Kiswahili ──
+   The page is written in English. Choosing Kiswahili loads assets/sw.js and
+   translates the page in place (also text the jobs list adds later).
+   The choice is remembered on this phone. A link with ?lang=sw opens in Kiswahili. */
+(function () {
+  var KEY = 'kazilinks-lang';
+  var me = document.currentScript || document.querySelector('script[src*="site.js"]');
+  var swSrc = me ? me.src.replace(/site\.js(\?.*)?$/, 'sw.js') : 'assets/sw.js';
+  var get = function () { try { return localStorage.getItem(KEY); } catch (e) { return null; } };
+  var set = function (v) { try { localStorage.setItem(KEY, v); } catch (e) {} };
+
+  var p = new URLSearchParams(location.search).get('lang');
+  if (p === 'sw' || p === 'en') set(p);
+  var lang = get() === 'sw' ? 'sw' : 'en';
+
+  // the switch, next to the menu button
+  var wrap = document.querySelector('.site-nav > .wrap');
+  if (wrap) {
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'lang-toggle';
+    b.lang = lang === 'sw' ? 'en' : 'sw';
+    b.textContent = lang === 'sw' ? 'English' : 'Kiswahili';
+    b.setAttribute('aria-label', lang === 'sw' ? 'Switch to English' : 'Badili lugha kuwa Kiswahili');
+    b.addEventListener('click', function () {
+      set(lang === 'sw' ? 'en' : 'sw');
+      var u = new URL(location.href); u.searchParams.delete('lang');
+      location.replace(u.href);
+    });
+    wrap.appendChild(b);
+  }
+  if (lang !== 'sw') return;
+
+  document.documentElement.lang = 'sw';
+  document.documentElement.classList.add('lang-sw');
+  var s = document.createElement('script');
+  s.src = swSrc;
+  s.onload = function () {
+    var SW = window.KAZI_SW; if (!SW) return;
+    var ATTRS = ['placeholder', 'aria-label', 'title', 'alt'];
+    var SKIP = { SCRIPT: 1, STYLE: 1, TEXTAREA: 1, NOSCRIPT: 1 };
+
+    function doText(n) {
+      var v = n.nodeValue, t = v.replace(/\s+/g, ' ').trim();
+      if (!t || !/[A-Za-z]/.test(t)) return;
+      var r = SW.text(t);
+      // keep a single space where the original had one, so words don't run into links
+      if (r && r !== t) n.nodeValue = (/^\s/.test(v) ? ' ' : '') + r + (/\s$/.test(v) ? ' ' : '');
+    }
+    function doEl(el) {
+      ATTRS.forEach(function (a) {
+        var v = el.getAttribute && el.getAttribute(a); if (!v) return;
+        var r = SW.text(v.trim()); if (r && r !== v) el.setAttribute(a, r);
+      });
+      if (el.tagName === 'A' && /wa\.me\//.test(el.getAttribute('href') || '')) {
+        try {
+          var u = new URL(el.href), msg = u.searchParams.get('text');
+          var r = msg && SW.wa(msg);
+          if (r && r !== msg) { u.searchParams.set('text', r); el.setAttribute('href', u.href); }
+        } catch (e) {}
+      }
+    }
+    function run(root) {
+      if (root.nodeType === 3) { if (!SKIP[root.parentNode && root.parentNode.nodeName]) doText(root); return; }
+      if (root.nodeType !== 1 || SKIP[root.nodeName]) return;
+      doEl(root);
+      root.querySelectorAll('*').forEach(function (el) { if (!SKIP[el.nodeName]) doEl(el); });
+      var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+        acceptNode: function (n) { return SKIP[n.parentNode.nodeName] ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; }
+      });
+      var list = [], n; while ((n = w.nextNode())) list.push(n);
+      list.forEach(doText);
+    }
+    run(document.body);
+    new MutationObserver(function (muts) {
+      muts.forEach(function (m) {
+        if (m.type === 'childList') m.addedNodes.forEach(run);
+        else if (m.type === 'characterData') doText(m.target);
+        else if (m.type === 'attributes') doEl(m.target);
+      });
+    }).observe(document.body, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['title', 'aria-label', 'placeholder'] });
+  };
+  document.head.appendChild(s);
+})();
