@@ -16,9 +16,7 @@
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -180,11 +178,10 @@
 <section class="sec cvcheck-sec" id="cv-check" aria-labelledby="cvcheck-title">
   <div class="wrap">
     <div class="cvcheck">
-      <div>
+      <div class="cvcheck-main">
         <p class="cvcheck-k">Free CV check</p>
         <h2 id="cvcheck-title">Send us your CV. We'll tell you the three things to fix first.</h2>
         <p>No payment, no obligation. You get short, honest notes on WhatsApp, and you decide if you want us to rewrite it.</p>
-      </div>
       <div class="cvcheck-act">
         <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20I%20would%20like%20a%20free%20CV%20check.%20I%20will%20send%20my%20CV%20here.">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="m9 14 2 2 4-4"/></svg>
@@ -193,6 +190,30 @@
         <small>Send it as PDF or Word. One free check per person.</small>
         <a class="cvcheck-order" href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20I%20want%20to%20order%20a%20new%20CV%20(TZS%2020%2C000)." target="_blank" rel="noopener">Skip the check and order a new CV, TZS 20,000</a>
       </div>
+      </div>
+
+      <!-- what a reply looks like: an illustration, not a real client's message -->
+      <figure class="cvcheck-chat">
+        <figcaption>Example of what you get back</figcaption>
+        <div class="chat">
+          <div class="chat-top">
+            <span class="chat-av"><img src="assets/kazilinks-icon-white.svg" alt=""></span>
+            <span><b>KaziLinks</b><small>CV check</small></span>
+          </div>
+          <div class="chat-body">
+            <div class="msg">
+              <p>Thanks, we've read your CV. Here are the 3 things to fix first:</p>
+              <ol>
+                <li>There's no profile at the top. An employer can't tell what job you want in the first 10 seconds.</li>
+                <li>Your work history lists duties, not results. Add one number or achievement for each job.</li>
+                <li>It's 4 pages. For this job, 2 pages are enough.</li>
+              </ol>
+              <p>You can fix these yourself, or reply YES and we'll rewrite it for TZS 20,000, ready in 2 days.</p>
+              <span class="msg-time">10:42</span>
+            </div>
+          </div>
+        </div>
+      </figure>
     </div>
   </div>
 </section>
