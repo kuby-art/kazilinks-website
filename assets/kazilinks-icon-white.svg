@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+<title>KaziLinks icon</title>
+<defs>
+  <clipPath id="kl-up"><rect x="0" y="0" width="512" height="256"/></clipPath>
+  <clipPath id="kl-lo"><rect x="0" y="256" width="512" height="256"/></clipPath>
+  <mask id="kl-sx" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+    <path d="M170 150V362" fill="none" stroke="#fff" stroke-width="162" stroke-linecap="round"/>
+    <path d="M170 150V362" fill="none" stroke="#000" stroke-width="46" stroke-linecap="round"/>
+  </mask>
+  <mask id="kl-cx" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+    <path d="M350 140L218 256L350 372" fill="none" stroke="#fff" stroke-width="154" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M350 140L218 256L350 372" fill="none" stroke="#000" stroke-width="38" stroke-linecap="round" stroke-linejoin="round"/>
+  </mask>
+  <mask id="kl-s" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+    <path d="M170 150V362" fill="none" stroke="#fff" stroke-width="138" stroke-linecap="round"/>
+    <path d="M170 150V362" fill="none" stroke="#000" stroke-width="70" stroke-linecap="round"/>
+    <g clip-path="url(#kl-lo)"><rect width="512" height="512" fill="#000" mask="url(#kl-cx)"/></g>
+  </mask>
+  <mask id="kl-c" maskUnits="userSpaceOnUse" x="0" y="0" width="512" height="512">
+    <path d="M350 140L218 256L350 372" fill="none" stroke="#fff" stroke-width="130" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M350 140L218 256L350 372" fill="none" stroke="#000" stroke-width="62" stroke-linecap="round" stroke-linejoin="round"/>
+    <g clip-path="url(#kl-up)"><rect width="512" height="512" fill="#000" mask="url(#kl-sx)"/></g>
+  </mask>
+</defs>
+<g id="kl-mark" transform=" translate(-2 0)"><rect width="512" height="512" fill="#fff" mask="url(#kl-s)"/><rect width="512" height="512" fill="#fff" mask="url(#kl-c)"/></g>
+</svg>

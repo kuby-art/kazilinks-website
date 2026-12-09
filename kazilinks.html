@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KaziLinks: Recent jobs, scholarships and CV help in Tanzania</title>
+<meta name="description" content="New jobs and scholarships in Tanzania and abroad, posted every day, plus CV, cover letter and application help from KaziLinks.">
+<link rel="icon" href="assets/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <div class="wrap">
+    <a href="kazilinks.html" class="brand" aria-label="KaziLinks home">
+      <img src="assets/kazilinks-icon.svg" alt="">
+      <span>Kazi<b>Links</b></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">
+      <svg class="bars" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      <span class="lbl">Menu</span>
+    </button>
+    <nav aria-label="Main">
+      <ul class="menu" id="menu">
+        <li><a href="kazilinks.html#recent-jobs">Recent jobs</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="global.html">Study &amp; work abroad</a></li>
+        <li><a href="process.html">How it works</a></li>
+        <li><a href="serve.html">Who we help</a></li>
+        <li><a href="stories.html">Stories</a></li>
+        <li><a href="getstarted.html" class="btn btn-primary">Get started</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ── HERO ── -->
+<section class="hero2" id="home">
+  <div class="hero-media" aria-hidden="true">
+    <video class="hero-video" muted loop playsinline preload="none" poster="assets/bg/hero-video-poster.jpg" data-src="assets/bg/hero-video.mp4"></video>
+  </div>
+  <script>
+  (function () {
+    // play the background video only on wider screens, without data saver or reduced motion
+    var v = document.querySelector('.hero-video');
+    var c = navigator.connection || {};
+    if (!v || window.innerWidth < 760 || c.saveData || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    v.src = v.dataset.src;
+    v.play && v.play().catch(function () {});
+  })();
+  </script>
+  <div class="wrap hero2-grid">
+    <div>
+      <h1>Step into your next job.<span class="l2">We'll get you ready for it.</span></h1>
+      <p class="hero2-sub">New jobs and scholarships in Tanzania and abroad, posted every morning. When one fits you, we write your CV, cover letter and application with you.</p>
+      <div class="hero2-actions">
+        <a href="#cv-check" class="btn btn-wa">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="m9 14 2 2 4-4"/></svg>
+          Get a free CV check
+        </a>
+        <a href="#recent-jobs" class="btn btn-ghost">See recent jobs</a>
+      </div>
+      <p class="hero2-order">Or skip the check: <a href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20I%20want%20to%20order%20a%20new%20CV%20(TZS%2020%2C000)." target="_blank" rel="noopener">order a new CV from TZS 20,000</a></p>
+      <p class="hero2-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+        Free to browse. We never charge you to apply for a job.
+      </p>
+      <p class="hero2-hire">Hiring? <a href="#contact">Post a vacancy</a></p>
+    </div>
+
+    <aside class="board" aria-labelledby="board-title">
+      <div class="board-head">
+        <h2 id="board-title">Posted this week</h2>
+        <span class="board-count" id="board-count"></span>
+      </div>
+      <ul class="board-list" id="board-list"></ul>
+      <div class="board-foot">
+        <a href="#recent-jobs">See all recent jobs</a>
+        <span id="board-updated"></span>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- ── RECENT JOBS ── -->
+<section class="sec alt" id="recent-jobs" aria-labelledby="jobs-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="jobs-title">Recent jobs and scholarships</h2>
+      <p>Updated every day. Open the official advert to apply, or send us the job and we'll get your CV ready for it.</p>
+    </div>
+
+    <div class="sectors" role="group" aria-label="Browse by sector" id="sectors"></div>
+
+    <form class="jobs-search" role="search" id="jobs-search" onsubmit="return false">
+      <label class="js-q">
+        <span class="sr">Search openings</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="job-q" placeholder="Job title, employer or field" autocomplete="off">
+      </label>
+      <label class="js-where">
+        <span class="sr">Region or country</span>
+        <select id="job-where"><option value="">All locations</option></select>
+      </label>
+    </form>
+
+    <div class="filters" role="group" aria-label="Filter openings" id="filters">
+      <button class="filter" type="button" data-f="all" aria-pressed="true">All</button>
+      <button class="filter" type="button" data-f="job" aria-pressed="false">Jobs in Tanzania</button>
+      <button class="filter" type="button" data-f="abroad" aria-pressed="false">Jobs abroad</button>
+      <button class="filter" type="button" data-f="scholarship" aria-pressed="false">Scholarships</button>
+      <button class="filter" type="button" data-f="internship" aria-pressed="false">Internships</button>
+      <button class="filter filter-saved" type="button" data-f="saved" aria-pressed="false" hidden>
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4h2c.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg>
+        Saved
+      </button>
+    </div>
+
+    <p class="gov-note" id="gov-note" hidden>
+      Government and council jobs are also listed on the official <a class="text-link" href="https://portal.ajira.go.tz/" target="_blank" rel="noopener">Ajira Portal</a>. You apply there with your own account. We can help you fill your profile and write your letter.
+    </p>
+
+    <div class="jobs-bar">
+      <p class="jobs-count" id="jobs-count" aria-live="polite"></p>
+      <div class="sort" role="group" aria-label="Sort openings" id="sort">
+        <button type="button" data-sort="new" aria-pressed="true">Newest</button>
+        <button type="button" data-sort="soon" aria-pressed="false">Closing soon</button>
+      </div>
+    </div>
+
+    <ul class="job-list" id="job-list"></ul>
+    <div class="jobs-more"><button class="btn btn-ghost" type="button" id="jobs-more" hidden>Show more openings</button></div>
+
+    <div class="regions" id="regions" hidden>
+      <h3>Browse by location</h3>
+      <div class="region-chips" id="region-chips"></div>
+    </div>
+
+    <p class="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      Always apply through the official advert. A real employer never asks you to pay for a job offer. If anyone does, message us before you pay.
+    </p>
+
+    <div class="alerts">
+      <div>
+        <h3>Get new openings on WhatsApp</h3>
+        <p>Tell us your field and where you want to work. We'll message you when a matching job or scholarship is posted. Free, and you can stop any time.</p>
+      </div>
+      <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20please%20send%20me%20job%20alerts.%0AMy%20field%3A%20%0AWhere%20I%20want%20to%20work%3A%20">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>
+        Send me job alerts
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FREE CV CHECK ── -->
+<section class="sec cvcheck-sec" id="cv-check" aria-labelledby="cvcheck-title">
+  <div class="wrap">
+    <div class="cvcheck">
+      <div>
+        <p class="cvcheck-k">Free CV check</p>
+        <h2 id="cvcheck-title">Send us your CV. We'll tell you the three things to fix first.</h2>
+        <p>No payment, no obligation. You get short, honest notes on WhatsApp, and you decide if you want us to rewrite it.</p>
+      </div>
+      <div class="cvcheck-act">
+        <a class="btn btn-wa" target="_blank" rel="noopener" href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20I%20would%20like%20a%20free%20CV%20check.%20I%20will%20send%20my%20CV%20here.">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="m9 14 2 2 4-4"/></svg>
+          Get my free CV check
+        </a>
+        <small>Send it as PDF or Word. One free check per person.</small>
+        <a class="cvcheck-order" href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20I%20want%20to%20order%20a%20new%20CV%20(TZS%2020%2C000)." target="_blank" rel="noopener">Skip the check and order a new CV, TZS 20,000</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section class="sec" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="services-title">Help with your application</h2>
+      <p>Pick what you need and order on WhatsApp. Pay by M-Pesa, Mixx by Yas or Airtel Money once we've agreed the details.</p>
+    </div>
+
+    <ul class="price-list">
+      <li class="price">
+        <h3>CV writing</h3>
+        <p>A clear, professional CV written around the jobs you're applying for.</p>
+        <div class="cost">TZS 20,000</div>
+        <a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20I%20want%20to%20order%3A%20CV%20writing">Order on WhatsApp</a>
+      </li>
+      <li class="price">
+        <h3>Cover letter</h3>
+        <p>A letter written for one specific job advert.</p>
+        <div class="cost">TZS 10,000</div>
+        <a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20I%20want%20to%20order%3A%20Cover%20letter">Order on WhatsApp</a>
+      </li>
+      <li class="price best">
+        <h3>CV, cover letter and LinkedIn <span class="tag tag-new">Best value</span></h3>
+        <p>Everything you need to start applying, plus a LinkedIn profile that matches your CV.</p>
+        <div class="cost">TZS 40,000<small>save TZS 5,000</small></div>
+        <a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20I%20want%20to%20order%3A%20CV%2C%20cover%20letter%20and%20LinkedIn">Order on WhatsApp</a>
+      </li>
+      <li class="price">
+        <h3>Scholarship application</h3>
+        <p>Personal statement or essay, academic CV and help filling the forms, from start to submission.</p>
+        <div class="cost"><small>from</small>TZS 150,000</div>
+        <a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20I%20want%20help%20with%20a%20scholarship%20application">Order on WhatsApp</a>
+      </li>
+      <li class="price">
+        <h3>Interview practice</h3>
+        <p>A mock interview with the questions you're likely to get, and feedback on your answers.</p>
+        <div class="cost">TZS 25,000</div>
+        <a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20I%20want%20to%20book%3A%20Interview%20practice">Book on WhatsApp</a>
+      </li>
+      <li class="price">
+        <h3>Career advice session</h3>
+        <p>One hour by phone or video to plan your next step: which jobs, courses or scholarships fit you.</p>
+        <div class="cost">TZS 20,000</div>
+        <a class="btn btn-wa btn-sm" target="_blank" rel="noopener" href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20I%20want%20to%20book%3A%20Career%20advice%20session">Book on WhatsApp</a>
+      </li>
+    </ul>
+    <p class="soon"><b>Coming soon:</b> recruitment for employers, work-abroad placements and group trainings. <a class="text-link" href="services.html">See what each service includes</a></p>
+  </div>
+</section>
+
+<!-- ── HOW IT WORKS ── -->
+<section class="sec tight" id="process" aria-labelledby="process-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="process-title">How ordering works</h2>
+    </div>
+    <ol class="steps">
+      <li><h3>Choose a job</h3><p>Find an opening above, or tell us the kind of work you want.</p></li>
+      <li><h3>Message us</h3><p>Send your current CV or your details on WhatsApp, with the advert you're applying for.</p></li>
+      <li><h3>Pay and we start</h3><p>We agree the price and delivery time, you pay by mobile money, and we begin.</p></li>
+      <li><h3>Apply with confidence</h3><p>You get your documents to review, we make your changes, and you send your application.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ── FAQ ── -->
+<section class="sec tight" id="faq" aria-labelledby="faq-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="faq-title">Common questions</h2>
+    </div>
+    <div class="faq">
+      <details>
+        <summary>Is it free to look at the jobs?</summary>
+        <div class="ans"><p>Yes. Browsing jobs and scholarships is free, and we never charge you to apply for a job. You only pay if you order a service like CV writing.</p></div>
+      </details>
+      <details>
+        <summary>What do I get from the free CV check?</summary>
+        <div class="ans"><p>Send your CV on WhatsApp and we reply with the three changes that would help it most. It's yours to keep, whether or not you order anything.</p></div>
+      </details>
+      <details>
+        <summary>How do I pay for a service?</summary>
+        <div class="ans"><p>By M-Pesa, Mixx by Yas or Airtel Money, after we've agreed the price and delivery time on WhatsApp.</p></div>
+      </details>
+      <details>
+        <summary>Can you guarantee I'll get the job?</summary>
+        <div class="ans"><p>No, and nobody honestly can. The hiring decision is always the employer's. We give you a clear, professional application that gives you the best chance.</p></div>
+      </details>
+      <details>
+        <summary>I'm an employer. How do I post a vacancy?</summary>
+        <div class="ans"><p>Send us the advert on WhatsApp. We post it on the jobs list and share it on our WhatsApp channel. Ask us about a featured listing if you want it at the top of the list.</p></div>
+      </details>
+    </div>
+    <p class="sec-foot"><a class="text-link" href="process.html#faq">See all questions and answers</a></p>
+  </div>
+</section>
+
+<!-- ── EMPLOYERS ── -->
+<section class="band" id="contact" aria-labelledby="hire-title">
+  <div class="wrap">
+    <div>
+      <h2 id="hire-title">Hiring? Post your vacancy on KaziLinks.</h2>
+      <p>Your advert goes on our jobs list and WhatsApp channel, where job seekers across Tanzania look every day. Want more applicants? Ask about a featured listing at the top of the list.</p>
+    </div>
+    <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20I%20would%20like%20to%20post%20a%20vacancy.">Post a vacancy</a>
+  </div>
+</section>
+
+<script src="data/jobs.js"></script>
+<script>
+(function () {
+  const WA = 'https://wa.me/255757789319?text=';
+  const PAGE = 6;
+  const TYPES = ['job', 'abroad', 'scholarship', 'internship'];
+  const FILTERS = TYPES.concat(['saved']);
+  // sectors: key -> [label, svg paths]. Keys must match `sector` in data/jobs.js
+  const SECTORS = {
+    health:      ['Health', '<path d="M9 3h6v6h6v6h-6v6H9v-6H3V9h6z"/>'],
+    banking:     ['Banking & finance', '<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10.5h18M7 15h3"/>'],
+    education:   ['Education', '<path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6"/>'],
+    ngo:         ['NGOs & development', '<path d="M12 20s-7-4.3-7-9.5A3.8 3.8 0 0 1 12 8a3.8 3.8 0 0 1 7 2.5C19 15.7 12 20 12 20z"/>'],
+    gov:         ['Government', '<path d="M4 21h16M6 18v-6M10 18v-6M14 18v-6M18 18v-6M3 12h18M12 3l8 5H4z"/>'],
+    ict:         ['ICT & tech', '<rect x="4" y="5" width="16" height="11" rx="1.5"/><path d="M2 19.5h20"/>'],
+    sales:       ['Sales & customer service', '<path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>'],
+    media:       ['Marketing, media & PR', '<path d="M3 10v4h4l8 5V5l-8 5z"/><path d="M19 9a4 4 0 0 1 0 6"/>'],
+    engineering: ['Engineering & construction', '<path d="M3 18h18M5 18v-3a7 7 0 0 1 14 0v3M12 8V5M9 9l-.5-3.5h7L15 9"/>'],
+    hospitality: ['Hotels & tourism', '<path d="M3 19V7M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="12" r="1.6"/>'],
+    agriculture: ['Agriculture', '<path d="M12 21V11M12 11C12 7 9 4 4 4c0 4 3 7 8 7zM12 14c0-3 2.5-6 7-6 0 3.5-2.5 6-7 6z"/>'],
+    admin:       ['Admin & HR', '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/>'],
+    logistics:   ['Transport & logistics', '<path d="M3 6h11v10H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/>'],
+    mining:      ['Mining & energy', '<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>'],
+    legal:       ['Legal', '<path d="M12 3v18M7 21h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>'],
+    other:       ['Other', '<rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/>']
+  };
+  const icon = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${SECTORS[k][1]}</svg>`;
+  const TYPE_LABEL = { job: 'Job', abroad: 'Job abroad', scholarship: 'Scholarship', internship: 'Internship' };
+  const FILTER_LABEL = { job: 'jobs in Tanzania', abroad: 'jobs abroad', scholarship: 'scholarships', internship: 'internships', gov: 'government jobs', saved: 'saved openings' };
+  const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  const SAVE_KEY = 'kazilinks-saved';
+
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  const day = s => { const [y, m, d] = String(s).split('-').map(Number); return new Date(y, m - 1, d); };
+  const daysFrom = s => Math.round((day(s) - today) / 864e5);
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+  const fmt = s => { const d = day(s); return d.getDate() + ' ' + MONTHS[d.getMonth()]; };
+  const fmtLong = s => { const d = day(s); return d.getDate() + ' ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear(); };
+  const slug = s => String(s).toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+  const norm = s => String(s || '').toLowerCase();
+
+  function postedText(s) {
+    const n = -daysFrom(s);
+    if (n <= 0) return 'Today';
+    if (n === 1) return 'Yesterday';
+    return n + ' days ago';
+  }
+  function dueText(s) {
+    const n = daysFrom(s);
+    if (n === 0) return 'Closes today';
+    if (n === 1) return 'Closes tomorrow';
+    if (n <= 14) return 'Closes in ' + n + ' days';
+    return 'Closes ' + fmt(s);
+  }
+  // first letter of the employer, skipping words like "The"
+  function initial(org) {
+    const w = String(org || '?').replace(/^(the|sample)\s+/i, '').trim();
+    return (w[0] || '?').toUpperCase();
+  }
+
+  // open = deadline not passed; featured first, then newest
+  const all = (window.KAZI_JOBS || [])
+    .filter(j => j && j.title && j.deadline && daysFrom(j.deadline) >= 0)
+    .map((j, i, arr) => {
+      let id = 'job-' + slug(j.title + ' ' + j.org);
+      if (arr.slice(0, i).some(o => 'job-' + slug(o.title + ' ' + o.org) === id)) id += '-' + i;
+      // sectors: from `sector` (string or list); gov jobs also go under Government
+      const secs = [].concat(j.sector || []).filter(k => SECTORS[k] && k !== 'gov');
+      if (j.gov) secs.push('gov');
+      if (!secs.length) secs.push('other');
+      return Object.assign({ id, secs, order: i }, j);
+    })
+    .sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || day(b.posted) - day(a.posted) || a.order - b.order);
+  const newest = all.slice().sort((a, b) => day(b.posted) - day(a.posted));
+
+  /* ── Saved jobs (kept on this phone or computer) ── */
+  let saved;
+  try { saved = new Set(JSON.parse(localStorage.getItem(SAVE_KEY) || '[]')); } catch (e) { saved = new Set(); }
+  const openIds = new Set(all.map(j => j.id));
+  saved.forEach(id => { if (!openIds.has(id)) saved.delete(id); });
+  function storeSaved() { try { localStorage.setItem(SAVE_KEY, JSON.stringify([...saved])); } catch (e) {} }
+  storeSaved();
+
+  /* ── Hero board: four newest ── */
+  const board = document.getElementById('board-list');
+  const week = all.filter(j => -daysFrom(j.posted) <= 7);
+  board.innerHTML = newest.slice(0, 4).map(j => `
+    <li class="board-item"><a href="#${j.id}" data-open="${j.id}">
+      <span class="t">${esc(j.title)}${j.gov ? '<span class="tag tag-gov">GOV</span>' : ''}${j.sample ? '<span class="tag tag-sample">Sample</span>' : ''}</span>
+      <span class="m">${esc(j.org)}, ${esc(j.location)}</span>
+      <span class="d"><b>${postedText(j.posted)}</b>${dueText(j.deadline)}</span>
+    </a></li>`).join('') || '<li class="board-item" style="color:#fff">New openings are posted every morning. Check back soon.</li>';
+  document.getElementById('board-count').textContent = week.length ? week.length + (week.length === 1 ? ' new opening' : ' new openings') : '';
+  if (newest.length) document.getElementById('board-updated').textContent = 'Last posted ' + postedText(newest[0].posted).toLowerCase();
+
+  /* ── Jobs list ── */
+  const list = document.getElementById('job-list');
+  const more = document.getElementById('jobs-more');
+  const filterBtns = [...document.querySelectorAll('#filters .filter')];
+  const savedBtn = document.querySelector('#filters .filter-saved');
+  const govNote = document.getElementById('gov-note');
+  const qIn = document.getElementById('job-q');
+  const whereIn = document.getElementById('job-where');
+  const sectorBox = document.getElementById('sectors');
+  const countEl = document.getElementById('jobs-count');
+  const sortBtns = [...document.querySelectorAll('#sort [data-sort]')];
+  let current = 'all', sector = '', sortBy = 'new', shown = PAGE;
+
+  const inFilter = (j, f) => f === 'all' ? true : f === 'saved' ? saved.has(j.id) : j.type === f;
+
+  /* ── Sector tiles: only sectors that have openings, biggest first ── */
+  const secCount = {};
+  all.forEach(j => j.secs.forEach(k => { secCount[k] = (secCount[k] || 0) + 1; }));
+  const secKeys = Object.keys(secCount).sort((a, b) => (a === 'other') - (b === 'other') || secCount[b] - secCount[a]);
+  const tile = (k, label, n, svg) => `
+    <button type="button" class="sector" data-s="${k}" aria-pressed="false">
+      <span class="sector-ic">${svg}</span>
+      <span class="sector-t">${esc(label)}<small>${n} ${n === 1 ? 'opening' : 'openings'}</small></span>
+    </button>`;
+  if (secKeys.length) {
+    sectorBox.innerHTML = tile('', 'All sectors', all.length, '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg>')
+      + secKeys.map(k => tile(k, SECTORS[k][0], secCount[k], icon(k))).join('');
+  } else sectorBox.hidden = true;
+  const sectorBtns = [...sectorBox.querySelectorAll('.sector')];
+  function setSector(k) {
+    sector = SECTORS[k] && secCount[k] ? k : ''; shown = PAGE;
+    sectorBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.s === sector)));
+    render();
+  }
+  sectorBox.addEventListener('click', e => {
+    const b = e.target.closest('[data-s]'); if (!b) return;
+    setSector(b.dataset.s === sector ? '' : b.dataset.s);
+  });
+
+  sortBtns.forEach(b => b.addEventListener('click', () => {
+    sortBy = b.dataset.sort; shown = PAGE;
+    sortBtns.forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+    render();
+  }));
+
+  filterBtns.forEach(b => {
+    const n = all.filter(j => inFilter(j, b.dataset.f)).length;
+    b.insertAdjacentHTML('beforeend', ` <span class="n">${n}</span>`);
+    // hide categories with nothing in them (except All and Saved)
+    if (!n && b.dataset.f !== 'all' && b.dataset.f !== 'saved') b.hidden = true;
+  });
+  // only one kind of opening (e.g. all are jobs in Tanzania)? then type buttons add nothing
+  const typeBtns = filterBtns.filter(b => TYPES.includes(b.dataset.f));
+  if (typeBtns.filter(b => !b.hidden).length < 2) filterBtns.forEach(b => { if (b.dataset.f !== 'saved') b.hidden = true; });
+  function updateSavedBtn() {
+    savedBtn.hidden = saved.size === 0 && current !== 'saved';
+    savedBtn.querySelector('.n').textContent = saved.size;
+  }
+
+  [...new Set(all.map(j => j.location))].sort().forEach(l => whereIn.add(new Option(l, l)));
+
+  function orgMark(j) {
+    return j.logo
+      ? `<span class="org-mark"><img src="${esc(j.logo)}" alt=""></span>`
+      : `<span class="org-mark${j.gov ? ' gov' : ''}" aria-hidden="true">${esc(initial(j.org))}</span>`;
+  }
+
+  // one opening; inGroup = shown under its employer's card, so no logo or employer name
+  function row(j, inGroup) {
+    const soon = daysFrom(j.deadline) <= 3;
+    const isNew = -daysFrom(j.posted) <= 1;
+    const isSaved = saved.has(j.id);
+    const ask = encodeURIComponent(`Hello KaziLinks, I want my CV ready for: ${j.title} at ${j.org} (${j.location}).`);
+    const advert = j.link
+      ? `<a class="btn btn-ghost btn-sm" href="${esc(j.link)}" target="_blank" rel="noopener">View advert</a>`
+      : '';
+    const pageUrl = location.href.split('#')[0].split('?')[0] + '#' + j.id;
+    const shareMsg = encodeURIComponent(`${j.title} at ${j.org}, ${j.location}. ${dueText(j.deadline)}.\n${j.link || pageUrl}\n\nSeen on KaziLinks`);
+    const share = `<a class="btn-icon btn-share" href="https://wa.me/?text=${shareMsg}" target="_blank" rel="noopener" aria-label="Share ${esc(j.title)} on WhatsApp" title="Share on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></a>`;
+    const save = `<button type="button" class="btn-icon btn-save" data-save="${j.id}" aria-pressed="${isSaved}" aria-label="Save ${esc(j.title)}" title="${isSaved ? 'Saved' : 'Save for later'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4h2c.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></button>`;
+    const mark = inGroup ? '' : orgMark(j);
+    const orgLine = inGroup
+      ? (j.field ? `<div class="org"><span class="field-tag">${esc(j.field)}</span></div>` : '')
+      : `<div class="org">${esc(j.org)}${j.field ? ' <span class="field-tag">' + esc(j.field) + '</span>' : ''}</div>`;
+    const reqs = Array.isArray(j.requirements) ? j.requirements : [];
+    const info = (j.summary || reqs.length || j.howToApply) ? `
+      <details class="job-info">
+        <summary>Details</summary>
+        <div class="job-info-body">
+          ${j.summary ? `<p>${esc(j.summary)}</p>` : ''}
+          ${reqs.length ? `<h4>What they ask for</h4><ul>${reqs.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
+          ${j.howToApply ? `<h4>How to apply</h4><p>${esc(j.howToApply)}</p>` : ''}
+          <p class="deadline">Deadline: ${fmtLong(j.deadline)}</p>
+        </div>
+      </details>` : '';
+    return `
+    <li class="job${j.featured ? ' featured' : ''}" id="${j.id}">
+      <div class="job-main">
+        ${mark}
+        <div>
+          ${j.featured ? '<span class="feat-label">Featured</span>' : ''}
+          <h3>${esc(j.title)}${j.gov ? '<span class="tag tag-gov">GOV</span>' : ''}${isNew ? '<span class="tag tag-new">New</span>' : ''}${j.sample ? '<span class="tag tag-sample">Sample</span>' : ''}</h3>
+          ${orgLine}
+        </div>
+      </div>
+      <div class="where">${esc(j.location)}<small>${TYPE_LABEL[j.type] || 'Opening'}, posted ${postedText(j.posted).toLowerCase()}</small></div>
+      <div class="due"><b>${dueText(j.deadline)}</b>${soon ? '<span class="tag tag-soon">Closing soon</span>' : ''}</div>
+      <div class="acts">${advert}<a class="btn btn-wa btn-sm" href="${WA + ask}" target="_blank" rel="noopener">Get my CV ready</a>${save}${share}</div>${info}
+    </li>`;
+  }
+
+  function render() {
+    const q = norm(qIn.value).trim();
+    const where = whereIn.value;
+    const items = all.filter(j =>
+      inFilter(j, current) &&
+      (!sector || j.secs.includes(sector)) &&
+      (!where || j.location === where) &&
+      (!q || norm([j.title, j.org, j.field, j.location, j.summary].concat(j.secs.map(k => SECTORS[k][0])).join(' ')).includes(q)));
+    if (sortBy === 'soon') items.sort((a, b) => day(a.deadline) - day(b.deadline) || a.order - b.order);
+
+    // employers with 2+ openings get one card; the card sits where its first opening would be
+    const groups = [], byOrg = {};
+    items.forEach(j => {
+      const k = norm(j.org).trim();
+      if (byOrg[k]) byOrg[k].push(j); else groups.push(byOrg[k] = [j]);
+    });
+    let html = '', count = 0;
+    for (const g of groups) {
+      if (count >= shown) break;
+      count += g.length;
+      if (g.length === 1) { html += row(g[0]); continue; }
+      const first = g.map(j => j.deadline).sort()[0];
+      html += `
+    <li class="emp">
+      <div class="emp-head">
+        ${orgMark(g[0])}
+        <div><h3>${esc(g[0].org)}</h3><small>${g.length} openings, first one ${dueText(first).replace(/^Closes/, 'closes')}</small></div>
+      </div>
+      <ul class="emp-jobs">${g.map(j => row(j, true)).join('')}</ul>
+    </li>`;
+    }
+
+    const n = items.length;
+    const scope = [sector ? SECTORS[sector][0] : '', where].filter(Boolean).join(', ');
+    countEl.textContent = n ? `${n} ${n === 1 ? 'opening' : 'openings'}${scope ? ' in ' + scope : ''}` : '';
+    document.getElementById('sort').hidden = n < 2;
+
+    let empty;
+    if (current === 'saved') {
+      empty = '<li class="jobs-empty">You haven\'t saved any openings yet. Tap the heart on an opening to keep it here.</li>';
+    } else if (q || where) {
+      empty = `<li class="jobs-empty">Nothing matches that search right now. Try another word or location, or <a href="${WA + encodeURIComponent('Hello KaziLinks, please tell me when an opening like this is posted: ' + [qIn.value.trim(), where].filter(Boolean).join(', '))}" target="_blank" rel="noopener">ask us to tell you</a> when one is posted.</li>`;
+    } else {
+      const what = (current === 'all' ? 'openings' : FILTER_LABEL[current]) + (sector ? ' in ' + SECTORS[sector][0] : '');
+      empty = `<li class="jobs-empty">No open ${what} right now. New ones are posted every morning, or <a href="${WA + encodeURIComponent('Hello KaziLinks, please tell me when new openings are posted.')}" target="_blank" rel="noopener">ask us on WhatsApp</a> to tell you first.</li>`;
+    }
+    list.innerHTML = html || empty;
+    more.hidden = count >= n;
+    govNote.hidden = sector !== 'gov';
+    updateSavedBtn();
+  }
+  qIn.addEventListener('input', () => { shown = PAGE; render(); });
+  whereIn.addEventListener('change', () => { shown = PAGE; render(); });
+
+  function setFilter(f) {
+    current = FILTERS.includes(f) ? f : 'all'; shown = PAGE;
+    filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === current)));
+    render();
+  }
+
+  filterBtns.forEach(b => b.addEventListener('click', () => setFilter(b.dataset.f)));
+  more.addEventListener('click', () => { shown += PAGE; render(); });
+
+  // save / unsave
+  list.addEventListener('click', e => {
+    const b = e.target.closest('[data-save]'); if (!b) return;
+    const id = b.dataset.save;
+    if (saved.has(id)) saved.delete(id); else saved.add(id);
+    storeSaved();
+    if (current === 'saved') { render(); return; }
+    const on = saved.has(id);
+    b.setAttribute('aria-pressed', String(on));
+    b.title = on ? 'Saved' : 'Save for later';
+    updateSavedBtn();
+  });
+
+  /* ── Browse by location: places with the most openings ── */
+  const counts = {};
+  all.forEach(j => { counts[j.location] = (counts[j.location] || 0) + 1; });
+  const places = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b)).slice(0, 10);
+  if (places.length > 1) {
+    document.getElementById('region-chips').innerHTML = places.map(p =>
+      `<button type="button" class="chip" data-where="${esc(p)}">${esc(p)} <span class="n">${counts[p]}</span></button>`).join('');
+    document.getElementById('regions').hidden = false;
+    document.getElementById('region-chips').addEventListener('click', e => {
+      const c = e.target.closest('[data-where]'); if (!c) return;
+      whereIn.value = c.dataset.where; qIn.value = ''; sector = '';
+      setFilter('all'); setSector('');
+      document.getElementById('jobs-search').scrollIntoView({ block: 'start' });
+    });
+  }
+
+  // links like kazilinks.html?f=scholarship#recent-jobs or ?s=health#recent-jobs
+  // open the list on that type or sector (old ?f=gov links open the Government sector)
+  function applyParams(p) {
+    const f = p.get('f'), s = p.get('s') || (f === 'gov' ? 'gov' : '');
+    current = FILTERS.includes(f) ? f : 'all';
+    filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === current)));
+    setSector(s);
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href*="?f="], a[href*="?s="]'); if (!a) return;
+    const u = new URL(a.href, location.href);
+    if (u.pathname !== location.pathname) return;
+    e.preventDefault();
+    applyParams(u.searchParams);
+    history.replaceState(null, '', u.search + u.hash);
+    document.getElementById('recent-jobs').scrollIntoView();
+  });
+
+  // board items: clear filters and show the whole list, so the clicked job is in it
+  board.addEventListener('click', e => {
+    const a = e.target.closest('[data-open]'); if (!a) return;
+    if (current !== 'all' || sector || qIn.value || whereIn.value || all.length > shown) {
+      qIn.value = ''; whereIn.value = '';
+      current = 'all';
+      filterBtns.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.f === 'all')));
+      setSector('');
+      shown = all.length;
+      render();
+    }
+  });
+
+  applyParams(new URLSearchParams(location.search));
+})();
+</script>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="kazilinks.html" class="foot-brand" aria-label="KaziLinks home"><img src="assets/kazilinks-icon-white.svg" alt=""><span>KaziLinks</span></a>
+        <p class="foot-desc">Jobs, scholarships and application help for Tanzanians, at home and abroad.</p>
+      </div>
+      <div>
+        <h2 class="foot-title">Openings</h2>
+        <ul class="foot-links">
+          <li><a href="kazilinks.html#recent-jobs">Recent jobs</a></li>
+          <li><a href="kazilinks.html?f=scholarship#recent-jobs">Scholarships</a></li>
+          <li><a href="kazilinks.html?f=abroad#recent-jobs">Jobs abroad</a></li>
+          <li><a href="kazilinks.html?f=internship#recent-jobs">Internships</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-title">Services</h2>
+        <ul class="foot-links">
+          <li><a href="services.html#svc-cv">CV writing</a></li>
+          <li><a href="services.html#svc-letter">Cover letters</a></li>
+          <li><a href="services.html#svc-study">Scholarship applications</a></li>
+          <li><a href="services.html#svc-interview">Interview practice</a></li>
+          <li><a href="services.html#svc-consult">Career advice</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-title">KaziLinks</h2>
+        <ul class="foot-links">
+          <li><a href="process.html">How it works</a></li>
+          <li><a href="serve.html">Who we help</a></li>
+          <li><a href="serve.html#employers">Post a vacancy</a></li>
+          <li><a href="getstarted.html">Contact us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 KaziLinks, Tanzania.</span>
+      <span>WhatsApp <a href="https://wa.me/255757789319" target="_blank" rel="noopener">+255 757 789 319</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/255757789319?text=Hello%20KaziLinks%2C%20I%20have%20a%20question." target="_blank" rel="noopener" aria-label="Chat with KaziLinks on WhatsApp">
+  <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 4.5C9.65 4.5 4.5 9.65 4.5 16c0 2.3.63 4.46 1.73 6.3L4.5 27.5l5.35-1.72A11.47 11.47 0 0016 27.5c6.35 0 11.5-5.15 11.5-11.5S22.35 4.5 16 4.5z" fill="white"/><path d="M21.5 18.9c-.3-.15-1.770-.87-2.040-.97-.28-.1-.48-.15-.68.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.9-.8-1.5-1.780-1.68-2.080-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.63-.93-2.23-.24-.58-.5-.5-.68-.51h-.58c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.47 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z" fill="#047857"/></svg>
+  <span class="lbl">WhatsApp us</span>
+</a>
+
+<script src="assets/site.js"></script>
+</body>
+</html>
