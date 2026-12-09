@@ -45,6 +45,238 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Direct Sales Agent (52 posts)",
+    org: "National Insurance Corporation (NIC)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-18",
+    link: "https://www.nicinsurance.co.tz",
+    field: "Insurance Sales",
+    sector: ["banking", "sales"],
+    gov: true,
+    summary: "Contract job selling NIC's life and general insurance products. There are 2 posts in each of 26 regional offices in Mainland Tanzania and Zanzibar.",
+    requirements: [
+      "37 posts: O-Level/A-Level, Certificate, Diploma or Advanced Diploma in Business, Marketing, Insurance, Risk Management or a related field",
+      "15 posts: Bachelor's degree in Business Administration, Marketing, Insurance, Actuarial Science, Risk Management or a related field",
+      "Experience selling insurance products is an advantage",
+      "Tanzanian citizen aged above 18"
+    ],
+    howToApply: "Email a signed application letter in English, CV, certified copies of academic certificates, an introduction letter from local government and three referees to direct.sales@nicinsurance.co.tz. Address it to the Managing Director, NIC, P.O. Box 9264, Dar es Salaam, before 18 December 2026."
+  },
+  {
+    title: "Software Developer",
+    org: "Net Solutions Limited (NESO)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2027-01-10",
+    link: "",
+    field: "ICT",
+    sector: "ict",
+    summary: "Join NESO's technology team to build and run software systems.",
+    requirements: [
+      "2+ years' experience (fresh graduates are also encouraged to apply)",
+      "Skills in Golang, PHP, Java Spring Boot or JavaScript",
+      "React and Next.js preferred",
+      "DevOps pipelines and container orchestration",
+      "Technical documentation and Agile ways of working"
+    ],
+    howToApply: "Email your resume to recruitment@neso.co.tz with the subject \"<your name> Software developer role application\" before 10 January 2027."
+  },
+  {
+    title: "Internal Auditor Officer II",
+    org: "UDA Rapid Transit Plc (UDART)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-22",
+    link: "",
+    field: "Auditing",
+    sector: ["logistics", "banking"],
+    summary: "Check imprest retirements, bank reconciliations and accounting documents, and help prepare internal audit plans.",
+    requirements: [
+      "Bachelor's degree or Advanced Diploma in Auditing, Accountancy, Finance, Commerce or Business Administration, or NBAA Module D",
+      "Fluent in Kiswahili and English"
+    ],
+    howToApply: "Deliver a signed application letter, CV, certified copies of certificates and birth certificate to UDART Depot Offices, Ubungo, Dar es Salaam. Address it to The Director General, UDA Rapid Transit Plc, P.O. Box 872, Dar es Salaam, before 22 December 2026."
+  },
+  {
+    title: "Senior Accountant II",
+    org: "UDA Rapid Transit Plc (UDART)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-22",
+    link: "",
+    field: "Accounting",
+    sector: ["logistics", "banking"],
+    summary: "Keep ledgers and registers, prepare bank reconciliations, final accounts and the company's financial statements.",
+    requirements: [
+      "Bachelor's degree or Advanced Diploma in Accountancy, Finance, Commerce or Business Administration",
+      "CPA (T), ACCA, ACA, CIMA or an equivalent qualification recognised by NBAA",
+      "At least 7 years' experience in a similar role",
+      "Fluent in Kiswahili and English"
+    ],
+    howToApply: "Deliver a signed application letter, CV, certified copies of certificates and birth certificate to UDART Depot Offices, Ubungo, Dar es Salaam. Address it to The Director General, UDA Rapid Transit Plc, P.O. Box 872, Dar es Salaam, before 22 December 2026."
+  },
+  {
+    title: "Senior Planning Officer II",
+    org: "UDA Rapid Transit Plc (UDART)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-22",
+    link: "",
+    field: "Planning & Economics",
+    sector: ["logistics", "admin"],
+    summary: "Prepare development and recurrent budgets, track plans and projects, and write performance reports for management and the board.",
+    requirements: [
+      "Bachelor's degree in Planning, Economics, Project Planning, Statistics, Agricultural Economics or a related field",
+      "At least 7 years' experience in a related field",
+      "Fluent in Kiswahili and English"
+    ],
+    howToApply: "Deliver a signed application letter, CV, certified copies of certificates and birth certificate to UDART Depot Offices, Ubungo, Dar es Salaam. Address it to The Director General, UDA Rapid Transit Plc, P.O. Box 872, Dar es Salaam, before 22 December 2026."
+  },
+  {
+    title: "Finance and Investment Manager",
+    org: "UDA Rapid Transit Plc (UDART)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-22",
+    link: "",
+    field: "Finance",
+    sector: ["logistics", "banking"],
+    summary: "Lead the company's finances: accounts, budgets, cash flow, investments, financial reports and external audits.",
+    requirements: [
+      "Master's degree in Accountancy, Finance, Commerce or Business Administration",
+      "CPA (T), ACCA, ACA, CIMA or equivalent, registered with NBAA as Associate or Fellow",
+      "At least 8 years' experience, including at a senior level",
+      "Fluent in Kiswahili and English"
+    ],
+    howToApply: "Deliver a signed application letter, CV, certified copies of certificates and birth certificate to UDART Depot Offices, Ubungo, Dar es Salaam. Address it to The Director General, UDA Rapid Transit Plc, P.O. Box 872, Dar es Salaam, before 22 December 2026."
+  },
+  {
+    title: "Ambulance Driver",
+    org: "Care & Cure Medical Centre",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-12",
+    link: "https://www.afyacare.co.tz",
+    field: "Health",
+    sector: ["health", "logistics"],
+    requirements: [
+      "Relevant qualifications and a valid licence",
+      "Work experience is an advantage",
+      "Good communication and teamwork skills"
+    ],
+    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
+  },
+  {
+    title: "Clinical Officer",
+    org: "Care & Cure Medical Centre",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-12",
+    link: "https://www.afyacare.co.tz",
+    field: "Health",
+    sector: "health",
+    requirements: [
+      "Relevant professional qualification and valid practising licence",
+      "Work experience is an advantage",
+      "Commitment to quality patient care and professional ethics"
+    ],
+    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
+  },
+  {
+    title: "Paramedic",
+    org: "Care & Cure Medical Centre",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-12",
+    link: "https://www.afyacare.co.tz",
+    field: "Health",
+    sector: "health",
+    requirements: [
+      "Relevant professional qualification and valid practising licence",
+      "Work experience is an advantage",
+      "Commitment to quality patient care and professional ethics"
+    ],
+    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
+  },
+  {
+    title: "Pharmacist",
+    org: "Care & Cure Medical Centre",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-12",
+    link: "https://www.afyacare.co.tz",
+    field: "Health",
+    sector: "health",
+    requirements: [
+      "Relevant professional qualification and valid practising licence",
+      "Work experience is an advantage",
+      "Commitment to quality patient care and professional ethics"
+    ],
+    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
+  },
+  {
+    title: "Registered Nurse",
+    org: "Care & Cure Medical Centre",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-12",
+    link: "https://www.afyacare.co.tz",
+    field: "Health",
+    sector: "health",
+    requirements: [
+      "Relevant professional qualification and valid practising licence",
+      "Work experience is an advantage",
+      "Commitment to quality patient care and professional ethics"
+    ],
+    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
+  },
+  {
+    title: "Social Worker",
+    org: "Care & Cure Medical Centre",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-12",
+    link: "https://www.afyacare.co.tz",
+    field: "Social Work",
+    sector: "health",
+    requirements: [
+      "Relevant professional qualification",
+      "Work experience is an advantage",
+      "Good communication and teamwork skills"
+    ],
+    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
+  },
+  {
+    title: "Store Supervisor",
+    org: "Care & Cure Medical Centre",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-12",
+    link: "https://www.afyacare.co.tz",
+    field: "Stores & Supplies",
+    sector: ["health", "logistics"],
+    requirements: [
+      "Relevant professional qualification",
+      "Work experience is an advantage",
+      "Good communication and teamwork skills"
+    ],
+    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
+  },
+  {
     title: "Reconciliation Officer",
     org: "KCB Bank Tanzania",
     location: "Tanzania",
@@ -83,7 +315,7 @@ window.KAZI_JOBS = [
   {
     title: "Assistant Manager, Treasury FX Trader",
     org: "Diamond Trust Bank (DTB)",
-    location: "Dar es Salaam",
+    location: "Tanzania",
     type: "job",
     posted: "2026-12-09",
     deadline: "2026-12-12",
@@ -101,7 +333,7 @@ window.KAZI_JOBS = [
   {
     title: "Treasury FI & MM Dealer",
     org: "Diamond Trust Bank (DTB)",
-    location: "Dar es Salaam",
+    location: "Tanzania",
     type: "job",
     posted: "2026-12-09",
     deadline: "2026-12-12",
@@ -165,7 +397,7 @@ window.KAZI_JOBS = [
   {
     title: "Digital Content Officer",
     org: "DCB Commercial Bank",
-    location: "Dar es Salaam",
+    location: "Tanzania",
     type: "job",
     posted: "2026-12-09",
     deadline: "2026-12-21",
@@ -198,7 +430,7 @@ window.KAZI_JOBS = [
   {
     title: "Relationship Manager, Trade Finance",
     org: "DCB Commercial Bank",
-    location: "Dar es Salaam",
+    location: "Tanzania",
     type: "job",
     posted: "2026-12-09",
     deadline: "2026-12-15",
@@ -211,7 +443,7 @@ window.KAZI_JOBS = [
   {
     title: "Relationship Manager, Business Banking",
     org: "DCB Commercial Bank",
-    location: "Dar es Salaam",
+    location: "Tanzania",
     type: "job",
     posted: "2026-12-09",
     deadline: "2026-12-15",
@@ -224,7 +456,7 @@ window.KAZI_JOBS = [
   {
     title: "Customer Service Supervisor",
     org: "DCB Commercial Bank",
-    location: "Dar es Salaam",
+    location: "Tanzania",
     type: "job",
     posted: "2026-12-09",
     deadline: "2026-12-15",

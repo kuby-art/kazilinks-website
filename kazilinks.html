@@ -5,6 +5,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>KaziLinks: Recent jobs, scholarships and CV help in Tanzania</title>
 <meta name="description" content="New jobs and scholarships in Tanzania and abroad, posted every day, plus CV, cover letter and application help from KaziLinks.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="KaziLinks">
+<meta property="og:title" content="KaziLinks: Recent jobs, scholarships and CV help in Tanzania">
+<meta property="og:description" content="New jobs and scholarships in Tanzania and abroad, posted every day, plus CV, cover letter and application help from KaziLinks.">
+<meta property="og:url" content="https://kuby-art.github.io/kazilinks-website/kazilinks.html">
+<meta property="og:image" content="https://kuby-art.github.io/kazilinks-website/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#004aad">
 <link rel="icon" href="assets/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
@@ -330,7 +338,7 @@
   const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
   const fmt = s => { const d = day(s); return d.getDate() + ' ' + MONTHS[d.getMonth()]; };
   const fmtLong = s => { const d = day(s); return d.getDate() + ' ' + MONTHS[d.getMonth()] + ' ' + d.getFullYear(); };
-  const slug = s => String(s).toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
+  const slug = s => String(s).toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60).replace(/-+$/, '');
   const norm = s => String(s || '').toLowerCase();
 
   function postedText(s) {
@@ -460,11 +468,13 @@
     const isNew = -daysFrom(j.posted) <= 1;
     const isSaved = saved.has(j.id);
     const ask = encodeURIComponent(`Hello KaziLinks, I want my CV ready for: ${j.title} at ${j.org} (${j.location}).`);
+    // every opening has its own page (built by zana/jenga-kurasa.js) with the full how-to-apply
+    const jobPage = 'kazi/' + j.id.slice(4) + '.html';
     const advert = j.link
       ? `<a class="btn btn-ghost btn-sm" href="${esc(j.link)}" target="_blank" rel="noopener">View advert</a>`
-      : '';
-    const pageUrl = location.href.split('#')[0].split('?')[0] + '#' + j.id;
-    const shareMsg = encodeURIComponent(`${j.title} at ${j.org}, ${j.location}. ${dueText(j.deadline)}.\n${j.link || pageUrl}\n\nSeen on KaziLinks`);
+      : `<a class="btn btn-ghost btn-sm" href="${jobPage}#apply">How to apply</a>`;
+    const pageUrl = new URL(jobPage, location.href).href;
+    const shareMsg = encodeURIComponent(`${j.title} at ${j.org}, ${j.location}. ${dueText(j.deadline)}.\n${pageUrl}\n\nSeen on KaziLinks`);
     const share = `<a class="btn-icon btn-share" href="https://wa.me/?text=${shareMsg}" target="_blank" rel="noopener" aria-label="Share ${esc(j.title)} on WhatsApp" title="Share on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></a>`;
     const save = `<button type="button" class="btn-icon btn-save" data-save="${j.id}" aria-pressed="${isSaved}" aria-label="Save ${esc(j.title)}" title="${isSaved ? 'Saved' : 'Save for later'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4h2c.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></button>`;
     const mark = inGroup ? '' : orgMark(j);
@@ -488,7 +498,7 @@
         ${mark}
         <div>
           ${j.featured ? '<span class="feat-label">Featured</span>' : ''}
-          <h3>${esc(j.title)}${j.gov ? '<span class="tag tag-gov">GOV</span>' : ''}${isNew ? '<span class="tag tag-new">New</span>' : ''}${j.sample ? '<span class="tag tag-sample">Sample</span>' : ''}</h3>
+          <h3><a class="job-link" href="${jobPage}">${esc(j.title)}</a>${j.gov ? '<span class="tag tag-gov">GOV</span>' : ''}${isNew ? '<span class="tag tag-new">New</span>' : ''}${j.sample ? '<span class="tag tag-sample">Sample</span>' : ''}</h3>
           ${orgLine}
         </div>
       </div>
@@ -663,7 +673,7 @@
       </div>
     </div>
     <div class="foot-bottom">
-      <span>© 2026 KaziLinks, Tanzania.</span>
+      <span>© 2026 KaziLinks, Tanzania. <a href="privacy.html">Privacy</a></span>
       <span>WhatsApp <a href="https://wa.me/255757789319" target="_blank" rel="noopener">+255 757 789 319</a></span>
     </div>
   </div>
