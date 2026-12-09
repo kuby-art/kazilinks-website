@@ -41,6 +41,9 @@
 
    Matangazo ya mfano yameondolewa (9 Dec 2026). Haya ni matangazo halisi.
    Futa tangazo likishapita deadline, au liache: linajificha lenyewe.
+   Kila kazi inapata ukurasa wake (files/kazi/...) kwa ajili ya Google. Ukibadilisha
+   faili hili kwa mkono, endesha:  node "D:Kazi Links Websitezanajenga-kurasa.js"
+   (au subiri: kagua.ps1 inafanya hivyo yenyewe kila saa na kupandisha online).
    ================================================================ */
 
 window.KAZI_JOBS = [
