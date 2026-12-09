@@ -721,3 +721,65 @@ button, input, select, textarea { font: inherit; letter-spacing: inherit; color:
 .prose ul { padding-left: 1.2rem; }
 .prose li + li { margin-top: .45rem; }
 .prose .fine { margin-top: 2rem; color: var(--ink-soft); font-size: .88rem; }
+
+/* ── Job cards (homepage list) ── */
+.job-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; background: none; border: 0; border-radius: 0; overflow: visible; }
+.job-list > li + li { border-top: 0; }
+.job-list > .jobs-empty { grid-column: 1 / -1; background: #fff; border: 1px solid var(--line); border-radius: 18px; }
+.jc {
+  position: relative; display: flex; flex-direction: column; gap: .8rem; min-width: 0;
+  background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 1.2rem 1.25rem 1.1rem;
+  transition: border-color .15s, box-shadow .15s;
+}
+.jc:hover { border-color: #b9c7de; box-shadow: 0 16px 32px -24px rgba(13,27,61,.4); }
+.jc:target { border-color: var(--emerald); box-shadow: 0 0 0 3px rgba(5,150,105,.18); }
+.jc.featured { border-color: var(--emerald); box-shadow: inset 0 4px 0 var(--emerald); }
+.jc .feat-label { margin: -.3rem 0 -.4rem; }
+.jc-top { display: flex; gap: .85rem; align-items: center; }
+.jc-who { min-width: 0; flex: 1; }
+.jc-org { font-weight: 700; font-size: .9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.jc-where { display: flex; align-items: center; flex-wrap: wrap; gap: .1rem .3rem; font-size: .82rem; color: var(--ink-soft); margin-top: .1rem; }
+.jc-where svg { width: 14px; height: 14px; flex-shrink: 0; }
+.jc-where span { margin-left: .35rem; padding-left: .55rem; border-left: 1px solid var(--line); }
+.jc h3 { font-size: 1.12rem; line-height: 1.3; text-wrap: pretty; }
+.jc h3 .tag { margin-left: .4rem; vertical-align: 2px; }
+.jc-sum { font-size: .88rem; color: var(--ink-soft); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.jc-secs { list-style: none; display: flex; flex-wrap: wrap; gap: .35rem; }
+.jc-secs button {
+  display: inline-flex; align-items: center; gap: .3rem; font: inherit; font-size: .76rem; font-weight: 600;
+  color: var(--emerald-deeper); background: var(--emerald-soft); border: 0; border-radius: 999px; padding: .28rem .65rem; cursor: pointer;
+}
+.jc-secs button:hover { background: #d3efe3; }
+.jc-secs svg { width: 13px; height: 13px; }
+.jc-acts { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; margin-top: auto; padding-top: .9rem; border-top: 1px dashed var(--line); }
+.jc-icons { margin-left: auto; display: flex; gap: .4rem; }
+
+/* days-left clock */
+.jc-clock { flex-shrink: 0; min-width: 62px; text-align: center; border-radius: 12px; padding: .45rem .4rem .4rem; background: var(--emerald-soft); border: 1px solid #c4e8d8; }
+.jc-clock b { display: block; font-size: 1.4rem; line-height: 1; font-weight: 800; color: var(--emerald-deeper); letter-spacing: -.03em; }
+.jc-clock b.w { font-size: .95rem; line-height: 1.45rem; }
+.jc-clock span { display: block; font-size: .66rem; font-weight: 700; color: var(--emerald-dark); margin-top: .2rem; line-height: 1.1; }
+.jc-clock[data-lvl="soon"] { background: #fff4d6; border-color: #f1d58a; }
+.jc-clock[data-lvl="soon"] b, .jc-clock[data-lvl="soon"] span { color: #8a5a00; }
+.jc-clock[data-lvl="now"] { background: #fde8ec; border-color: #f6b8c4; }
+.jc-clock[data-lvl="now"] b, .jc-clock[data-lvl="now"] span { color: #b4234a; }
+
+/* employers hiring now */
+.emp-chips { display: flex; flex-wrap: wrap; gap: .5rem; }
+.emp-chip {
+  display: flex; align-items: center; gap: .6rem; font: inherit; text-align: left; color: var(--ink); cursor: pointer;
+  background: #fff; border: 1.5px solid var(--line); border-radius: 12px; padding: .4rem .85rem .4rem .4rem;
+}
+.emp-chip:hover { border-color: var(--blue); }
+.emp-chip > span:last-child { font-weight: 700; font-size: .85rem; line-height: 1.2; }
+.emp-chip small { display: block; font-weight: 500; color: var(--ink-soft); font-size: .76rem; }
+.org-mark.sm { width: 34px; height: 34px; font-size: .95rem; border-radius: 8px; }
+
+@media (max-width: 860px) { .job-list { grid-template-columns: 1fr; } }
+@media (max-width: 600px) {
+  .jc { padding: 1.05rem 1rem 1rem; }
+  .jc-acts { flex-wrap: nowrap; gap: .4rem; }
+  .jc-acts .btn { flex: 1 1 0; min-width: 0; padding-inline: .45rem; font-size: .8rem; white-space: nowrap; }
+  .jc-icons { gap: .35rem; }
+  .jc-icons .btn-icon { width: 36px; height: 36px; }
+}

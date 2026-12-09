@@ -148,6 +148,11 @@
     <ul class="job-list" id="job-list"></ul>
     <div class="jobs-more"><button class="btn btn-ghost" type="button" id="jobs-more" hidden>Show more openings</button></div>
 
+    <div class="regions" id="employers" hidden>
+      <h3>Employers hiring now</h3>
+      <div class="emp-chips" id="emp-chips"></div>
+    </div>
+
     <div class="regions" id="regions" hidden>
       <h3>Browse by location</h3>
       <div class="region-chips" id="region-chips"></div>
@@ -304,7 +309,7 @@
 <script>
 (function () {
   const WA = 'https://wa.me/255757789319?text=';
-  const PAGE = 6;
+  const PAGE = 8;
   const TYPES = ['job', 'abroad', 'scholarship', 'internship'];
   const FILTERS = TYPES.concat(['saved']);
   // sectors: key -> [label, svg paths]. Keys must match `sector` in data/jobs.js
@@ -456,55 +461,57 @@
 
   [...new Set(all.map(j => j.location))].sort().forEach(l => whereIn.add(new Option(l, l)));
 
-  function orgMark(j) {
-    return j.logo
-      ? `<span class="org-mark"><img src="${esc(j.logo)}" alt=""></span>`
-      : `<span class="org-mark${j.gov ? ' gov' : ''}" aria-hidden="true">${esc(initial(j.org))}</span>`;
+  // employer mark: logo if we have one, otherwise the first letter on a colour picked from the name
+  const TINTS = [['#e8f0fb', '#004aad'], ['#e7f7f0', '#047857'], ['#fff3d6', '#8a5a00'], ['#efeafd', '#5b3fc4'], ['#fde8ec', '#b4234a'], ['#e3f3f7', '#0e6f8a']];
+  function orgMark(j, cls) {
+    if (j.logo) return `<span class="org-mark ${cls || ''}"><img src="${esc(j.logo)}" alt=""></span>`;
+    let h = 0; for (const c of String(j.org)) h = (h * 31 + c.charCodeAt(0)) >>> 0;
+    const [bg, fg] = j.gov ? ['#e9edf5', '#0d1b3d'] : TINTS[h % TINTS.length];
+    return `<span class="org-mark ${cls || ''}" style="background:${bg};color:${fg}" aria-hidden="true">${esc(initial(j.org))}</span>`;
   }
 
-  // one opening; inGroup = shown under its employer's card, so no logo or employer name
-  function row(j, inGroup) {
-    const soon = daysFrom(j.deadline) <= 3;
+  // the countdown block: days left, coloured by how close the deadline is
+  function countdown(j) {
+    const n = daysFrom(j.deadline);
+    const lvl = n <= 1 ? 'now' : n <= 3 ? 'soon' : 'ok';
+    const big = n === 0 ? 'Today' : n === 1 ? '1' : n <= 60 ? String(n) : fmt(j.deadline);
+    const small = n === 0 ? 'last day' : n === 1 ? 'day left' : n <= 60 ? 'days left' : 'deadline';
+    return `<div class="jc-clock" data-lvl="${lvl}" title="Deadline: ${fmtLong(j.deadline)}"><b${/^\d+$/.test(big) ? '' : ' class="w"'}>${big}</b><span>${small}</span></div>`;
+  }
+
+  const PIN = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>';
+
+  // one opening as a card
+  function card(j) {
     const isNew = -daysFrom(j.posted) <= 1;
     const isSaved = saved.has(j.id);
     const ask = encodeURIComponent(`Hello KaziLinks, I want my CV ready for: ${j.title} at ${j.org} (${j.location}).`);
     // every opening has its own page (built by zana/jenga-kurasa.js) with the full how-to-apply
     const jobPage = 'kazi/' + j.id.slice(4) + '.html';
-    const advert = j.link
-      ? `<a class="btn btn-ghost btn-sm" href="${esc(j.link)}" target="_blank" rel="noopener">View advert</a>`
-      : `<a class="btn btn-ghost btn-sm" href="${jobPage}#apply">How to apply</a>`;
     const pageUrl = new URL(jobPage, location.href).href;
     const shareMsg = encodeURIComponent(`${j.title} at ${j.org}, ${j.location}. ${dueText(j.deadline)}.\n${pageUrl}\n\nSeen on KaziLinks`);
     const share = `<a class="btn-icon btn-share" href="https://wa.me/?text=${shareMsg}" target="_blank" rel="noopener" aria-label="Share ${esc(j.title)} on WhatsApp" title="Share on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg></a>`;
     const save = `<button type="button" class="btn-icon btn-save" data-save="${j.id}" aria-pressed="${isSaved}" aria-label="Save ${esc(j.title)}" title="${isSaved ? 'Saved' : 'Save for later'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.7 4.5c2.1 0 3.6 1.2 4.3 2.4h2c.7-1.2 2.2-2.4 4.3-2.4 3.7 0 5.8 3.8 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg></button>`;
-    const mark = inGroup ? '' : orgMark(j);
-    const orgLine = inGroup
-      ? (j.field ? `<div class="org"><span class="field-tag">${esc(j.field)}</span></div>` : '')
-      : `<div class="org">${esc(j.org)}${j.field ? ' <span class="field-tag">' + esc(j.field) + '</span>' : ''}</div>`;
-    const reqs = Array.isArray(j.requirements) ? j.requirements : [];
-    const info = (j.summary || reqs.length || j.howToApply) ? `
-      <details class="job-info">
-        <summary>Details</summary>
-        <div class="job-info-body">
-          ${j.summary ? `<p>${esc(j.summary)}</p>` : ''}
-          ${reqs.length ? `<h4>What they ask for</h4><ul>${reqs.map(r => `<li>${esc(r)}</li>`).join('')}</ul>` : ''}
-          ${j.howToApply ? `<h4>How to apply</h4><p>${esc(j.howToApply)}</p>` : ''}
-          <p class="deadline">Deadline: ${fmtLong(j.deadline)}</p>
-        </div>
-      </details>` : '';
+    const tags = (j.gov ? '<span class="tag tag-gov">GOV</span>' : '') + (isNew ? '<span class="tag tag-new">New</span>' : '') + (j.sample ? '<span class="tag tag-sample">Sample</span>' : '');
     return `
-    <li class="job${j.featured ? ' featured' : ''}" id="${j.id}">
-      <div class="job-main">
-        ${mark}
-        <div>
-          ${j.featured ? '<span class="feat-label">Featured</span>' : ''}
-          <h3><a class="job-link" href="${jobPage}">${esc(j.title)}</a>${j.gov ? '<span class="tag tag-gov">GOV</span>' : ''}${isNew ? '<span class="tag tag-new">New</span>' : ''}${j.sample ? '<span class="tag tag-sample">Sample</span>' : ''}</h3>
-          ${orgLine}
+    <li class="jc${j.featured ? ' featured' : ''}" id="${j.id}">
+      ${j.featured ? '<span class="feat-label">Featured</span>' : ''}
+      <div class="jc-top">
+        ${orgMark(j)}
+        <div class="jc-who">
+          <p class="jc-org">${esc(j.org)}</p>
+          <p class="jc-where">${PIN}${esc(j.location)}<span>${TYPE_LABEL[j.type] || 'Opening'}</span></p>
         </div>
+        ${countdown(j)}
       </div>
-      <div class="where">${esc(j.location)}<small>${TYPE_LABEL[j.type] || 'Opening'}, posted ${postedText(j.posted).toLowerCase()}</small></div>
-      <div class="due"><b>${dueText(j.deadline)}</b>${soon ? '<span class="tag tag-soon">Closing soon</span>' : ''}</div>
-      <div class="acts">${advert}<a class="btn btn-wa btn-sm" href="${WA + ask}" target="_blank" rel="noopener">Get my CV ready</a>${save}${share}</div>${info}
+      <h3><a class="job-link" href="${jobPage}">${esc(j.title)}</a>${tags}</h3>
+      ${j.summary ? `<p class="jc-sum">${esc(j.summary)}</p>` : ''}
+      <ul class="jc-secs">${j.secs.map(k => `<li><button type="button" data-sec="${k}">${icon(k)}${SECTORS[k][0]}</button></li>`).join('')}</ul>
+      <div class="jc-acts">
+        <a class="btn btn-primary btn-sm" href="${jobPage}">How to apply</a>
+        <a class="btn btn-wa btn-sm" href="${WA + ask}" target="_blank" rel="noopener">Get my CV ready</a>
+        <span class="jc-icons">${save}${share}</span>
+      </div>
     </li>`;
   }
 
@@ -517,28 +524,6 @@
       (!where || j.location === where) &&
       (!q || norm([j.title, j.org, j.field, j.location, j.summary].concat(j.secs.map(k => SECTORS[k][0])).join(' ')).includes(q)));
     if (sortBy === 'soon') items.sort((a, b) => day(a.deadline) - day(b.deadline) || a.order - b.order);
-
-    // employers with 2+ openings get one card; the card sits where its first opening would be
-    const groups = [], byOrg = {};
-    items.forEach(j => {
-      const k = norm(j.org).trim();
-      if (byOrg[k]) byOrg[k].push(j); else groups.push(byOrg[k] = [j]);
-    });
-    let html = '', count = 0;
-    for (const g of groups) {
-      if (count >= shown) break;
-      count += g.length;
-      if (g.length === 1) { html += row(g[0]); continue; }
-      const first = g.map(j => j.deadline).sort()[0];
-      html += `
-    <li class="emp">
-      <div class="emp-head">
-        ${orgMark(g[0])}
-        <div><h3>${esc(g[0].org)}</h3><small>${g.length} openings, first one ${dueText(first).replace(/^Closes/, 'closes')}</small></div>
-      </div>
-      <ul class="emp-jobs">${g.map(j => row(j, true)).join('')}</ul>
-    </li>`;
-    }
 
     const n = items.length;
     const scope = [sector ? SECTORS[sector][0] : '', where].filter(Boolean).join(', ');
@@ -554,8 +539,8 @@
       const what = (current === 'all' ? 'openings' : FILTER_LABEL[current]) + (sector ? ' in ' + SECTORS[sector][0] : '');
       empty = `<li class="jobs-empty">No open ${what} right now. New ones are posted every morning, or <a href="${WA + encodeURIComponent('Hello KaziLinks, please tell me when new openings are posted.')}" target="_blank" rel="noopener">ask us on WhatsApp</a> to tell you first.</li>`;
     }
-    list.innerHTML = html || empty;
-    more.hidden = count >= n;
+    list.innerHTML = items.slice(0, shown).map(card).join('') || empty;
+    more.hidden = n <= shown;
     govNote.hidden = sector !== 'gov';
     updateSavedBtn();
   }
@@ -571,8 +556,10 @@
   filterBtns.forEach(b => b.addEventListener('click', () => setFilter(b.dataset.f)));
   more.addEventListener('click', () => { shown += PAGE; render(); });
 
-  // save / unsave
+  // save / unsave; sector chip on a card
   list.addEventListener('click', e => {
+    const sc = e.target.closest('[data-sec]');
+    if (sc) { setSector(sc.dataset.sec); document.getElementById('sectors').scrollIntoView({ block: 'start' }); return; }
     const b = e.target.closest('[data-save]'); if (!b) return;
     const id = b.dataset.save;
     if (saved.has(id)) saved.delete(id); else saved.add(id);
@@ -595,6 +582,22 @@
     document.getElementById('region-chips').addEventListener('click', e => {
       const c = e.target.closest('[data-where]'); if (!c) return;
       whereIn.value = c.dataset.where; qIn.value = ''; sector = '';
+      setFilter('all'); setSector('');
+      document.getElementById('jobs-search').scrollIntoView({ block: 'start' });
+    });
+  }
+
+  /* ── Employers hiring now: tap one to see only their openings ── */
+  const byOrg = {};
+  all.forEach(j => { (byOrg[j.org] = byOrg[j.org] || []).push(j); });
+  const orgs = Object.keys(byOrg).sort((a, b) => byOrg[b].length - byOrg[a].length || a.localeCompare(b)).slice(0, 12);
+  if (orgs.length > 1) {
+    const box = document.getElementById('emp-chips');
+    box.innerHTML = orgs.map(o => `<button type="button" class="emp-chip" data-org="${esc(o)}">${orgMark(byOrg[o][0], 'sm')}<span>${esc(o)}<small>${byOrg[o].length} ${byOrg[o].length === 1 ? 'opening' : 'openings'}</small></span></button>`).join('');
+    document.getElementById('employers').hidden = false;
+    box.addEventListener('click', e => {
+      const c = e.target.closest('[data-org]'); if (!c) return;
+      qIn.value = c.dataset.org; whereIn.value = '';
       setFilter('all'); setSector('');
       document.getElementById('jobs-search').scrollIntoView({ block: 'start' });
     });
