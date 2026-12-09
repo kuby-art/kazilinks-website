@@ -10,6 +10,7 @@ window.KAZI_SW = (function () {
     'Skip to content': 'Ruka hadi maudhui',
     'Menu': 'Menyu',
     'Close': 'Funga',
+    'Home': 'Mwanzo',
     'Recent jobs': 'Kazi mpya',
     'Services': 'Huduma',
     'Study & work abroad': 'Soma na fanya kazi nje',

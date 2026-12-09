@@ -3,8 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://*.goatcounter.com; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>KaziLinks: Recent jobs, scholarships and CV help in Tanzania</title>
 <meta name="description" content="New jobs and scholarships in Tanzania and abroad, posted every day, plus CV, cover letter and application help from KaziLinks.">
+<link rel="canonical" href="https://kuby-art.github.io/kazilinks-website/kazilinks.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="KaziLinks">
 <meta property="og:title" content="KaziLinks: Recent jobs, scholarships and CV help in Tanzania">
@@ -18,6 +21,7 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kuby-art.github.io/kazilinks-website/#org","name":"KaziLinks","url":"https://kuby-art.github.io/kazilinks-website/kazilinks.html","logo":"https://kuby-art.github.io/kazilinks-website/assets/apple-touch-icon.png","areaServed":"TZ","description":"Jobs, scholarships and CV help for Tanzanians."},{"@type":"WebSite","@id":"https://kuby-art.github.io/kazilinks-website/#site","name":"KaziLinks","url":"https://kuby-art.github.io/kazilinks-website/kazilinks.html","inLanguage":["en","sw"],"publisher":{"@id":"https://kuby-art.github.io/kazilinks-website/#org"}}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,6 +39,7 @@
     </button>
     <nav aria-label="Main">
       <ul class="menu" id="menu">
+        <li><a href="kazilinks.html" aria-current="page">Home</a></li>
         <li><a href="kazilinks.html#recent-jobs">Recent jobs</a></li>
         <li><a href="services.html">Services</a></li>
         <li><a href="global.html">Study &amp; work abroad</a></li>
@@ -331,7 +336,7 @@
 <script>
 (function () {
   const WA = 'https://wa.me/255757789319?text=';
-  const PAGE = 8;
+  const PAGE = 9;
   const TYPES = ['job', 'abroad', 'scholarship', 'internship'];
   const FILTERS = TYPES.concat(['saved']);
   // sectors: key -> [label, svg paths]. Keys must match `sector` in data/jobs.js
@@ -397,8 +402,11 @@
       const secs = [].concat(j.sector || []).filter(k => SECTORS[k] && k !== 'gov');
       if (j.gov) secs.push('gov');
       if (!secs.length) secs.push('other');
-      const logo = j.logo || (window.kaziLogo ? window.kaziLogo(j.org) : "");
-      return Object.assign({ id, secs, order: i }, j, logo ? { logo } : {});
+      // only our own logo files and plain web links are used (zana/ukaguzi.js checks the data too)
+      let logo = j.logo || (window.kaziLogo ? window.kaziLogo(j.org) : '');
+      if (!/^assets\/logos\/[a-z0-9._-]+\.(png|svg|webp|jpe?g)$/i.test(logo)) logo = '';
+      const link = /^https?:\/\//i.test(j.link || '') ? j.link : '';
+      return Object.assign({ id, secs, order: i }, j, { logo, link });
     })
     .sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || day(b.posted) - day(a.posted) || a.order - b.order);
   const newest = all.slice().sort((a, b) => day(b.posted) - day(a.posted));
