@@ -48,6 +48,84 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Head of Human Resources and Administration",
+    org: "AML Finance Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-23",
+    link: "https://amlfinance.co.tz",
+    field: "Human Resources",
+    sector: ["banking", "admin"],
+    summary: "Senior leadership role on the Executive Management Committee, leading HR, staff productivity, administration and management of AML Tower.",
+    requirements: [
+      "At least 10 years of relevant experience, 5 of them in management",
+      "Relevant bachelor's degree",
+      "Proven record of turning people strategy into business results",
+      "Strong HR expertise and knowledge of Tanzanian employment law"
+    ],
+    howToApply: "Email your CV and a short cover letter with two examples of how your leadership improved business performance to reginald.m@amlfinance.co.tz, subject \"Head of Human Resources and Administration\", before 23 December 2026."
+  },
+  {
+    title: "Business Studies Teacher",
+    org: "Istiqaama Tanga Islamic Secondary School",
+    location: "Tanga",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-30",
+    link: "https://www.istiqaamatz.org",
+    field: "Teaching",
+    sector: "education",
+    summary: "Full-time teacher of Business Studies for O-Level students at an Islamic secondary school in Tanga.",
+    requirements: [
+      "Bachelor's degree or higher",
+      "At least three years of teaching experience, able to teach O-Level",
+      "Muslim with good moral values",
+      "Aged 25 to 40 years",
+      "Ready to work full time"
+    ],
+    howToApply: "Send your application by WhatsApp to +255 771 434 949 before 30 December 2026."
+  },
+  {
+    title: "Office Secretary",
+    org: "Chengason Automotive",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-12",
+    link: "https://www.chengasonautomotive.co.tz",
+    field: "Secretarial & Office Administration",
+    sector: "admin",
+    summary: "Full-time secretary handling office administration and front-desk duties at an automotive and machinery company.",
+    requirements: [
+      "Diploma or certificate in Secretarial Studies, Office Administration or a related field",
+      "Good spoken and written English and Swahili",
+      "Good computer skills, especially Word, Excel and Outlook",
+      "Well organised, able to multitask and manage time",
+      "Honest, discreet and attentive to detail"
+    ],
+    howToApply: "Email your CV to info@chengasonautomotive.co.tz before 12 December 2026."
+  },
+  {
+    title: "Pharmaceutical Technician",
+    org: "Caica Pharmacy",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-09",
+    deadline: "2026-12-15",
+    link: "",
+    field: "Pharmacy",
+    sector: "health",
+    summary: "Pharmaceutical technician role at a community pharmacy, with posting to any of its branches.",
+    requirements: [
+      "Certificate of enrollment",
+      "Experience working in a community pharmacy",
+      "Able to work with little supervision",
+      "Willing to work at any branch"
+    ],
+    howToApply: "Email your application to caicapharmacy@gmail.com before 15 December 2026."
+  },
+  {
     title: "Direct Sales Agent (52 posts)",
     org: "National Insurance Corporation (NIC)",
     location: "Tanzania",
