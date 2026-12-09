@@ -537,7 +537,7 @@
       </div>
       <h3><a class="job-link" href="${jobPage}">${esc(j.title)}</a>${tags}</h3>
       ${j.summary ? `<p class="jc-sum">${esc(j.summary)}</p>` : ''}
-      <ul class="jc-secs">${j.secs.map(k => `<li><button type="button" data-sec="${k}">${icon(k)}${SECTORS[k][0]}</button></li>`).join('')}</ul>
+      <ul class="jc-secs">${j.secs.filter(k => k !== 'gov').map(k => `<li><button type="button" data-sec="${k}">${icon(k)}${SECTORS[k][0]}</button></li>`).join('')}</ul>
       <div class="jc-acts">
         <a class="btn btn-primary btn-sm" href="${jobPage}">How to apply</a>
         <a class="btn btn-wa btn-sm" href="${WA + ask}" target="_blank" rel="noopener">Get my CV ready</a>

@@ -815,15 +815,28 @@ button, input, select, textarea { font: inherit; letter-spacing: inherit; color:
 @media (max-width: 980px) { .cvcheck { grid-template-columns: 1fr; } .chat { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .chat { transform: none; } }
 
-/* three cards per row on wide screens */
+/* three cards per row on wide screens, compact so 3 rows fit one screen */
 @media (min-width: 1100px) {
-  .job-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-  .jc { padding: 1.1rem 1.1rem 1rem; gap: .7rem; }
-  .jc .org-mark { width: 42px; height: 42px; }
-  .jc h3 { font-size: 1.04rem; }
-  .jc-clock { min-width: 56px; }
-  .jc-acts { flex-wrap: nowrap; gap: .4rem; }
-  .jc-acts .btn { flex: 1 1 0; min-width: 0; padding-inline: .5rem; font-size: .8rem; white-space: nowrap; }
-  .jc-icons { gap: .35rem; }
-  .jc-icons .btn-icon { width: 36px; height: 36px; }
+  .job-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .75rem; }
+  .jc { padding: .8rem .9rem .75rem; gap: .45rem; border-radius: 14px; }
+  .jc-top { gap: .65rem; }
+  .jc .org-mark { width: 36px; height: 36px; border-radius: 9px; font-size: 1rem; }
+  .jc-org { font-size: .84rem; }
+  .jc-where { font-size: .76rem; margin-top: 0; }
+  .jc-where svg { width: 12px; height: 12px; }
+  .jc-clock { min-width: 50px; padding: .3rem .35rem; border-radius: 10px; }
+  .jc-clock b { font-size: 1.12rem; }
+  .jc-clock b.w { font-size: .8rem; line-height: 1.12rem; }
+  .jc-clock span { font-size: .6rem; margin-top: .1rem; }
+  .jc h3 { font-size: .98rem; line-height: 1.28; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .jc h3 .tag { font-size: .66rem; }
+  .jc-sum { font-size: .8rem; line-height: 1.4; }
+  .jc-secs { gap: .3rem; }
+  .jc-secs button { font-size: .7rem; padding: .18rem .55rem; }
+  .jc-secs svg { width: 11px; height: 11px; }
+  .jc-acts { flex-wrap: nowrap; gap: .35rem; padding-top: .6rem; }
+  .jc-acts .btn { flex: 1 1 0; min-width: 0; padding: .5rem .45rem; font-size: .78rem; white-space: nowrap; }
+  .jc-icons { gap: .3rem; }
+  .jc-icons .btn-icon { width: 32px; height: 32px; }
+  .jc-icons .btn-icon svg { width: 15px; height: 15px; }
 }
