@@ -456,17 +456,25 @@ button, input, select, textarea { font: inherit; letter-spacing: inherit; color:
 .steps p { font-size: .94rem; color: var(--ink-soft); }
 .steps.five { grid-template-columns: repeat(5, 1fr); gap: 1.5rem; }
 
-/* ── Dark band (employers / closing call) ── */
+/* ── Closing band: brand blue with a blue-toned photo fading in from the right ── */
 .band {
-  color: #fff; padding: 5rem 0;
-  background:
-    radial-gradient(circle at 85% 20%, rgba(5,150,105,.28), transparent 45%),
-    radial-gradient(circle at 10% 110%, rgba(0,74,173,.55), transparent 55%),
-    linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px) 0 0 / 44px 44px,
-    linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px) 0 0 / 44px 44px,
-    var(--night);
+  position: relative; isolation: isolate; overflow: hidden;
+  color: #fff; padding: 5.5rem 0;
+  background: linear-gradient(100deg, var(--blue-dark) 0%, #003a96 45%, var(--blue) 100%);
+}
+.band::before {
+  content: ""; position: absolute; inset: 0 0 0 auto; width: 46%; z-index: -1;
+  background: url(bg/hero-video-poster.jpg) 62% 8% / cover no-repeat;
+  filter: grayscale(1) contrast(1.15) brightness(1.1); mix-blend-mode: luminosity; opacity: .75;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.6) 35%, #000 70%);
+          mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.6) 35%, #000 70%);
+}
+.band::after {
+  content: ""; position: absolute; inset: auto 0 0 0; height: 4px; z-index: -1;
+  background: linear-gradient(90deg, var(--emerald-bright), var(--emerald) 40%, transparent);
 }
 .band .wrap { display: flex; justify-content: space-between; align-items: center; gap: 2.5rem; flex-wrap: wrap; }
+.band .btn-wa { box-shadow: 0 14px 30px -14px rgba(52,211,153,.7); }
 .band h2 { color: #fff; font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.12; }
 .band p { color: rgba(255,255,255,.75); margin-top: .6rem; max-width: 52ch; }
 .band .btns { display: flex; flex-wrap: wrap; gap: .8rem; }
@@ -610,21 +618,45 @@ button, input, select, textarea { font: inherit; letter-spacing: inherit; color:
 /* ============================================================
    FOOTER
    ============================================================ */
-.site-foot { background: var(--night); color: rgba(255,255,255,.7); padding: 4.5rem 0 2rem; }
+.site-foot {
+  position: relative; isolation: isolate; overflow: hidden;
+  color: rgba(255,255,255,.74); padding: 4.5rem 0 2rem;
+  background:
+    radial-gradient(ellipse at 100% 100%, rgba(5,150,105,.22), transparent 45%),
+    linear-gradient(180deg, #002b73 0%, #001f55 100%);
+}
+/* the chain-link K, oversized and cropped, as a quiet brand mark */
+.site-foot::before {
+  content: ""; position: absolute; right: -90px; bottom: -120px; width: 460px; height: 460px; z-index: -1;
+  background: url(kazilinks-icon-white.svg) center/contain no-repeat; opacity: .05; pointer-events: none;
+}
 .foot-grid { display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
-.foot-brand { display: inline-flex; flex-direction: column; align-items: center; gap: .6rem; text-decoration: none; color: #fff; }
-.foot-brand img { width: 64px; height: 64px; }
-.foot-brand span { font-weight: 800; font-size: 1.35rem; line-height: 1; }
-.foot-desc { margin-top: 1.2rem; font-size: .93rem; max-width: 32ch; }
-.foot-title { font-weight: 700; color: #fff; font-size: .95rem; margin-bottom: 1rem; }
+.foot-brand { display: inline-flex; flex-direction: column; align-items: flex-start; gap: .55rem; text-decoration: none; color: #fff; }
+.foot-brand img { width: 56px; height: 56px; margin-left: -6px; }
+.foot-brand span { font-weight: 800; font-size: 1.45rem; line-height: 1; letter-spacing: -.04em; }
+.foot-brand b { color: var(--emerald-bright); font-weight: 800; }
+.foot-desc { margin-top: 1rem; font-size: .93rem; max-width: 32ch; }
+.foot-wa {
+  display: inline-flex; align-items: center; gap: .55rem; margin-top: 1.3rem; text-decoration: none;
+  color: #fff; font-size: .9rem; padding: .55rem .95rem .55rem .65rem; border-radius: 999px;
+  background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16);
+}
+.foot-wa:hover { background: var(--emerald-dark); border-color: var(--emerald-dark); }
+.foot-wa svg { width: 22px; height: 22px; flex-shrink: 0; }
+.foot-wa svg path:first-child { fill: var(--emerald-bright); }
+.foot-wa b { font-weight: 700; }
+.foot-title { font-weight: 700; color: #fff; font-size: .95rem; margin-bottom: 1rem; display: flex; align-items: center; gap: .5rem; }
+.foot-title::before { content: ""; width: 14px; height: 3px; border-radius: 2px; background: var(--emerald-bright); }
 .foot-links { list-style: none; display: grid; gap: .6rem; }
-.foot-links a { text-decoration: none; color: rgba(255,255,255,.66); font-size: .92rem; }
-.foot-links a:hover { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
+.foot-links a { text-decoration: none; color: rgba(255,255,255,.72); font-size: .92rem; }
+.foot-links a:hover { color: var(--emerald-bright); text-decoration: underline; text-underline-offset: 3px; }
 .foot-bottom {
-  border-top: 1px solid rgba(255,255,255,.12); padding-top: 1.6rem;
+  border-top: 1px solid rgba(255,255,255,.14); padding-top: 1.6rem;
   display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; font-size: .86rem;
 }
 .foot-bottom a { color: #fff; text-underline-offset: 3px; }
+.foot-free { color: rgba(255,255,255,.6); }
+@media (max-width: 720px) { .site-foot { padding-bottom: 6rem; } }
 
 /* Floating WhatsApp */
 .wa-float {
