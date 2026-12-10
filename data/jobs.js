@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Mathematics Primary Teacher",
+    org: "FK International Schools",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2026-12-16",
+    link: "",
+    field: "Teaching",
+    sector: "education",
+    summary: "Teach Mathematics at upper primary level, especially Year 6, at a Cambridge international school, starting January 2027.",
+    requirements: [
+      "Bachelor of Education, preferably in Mathematics",
+      "Good knowledge of the Cambridge primary Mathematics curriculum",
+      "At least 3 years teaching in Cambridge curriculum schools",
+      "Experience teaching upper primary Mathematics, especially Year 6",
+      "Fluent spoken and written English"
+    ],
+    howToApply: "Email your CV, cover letter and academic documents to humanresource@fkschools.sc.tz, or deliver them to the FK International School Pre and Primary Campus, before 16 December 2026."
+  },
+  {
     title: "Assistant Architect",
     org: "I.2e Construction Solutions",
     location: "Arusha",
