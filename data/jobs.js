@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Sales and Store Operation Officer",
+    org: "BuyNowTZ",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2026-12-15",
+    link: "",
+    field: "Sales",
+    sector: ["sales", "ict"],
+    summary: "Sell tech gadgets and accessories, run daily shop operations and stock, create social media content and follow up customers to meet sales targets.",
+    requirements: [
+      "Women aged 21 to 30",
+      "Diploma or degree in Marketing, Business, Sales or a related field",
+      "Fluent in English and Swahili",
+      "Good knowledge of smartphones, tech products and accessories",
+      "Strong communication, customer service and sales skills"
+    ],
+    howToApply: "Send your CV and a professional photo to Buynowtz1@gmail.com or WhatsApp 0656 807 483 before 15 December 2026."
+  },
+  {
     title: "Head of Human Resources and Administration",
     org: "AML Finance Limited",
     location: "Dar es Salaam",
