@@ -48,6 +48,151 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Assistant Architect",
+    org: "I.2e Construction Solutions",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2026-12-15",
+    link: "",
+    field: "Architecture",
+    sector: "engineering",
+    summary: "Help design company building projects, prepare schematic drawings, inspect sites and present designs to clients. Salary 900,000 to 1,200,000 TZS.",
+    requirements: [
+      "Bachelor's degree in Architecture or Architectural Technology",
+      "Skilled in 3Ds Max, D5 Render or Archicad",
+      "Good at 3D visualization and rendering",
+      "Architectural portfolio"
+    ],
+    howToApply: "Email your CV, academic certificates and architectural portfolio to i.2econstructionsolutions@gmail.com before 15 December 2026."
+  },
+  {
+    title: "Accountant (Intern)",
+    org: "Active Mama",
+    location: "Tanzania",
+    type: "internship",
+    posted: "2026-12-10",
+    deadline: "2026-12-15",
+    link: "",
+    field: "Accounting",
+    sector: "banking",
+    summary: "Internship for accountants joining the Active Mama team.",
+    howToApply: "Send your CV to mamaactive7@gmail.com before 15 December 2026."
+  },
+  {
+    title: "Sales Engineer",
+    org: "Niajiri (for a client company)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2026-12-14",
+    link: "https://match.niajiri.africa/",
+    field: "Sales",
+    sector: ["sales", "engineering"],
+    summary: "Find and win new B2B clients for electrical, valve and instrumentation products, meet sales targets and look after customer relationships.",
+    requirements: [
+      "Experience in B2B sales of high and low voltage electrical equipment",
+      "Experience preparing tender submissions",
+      "5 years of relevant experience and good market knowledge",
+      "Strong communication and people skills",
+      "Customer-focused problem solver"
+    ],
+    howToApply: "Apply online through Niajiri at https://match.niajiri.africa/ before 14 December 2026."
+  },
+  {
+    title: "Miller",
+    org: "Kijenge Animal Products Limited (KAPL)",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2026-12-19",
+    link: "https://match.niajiri.africa/",
+    field: "Production",
+    sector: ["agriculture", "engineering"],
+    summary: "Set up, calibrate, clean and test milling and production machines at an agro-processing factory so production runs smoothly.",
+    requirements: [
+      "Degree or VETA training in Production Technology, Grain Milling, Mechanical Engineering or related field",
+      "3 to 5 years operating and maintaining industrial production machines",
+      "Experience in a maize flour mill or grain processing plant is an advantage"
+    ],
+    howToApply: "Apply online through Niajiri at https://match.niajiri.africa/ before 19 December 2026."
+  },
+  {
+    title: "Country Manager, Ethiopia",
+    org: "Niajiri (for a client company)",
+    location: "Ethiopia",
+    type: "abroad",
+    posted: "2026-12-10",
+    deadline: "2026-12-18",
+    link: "https://match.niajiri.africa/",
+    field: "Management",
+    sector: "banking",
+    summary: "Lead a digital payments company's business in Ethiopia, starting with over-the-counter trading and growing into full payment services.",
+    requirements: [
+      "Must be an Ethiopian citizen",
+      "Bachelor's degree in Business, Finance, Economics, Accounting, IS, Sales or related field",
+      "3 to 5 years in a senior leadership role",
+      "Fintech, banking, payments or treasury experience is an advantage"
+    ],
+    howToApply: "Apply online through Niajiri at https://match.niajiri.africa/ before 18 December 2026."
+  },
+  {
+    title: "Compliance Officer",
+    org: "GCA Pay Limited",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2026-12-24",
+    link: "https://match.niajiri.africa/",
+    field: "Banking & Finance",
+    sector: ["banking", "legal"],
+    summary: "Handle KYC, sanctions screening, transaction monitoring and document checks for a payments and foreign exchange company.",
+    requirements: [
+      "Bachelor's degree in Law, Finance, Accounting, Banking, Economics, Risk or related field",
+      "At least 5 years in compliance, AML/CFT, financial crime or risk",
+      "2 years in fintech, payments, banking, forex or remittances preferred"
+    ],
+    howToApply: "Apply online through Niajiri at https://match.niajiri.africa/ before 24 December 2026."
+  },
+  {
+    title: "Full Stack Developer",
+    org: "GCA Pay Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2026-12-24",
+    link: "https://match.niajiri.africa/",
+    field: "ICT",
+    sector: ["banking", "ict"],
+    summary: "Build and maintain secure web apps and backend services for a digital payments company, from design to deployment.",
+    requirements: [
+      "Qualification in Computer Science, Software Engineering, IT or equivalent experience",
+      "Proven work with React and TypeScript",
+      "Strong in Node.js/NestJS, Java/Spring Boot or PHP/Laravel",
+      "5 years with REST APIs, databases, authentication and automated testing"
+    ],
+    howToApply: "Apply online through Niajiri at https://match.niajiri.africa/ before 24 December 2026."
+  },
+  {
+    title: "Site Operations Manager",
+    org: "Niajiri (for a client company)",
+    location: "Simiyu",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2027-01-13",
+    link: "https://match.niajiri.africa/",
+    field: "Engineering",
+    sector: ["engineering", "mining"],
+    summary: "Lead all site work full-time, turning project plans into safe, on-time delivery and managing staff, materials and equipment.",
+    requirements: [
+      "Degree or diploma in Civil, Electrical or Mechanical Engineering",
+      "ERB registration",
+      "At least 7 years of experience on REA projects",
+      "Experience managing large multi-disciplinary site teams"
+    ],
+    howToApply: "Apply online through Niajiri at https://match.niajiri.africa/ before 13 January 2027."
+  },
+  {
     title: "Sales and Store Operation Officer",
     org: "BuyNowTZ",
     location: "Dar es Salaam",
