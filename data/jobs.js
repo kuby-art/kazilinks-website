@@ -48,6 +48,25 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Business Manager",
+    org: "Mwananchi Communications Ltd (MCL)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2026-12-31",
+    link: "https://careers.mcl.co.tz",
+    field: "Business Development & Sales",
+    sector: ["media", "sales"],
+    summary: "Drive business growth and revenue for a major newspaper and media company by building strong client relationships.",
+    requirements: [
+      "Bachelor's degree in Business Administration, Marketing, Sales or a related field",
+      "Proven experience in business development, sales or commercial management",
+      "Strong record of growing revenue and meeting business targets",
+      "Excellent relationship management, negotiation and communication skills"
+    ],
+    howToApply: "Apply online at https://careers.mcl.co.tz or email hrm@tz.nationmedia.com before 31 December 2026."
+  },
+  {
     title: "Project Manager",
     org: "Camara Education Tanzania",
     location: "Tanzania",
