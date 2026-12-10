@@ -48,6 +48,99 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Sales & Marketing Executive",
+    org: "Afrimotion Mobility Ltd",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2026-12-18",
+    link: "",
+    field: "Sales & Marketing",
+    sector: ["sales", "media"],
+    summary: "Permanent job at Mwenge finding new customers for bajajs, tricycles and electric motorbikes and running the company's Instagram, Facebook and TikTok. Pay is TZS 300,000 a month, TZS 100,000 a week field allowance and 2% commission on sales.",
+    requirements: [
+      "Form Four education or higher",
+      "Sales or marketing experience is an advantage",
+      "Able to use a smartphone, social media and CapCut",
+      "Confident, creative and hardworking"
+    ],
+    howToApply: "Email your CV to afrimotiontz@gmail.com before 18 December 2026. Do not pay anyone for this job."
+  },
+  {
+    title: "Head of Circulation",
+    org: "Mwananchi Communications Ltd (MCL)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2026-12-15",
+    link: "https://careers.mcl.co.tz",
+    field: "Distribution & Sales",
+    sector: ["media", "logistics"],
+    summary: "Senior role leading the distribution network for a major newspaper and media company and growing its circulation revenue.",
+    requirements: [
+      "Bachelor's degree in Business Administration, Marketing, Supply Chain, Logistics, Commerce or a related field",
+      "At least 7 years of relevant experience, 3 of them in senior leadership",
+      "Proven record managing large distribution networks and growing revenue"
+    ],
+    howToApply: "Apply online at https://careers.mcl.co.tz or email hrm@tz.nationmedia.com before 15 December 2026."
+  },
+  {
+    title: "Cashier (Intern, 2 posts)",
+    org: "Maisha na Murua",
+    location: "Tanzania",
+    type: "internship",
+    posted: "2026-12-10",
+    deadline: "2026-12-11",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["banking", "sales"],
+    summary: "Internship for two women to learn cashier work: taking payments, keeping accurate transaction records and helping customers.",
+    requirements: [
+      "Women only",
+      "Diploma or degree in Finance, Accounting or a related field",
+      "Good maths and basic computer skills",
+      "Good communication and customer service skills",
+      "Honest, trustworthy and careful with cash"
+    ],
+    howToApply: "Send your CV by WhatsApp to +255 627 965 595 before 11 December 2026."
+  },
+  {
+    title: "Administrative Assistant",
+    org: "East, Central and Southern Africa Health Community (ECSA-HC)",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2027-01-29",
+    link: "",
+    field: "Administration",
+    sector: ["health", "admin"],
+    summary: "Give administrative and communication support to the ECSA College of Obstetrics and Gynaecology (ECSACOG), handling records, letters and meetings.",
+    requirements: [
+      "Aged 18 years or above",
+      "Good at managing records, correspondence and meetings",
+      "Able to help coordinate college activities"
+    ],
+    howToApply: "Full details and how to apply are on the ECSA-HC website (ecsahc.org) or the ECSACOG website (ecsacog.org). Apply before 29 January 2027."
+  },
+  {
+    title: "Training and Examination Assistant",
+    org: "East, Central and Southern Africa Health Community (ECSA-HC)",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2027-01-29",
+    link: "",
+    field: "Training & Education",
+    sector: ["health", "education"],
+    summary: "Support trainee registration, programme management, e-learning platforms and exams at the ECSA College of Obstetrics and Gynaecology (ECSACOG).",
+    requirements: [
+      "Aged 18 years or above",
+      "Able to run e-learning platforms and exams",
+      "Able to give logistical and technical support for training"
+    ],
+    howToApply: "Full details and how to apply are on the ECSA-HC website (ecsahc.org) or the ECSACOG website (ecsacog.org). Apply before 29 January 2027."
+  },
+  {
     title: "Mathematics Primary Teacher",
     org: "FK International Schools",
     location: "Tanzania",
