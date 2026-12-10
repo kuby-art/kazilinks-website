@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Project Manager",
+    org: "Camara Education Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-10",
+    deadline: "2026-12-15",
+    link: "https://camara.or.tz/Careers",
+    field: "Project Management",
+    sector: ["education", "ngo"],
+    summary: "Lead technology-based learning programmes in schools and work with local education authorities.",
+    requirements: [
+      "Bachelor's or Master's degree in Project Management, ICT, Education or a related field",
+      "At least 5 years of work experience, 2 of them in project management or a similar role",
+      "Strong leadership, planning, organisation and stakeholder engagement skills",
+      "Good problem solver committed to child safeguarding and professional integrity",
+      "Able to deliver technology-led learning programmes in schools"
+    ],
+    howToApply: "Apply online at https://camara.or.tz/Careers before 15 December 2026. The full job description is at https://bit.ly/4AxeBYM."
+  },
+  {
     title: "Sales & Marketing Executive",
     org: "Afrimotion Mobility Ltd",
     location: "Dar es Salaam",
