@@ -48,6 +48,65 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Branch Manager",
+    org: "Mkombozi Commercial Bank",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-11",
+    deadline: "2026-12-11",
+    link: "",
+    field: "Banking & Finance",
+    sector: "banking",
+    summary: "Lead and run one of the bank's branches.",
+    howToApply: "Email your CV and cover letter to recruitment@mkombozibank.co.tz on or before 11 December 2026."
+  },
+  {
+    title: "Risk and Compliance Officer",
+    org: "iTrust Finance",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-11",
+    deadline: "2026-12-11",
+    link: "",
+    field: "Risk & Compliance",
+    sector: "banking",
+    summary: "Build and monitor the company's risk and compliance systems so that its fund management and brokerage work follows Bank of Tanzania (BoT) and CMSA rules.",
+    requirements: [
+      "Good knowledge of regulatory compliance, risk management and internal controls",
+      "Strong analysis, problem solving and report writing skills",
+      "High integrity and able to keep information confidential",
+      "Good communication and stakeholder management skills",
+      "Able to work independently and use sound judgement"
+    ],
+    howToApply: "Scan the QR code on the advert to apply (company website: www.itrust.co.tz) before 11 December 2026."
+  },
+  {
+    title: "Credit Analyst",
+    org: "Equity Bank",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-11",
+    deadline: "2026-12-26",
+    link: "",
+    field: "Banking & Finance",
+    sector: "banking",
+    summary: "Analyse loan applications and customer credit for the bank as it grows.",
+    howToApply: "Apply through the link in Equity Bank's official Instagram bio before 26 December 2026."
+  },
+  {
+    title: "Relationship Officer - Early Arrears",
+    org: "Equity Bank",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-11",
+    deadline: "2026-12-26",
+    link: "",
+    field: "Banking & Finance",
+    sector: "banking",
+    summary: "Follow up with customers whose loan repayments have recently fallen behind.",
+    howToApply: "Apply through the link in Equity Bank's official Instagram bio before 26 December 2026."
+  },
+  {
     title: "Business Manager",
     org: "Mwananchi Communications Ltd (MCL)",
     location: "Tanzania",
