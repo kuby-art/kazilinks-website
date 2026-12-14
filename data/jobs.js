@@ -48,6 +48,60 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Director for Taxpayer Education and Communication",
+    org: "Tanzania Revenue Authority (TRA)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-14",
+    deadline: "2026-12-21",
+    link: "",
+    field: "Communication & Public Relations",
+    sector: ["banking", "media"],
+    gov: true,
+    summary: "Head TRA's Taxpayer Education and Communication Department, acting as spokesperson and leading taxpayer education, customer care, media relations and the authority's public image.",
+    requirements: [
+      "Master's degree in Taxation, Finance, Accountancy, Economics, Business Administration, Journalism, Public Relations, Mass Communication or a related field",
+      "At least 12 years of relevant experience, 5 of them at managerial level",
+      "Registered with the relevant professional board where applicable",
+      "Excellent written and spoken English and Swahili",
+      "Age limit of 45 years for applicants who are not public servants"
+    ],
+    howToApply: "Send a hard copy application letter by EMS with an updated CV, certified copies of academic and professional certificates and contacts of three referees. Address it to the Commissioner General, Tanzania Revenue Authority, P.O. Box 11491, 28 Edward Sokoine Drive, 11105 Mchafukoge Ilala CBD, Dar es Salaam, before 21 December 2026. Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Security Operations Officer",
+    org: "PrimeVista Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-14",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Security",
+    sector: "other",
+    summary: "Full-time role leading daily security operations: recruiting, training and deploying guards, inspecting sites day and night, and winning new clients.",
+    requirements: [
+      "Proven experience in private security operations and supervision (mandatory)",
+      "Strong leadership, communication and organisational skills",
+      "Honest, disciplined and able to make sound decisions on your own",
+      "Flexible to respond to emergencies",
+      "Business development experience is an advantage"
+    ],
+    howToApply: "Email your CV and cover letter to info@primevista.co.tz with the subject \"Security Operations Officer\" before 31 December 2026."
+  },
+  {
+    title: "Attachment Programme, Cohort 1 2027",
+    org: "Swahilipot Hub",
+    location: "Kenya",
+    type: "internship",
+    posted: "2026-12-14",
+    deadline: "2026-12-31",
+    link: "https://bit.ly/swahilipotattachmentcohortone",
+    field: "Attachment (various departments)",
+    sector: ["ngo", "ict"],
+    summary: "Hands-on attachment at a youth innovation hub in Kenya, starting 14 January 2027, in departments such as Technology, HR, Administration, Procurement, Communication, Monitoring and Evaluation, Creative Arts and Entrepreneurship.",
+    howToApply: "Apply online at https://bit.ly/swahilipotattachmentcohortone before 31 December 2026."
+  },
+  {
     title: "Direct Sales Agent (100 posts)",
     org: "National Bank of Commerce (NBC)",
     location: "Dar es Salaam",
