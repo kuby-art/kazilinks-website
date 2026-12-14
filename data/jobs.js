@@ -48,6 +48,126 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Office Administrator",
+    org: "iTrust Finance",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-14",
+    deadline: "2026-12-17",
+    link: "",
+    field: "Office Administration",
+    sector: ["banking", "admin"],
+    summary: "Full-time office administration role at the Dar es Salaam office of an investment and finance company.",
+    howToApply: "See the full advert and apply through iTrust Finance (company website: www.itrust.co.tz) before 17 December 2026."
+  },
+  {
+    title: "Sales and Marketing Manager",
+    org: "Gaini Company Ltd",
+    location: "Pwani",
+    type: "job",
+    posted: "2026-12-14",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Sales & Marketing",
+    sector: ["engineering", "sales"],
+    summary: "Lead the sales and marketing team of a construction company, set targets, win new customers and report on results.",
+    requirements: [
+      "Bachelor's degree in Marketing, Business Administration, Sales Management or a related field",
+      "At least 5 years of experience in sales and marketing management",
+      "Strong leadership, negotiation and communication skills",
+      "Good analytical and planning skills"
+    ],
+    howToApply: "Email your updated CV, academic certificates and a cover letter to gainicompany2018@gmail.com with the subject \"Application for Sales and Marketing Manager\" before 30 December 2026. Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Safety Officer",
+    org: "Gaini Company Ltd",
+    location: "Pwani",
+    type: "job",
+    posted: "2026-12-14",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Occupational Health & Safety",
+    sector: "engineering",
+    summary: "Run health and safety at a construction company: inspections, risk assessments, safety training, PPE checks and accident investigations.",
+    requirements: [
+      "Diploma or Bachelor's degree in Occupational Health and Safety, Environmental Health or a related field",
+      "At least 5 years of experience in a similar role",
+      "Good knowledge of safety standards and regulations",
+      "Strong communication and inspection skills"
+    ],
+    howToApply: "Email your updated CV, academic certificates and a cover letter to gainicompany2018@gmail.com with the subject \"Application for Safety Officer\" before 30 December 2026. Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Logistics Officer",
+    org: "Tanzania Enlightenment Development Innovations (TEDI)",
+    location: "Tabora",
+    type: "job",
+    posted: "2026-12-14",
+    deadline: "2026-12-18",
+    link: "",
+    field: "Logistics",
+    sector: ["ngo", "logistics"],
+    summary: "One logistics officer post based in Tabora; the full job description is in the careers section of the TEDI website.",
+    howToApply: "Email your CV and a one-page cover letter to careers@tedi.or.tz before 18 December 2026. Job details are on www.tedi.or.tz (careers section). Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Sales Executive",
+    org: "Brand Craft",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-14",
+    deadline: "2026-12-20",
+    link: "",
+    field: "Sales",
+    sector: ["media", "sales"],
+    summary: "Sales role for a target-driven person at a branding company in Dar es Salaam; fresh graduates are welcome.",
+    requirements: [
+      "0 to 2 years of experience",
+      "Fresh graduates are welcome to apply",
+      "Passion for sales and meeting targets"
+    ],
+    howToApply: "Email your CV to hello@brandcraft.tz before 20 December 2026."
+  },
+  {
+    title: "Italian & French Sales Experts",
+    org: "African Scenic Safaris",
+    location: "Moshi",
+    type: "job",
+    posted: "2026-12-14",
+    deadline: "2027-01-07",
+    link: "",
+    field: "Tourism Sales",
+    sector: ["hospitality", "sales"],
+    summary: "Two-year contract designing safari and trekking trips for Italian and French speaking clients, handling bookings, quotations and travel arrangements.",
+    requirements: [
+      "Fluent in Italian or French",
+      "Able to design tailor-made safari and trekking itineraries",
+      "Good at advising clients, managing bookings and preparing quotations",
+      "Strong customer service skills"
+    ],
+    howToApply: "Email your application to hr@africanscenicsafaris.com before 7 January 2027."
+  },
+  {
+    title: "HOPAC Merit Scholarship (AS and A Level)",
+    org: "Haven of Peace Academy (HOPAC)",
+    location: "Tanzania",
+    type: "scholarship",
+    posted: "2026-12-14",
+    deadline: "2027-02-26",
+    link: "",
+    field: "Secondary Education",
+    sector: "education",
+    summary: "Scholarship covering up to 100% of tuition fees for the school's AS and A Level programme, for bright Tanzanian students with real financial need.",
+    requirements: [
+      "Tanzanian citizen",
+      "Aged 16 to 18 years by August 2027",
+      "Finished Form Four or its equivalent",
+      "Outstanding academic record and genuine financial need"
+    ],
+    howToApply: "Get the application packet from www.hopac.sc.tz and apply before 26 February 2027."
+  },
+  {
     title: "Director for Taxpayer Education and Communication",
     org: "Tanzania Revenue Authority (TRA)",
     location: "Dar es Salaam",
