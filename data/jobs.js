@@ -48,6 +48,44 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Direct Sales Agent (100 posts)",
+    org: "National Bank of Commerce (NBC)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-14",
+    deadline: "2027-01-14",
+    link: "",
+    field: "Banking Sales",
+    sector: ["banking", "sales"],
+    summary: "12-month contract selling the bank's products and services for the NBC Mnazi Mmoja branch in Dar es Salaam.",
+    requirements: [
+      "Form Four education or higher",
+      "CV, academic certificates and NIDA ID",
+      "TIN number",
+      "Introduction letter from your Ward Executive Officer"
+    ],
+    howToApply: "Take your CV, academic certificates, NIDA ID, TIN number and a letter from your Ward Executive Officer in person to NBC Mnazi Mmoja Branch, Dar es Salaam, before 14 January 2027. Contact Mzakilu Majid (Team Leader) on 0760 617 881. NBC does not charge any fee for recruitment."
+  },
+  {
+    title: "School Secretary",
+    org: "Junior Scholar School",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-14",
+    deadline: "2026-12-20",
+    link: "",
+    field: "Secretarial & Office Administration",
+    sector: ["education", "admin"],
+    summary: "Secretary for a day and boarding pre-primary and primary school.",
+    requirements: [
+      "Form Four certificate or higher",
+      "Computer skills",
+      "Good spoken and written English and Swahili",
+      "Experience as a secretary is an advantage"
+    ],
+    howToApply: "Email your application to juniorscholar2015@gmail.com or send it by WhatsApp to 0667 360 247 before 20 December 2026."
+  },
+  {
     title: "Branch Manager",
     org: "Mkombozi Commercial Bank",
     location: "Tanzania",
