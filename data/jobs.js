@@ -48,6 +48,65 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Group General Manager",
+    org: "Divine Logistics, Behold Capital & SeedCapital",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-22",
+    link: "",
+    field: "General Management",
+    sector: ["logistics", "banking"],
+    summary: "Lead the day-to-day running and growth of a group made up of a transport company, an investment firm and a microfinance lender.",
+    requirements: [
+      "Bachelor's degree in business, finance, logistics, economics or a related field",
+      "About 8 years of business management experience, 3 of them leading a team with budget and profit duties",
+      "Record of growing a small business or startup and setting up internal controls",
+      "Logistics or financial services background is an advantage",
+      "Fluent in English and Kiswahili, good with spreadsheets"
+    ],
+    howToApply: "Email your application to info@divinedirectionlogistics.co.tz before 22 December 2026."
+  },
+  {
+    title: "Hospital Receptionist / Patient Services Administrator",
+    org: "Nulife Health Care Centre",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Health Administration",
+    sector: ["health", "admin"],
+    summary: "Run the front desk at a clinic in Masaki: welcome patients, book appointments, keep records and handle billing and insurance papers.",
+    requirements: [
+      "Diploma or certificate in business, health administration, secretarial studies or similar",
+      "Experience in a hospital or clinic is preferred",
+      "Good with Microsoft Office; hospital records systems are a plus",
+      "Clear communication, well organised and able to keep patient details private"
+    ],
+    howToApply: "Email a detailed CV and a cover letter to yesuwangupekee@gmail.com before 25 December 2026. The employer says no payment is asked at any stage."
+  },
+  {
+    title: "Graduate Trainee Program - Tanzania",
+    org: "Bayer East Africa",
+    location: "Mbeya",
+    type: "internship",
+    posted: "2026-12-15",
+    deadline: "2027-01-06",
+    link: "https://bayer.wd103.myworkdayjobs.com/Bayer_External_Career_Site/job/Mbeya/Graduate-Trainee-Program---Tanzania_JR10003948",
+    field: "Agriculture & Supply Chain",
+    sector: ["agriculture"],
+    summary: "A two-year full-time training programme for recent graduates, rotating through areas like agronomy, production, quality and supply chain, with a chance of a full-time job at the end.",
+    requirements: [
+      "Bachelor's degree in agriculture, agronomy, electrical engineering, supply chain or similar, finished within two years before November 2026",
+      "GPA of at least 3.0 or Upper Second class",
+      "Living in Tanzania and allowed to work here",
+      "Good English, written and spoken",
+      "Internship or research experience is a plus"
+    ],
+    howToApply: "Apply online on the Bayer careers page before 6 January 2027 with a 1-2 page CV and a short cover letter. Bayer does not charge any fees."
+  },
+  {
     title: "Logistics Officer",
     org: "East, Central and Southern Africa Health Community (ECSA-HC)",
     location: "Arusha",
