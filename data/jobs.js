@@ -48,6 +48,46 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Direct Sales Agents",
+    org: "People Project Co. Ltd (for a client company)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-30",
+    link: "https://peopleproject-co-limited.careers-page.com/jobs/7a8385cd-220a-4ca5-acd4-b737b35bc791",
+    field: "Sales",
+    sector: ["sales", "ict"],
+    summary: "Win new home and small-business customers for an internet service provider by selling fibre internet packages door to door in assigned areas.",
+    requirements: [
+      "Certificate or diploma in sales, marketing, business or customer service is a plus",
+      "1 to 3 years in field, door-to-door, retail or direct sales",
+      "Able to use a smartphone and simple online reporting tools",
+      "Good at talking to people, handling objections and meeting targets",
+      "Fluent Kiswahili; working English preferred"
+    ],
+    howToApply: "Apply online through the People Project Co. Ltd recruitment portal before 30 December 2026."
+  },
+  {
+    title: "Marketing Manager",
+    org: "People Project Co. Ltd (for a client company)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Marketing",
+    sector: ["media", "ict"],
+    summary: "Lead marketing, field sales teams, building partnerships and business-to-business sales for an internet service provider.",
+    requirements: [
+      "Bachelor's degree in marketing, business, commerce or a similar field",
+      "2 to 3 years in marketing, sales or business development, including leading a team",
+      "Good knowledge of the internet, telecoms and fibre industry",
+      "Experience selling to companies and handling corporate clients",
+      "Practical skill in social media and digital marketing"
+    ],
+    howToApply: "Apply online through the People Project Co. Ltd recruitment portal (peopleproject-co-limited.careers-page.com) before 30 December 2026."
+  },
+  {
     title: "Fiber-to-the-Home (FTTH) Technician",
     org: "People Project Co. Ltd (for a client company)",
     location: "Dar es Salaam",
