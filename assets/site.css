@@ -645,6 +645,12 @@ button, input, select, textarea { font: inherit; letter-spacing: inherit; color:
 .foot-wa svg { width: 22px; height: 22px; flex-shrink: 0; }
 .foot-wa svg path:first-child { fill: var(--emerald-bright); }
 .foot-wa b { font-weight: 700; }
+.foot-social { list-style: none; display: flex; gap: .6rem; margin: 1rem 0 0; padding: 0; }
+.foot-social a { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 999px;
+  border: 1.5px solid rgba(255,255,255,.22); color: #fff; transition: background-color .15s, border-color .15s, color .15s; }
+.foot-social a:hover { background: var(--emerald-bright); border-color: var(--emerald-bright); color: #04301b; }
+.foot-social a:focus-visible { outline: 2px solid var(--emerald-bright); outline-offset: 3px; }
+.foot-social svg { width: 20px; height: 20px; }
 .foot-title { font-weight: 700; color: #fff; font-size: .95rem; margin-bottom: 1rem; display: flex; align-items: center; gap: .5rem; }
 .foot-title::before { content: ""; width: 14px; height: 3px; border-radius: 2px; background: var(--emerald-bright); }
 .foot-links { list-style: none; display: grid; gap: .6rem; }

@@ -34,6 +34,9 @@ window.KAZI_SW = (function () {
     'Privacy': 'Faragha',
     'WhatsApp us': 'Tuandikie WhatsApp',
     'Chat with KaziLinks on WhatsApp': 'Wasiliana na KaziLinks kwa WhatsApp',
+    'KaziLinks on social media': 'KaziLinks kwenye mitandao ya kijamii',
+    'KaziLinks on Instagram': 'KaziLinks kwenye Instagram',
+    'KaziLinks on TikTok': 'KaziLinks kwenye TikTok',
     'Contact KaziLinks': 'Wasiliana na KaziLinks',
 
     /* ── homepage: hero ── */
