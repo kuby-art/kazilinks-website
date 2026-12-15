@@ -48,6 +48,86 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Fiber-to-the-Home (FTTH) Technician",
+    org: "People Project Co. Ltd (for a client company)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-30",
+    link: "https://peopleproject-co-limited.careers-page.com/jobs/e0732f0b-8d46-472a-a6ab-7500eb023ce5",
+    field: "Telecommunications",
+    sector: ["ict", "engineering"],
+    summary: "Install, splice, test and repair fibre internet connections for homes and businesses at an internet service provider.",
+    requirements: [
+      "Certificate or diploma in telecoms, electrical, electronics, ICT or a similar field",
+      "1 to 3 years of hands-on work installing and maintaining fibre",
+      "Practical skill with splicing machines, OTDR and optical power meters",
+      "Basic understanding of IP networks, routers and switches",
+      "Comfortable doing field work and dealing with customers"
+    ],
+    howToApply: "Apply online through the People Project Co. Ltd recruitment portal before 30 December 2026."
+  },
+  {
+    title: "IP Engineer",
+    org: "People Project Co. Ltd (for a client company)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-30",
+    link: "https://peopleproject-co-limited.careers-page.com/jobs/24ffa397-d23f-4529-8da5-b4667e431fba",
+    field: "ICT / Networking",
+    sector: ["ict", "engineering"],
+    summary: "Design, run and troubleshoot the IP network of an internet service provider so home and business customers stay connected.",
+    requirements: [
+      "Bachelor's degree in telecoms, computer engineering, IT or a similar field",
+      "1 to 3 years of practical work on IP and ISP networks",
+      "Hands-on with routers, switches and firewalls (MikroTik, Cisco, Huawei or similar)",
+      "Good knowledge of BGP, OSPF, VLANs and IP addressing",
+      "CCNA, CCNP, MTCNA or a similar certificate is a plus"
+    ],
+    howToApply: "Apply online through the People Project Co. Ltd recruitment portal before 30 December 2026."
+  },
+  {
+    title: "Distribution Manager",
+    org: "SBC Tanzania Limited",
+    location: "Mwanza",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-22",
+    link: "",
+    field: "Logistics & Distribution",
+    sector: "logistics",
+    summary: "Lead transport and distribution for the beverage maker in the Mwanza region, keeping trucks available, costs low and turnaround fast.",
+    requirements: [
+      "Bachelor's degree in logistics, supply chain, transport, procurement or business",
+      "5 to 7 years of experience in transport, logistics or distribution",
+      "Background in FMCG, beverages or manufacturing is preferred",
+      "Good at negotiating with transporters and controlling costs",
+      "Strong Excel and ERP skills, plus team leadership"
+    ],
+    howToApply: "Combine your application documents into one PDF and email it to sbc-recruitment@sbc.co.tz with the subject \"Distribution Manager\" before 22 December 2026."
+  },
+  {
+    title: "Information Desk Officer",
+    org: "Oasis Village & Club",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-20",
+    link: "",
+    field: "Customer Service & Sales",
+    sector: ["hospitality", "sales"],
+    summary: "Be the first face members and guests meet at the club: answer enquiries, handle check-ins and payments, and sell memberships and gym packages.",
+    requirements: [
+      "Diploma or degree in hospitality, business, marketing, PR or a similar field",
+      "At least 2 years in reception, customer service or sales",
+      "Fluent in both English and Swahili",
+      "Good with Microsoft Office; GymMaster or similar systems is a plus",
+      "Honest, well organised and able to keep information private"
+    ],
+    howToApply: "Email your application to hr@ambongroup.com before 20 December 2026. Never pay any fee to apply."
+  },
+  {
     title: "Admin and Event Coordinator",
     org: "Oasis Village & Club",
     location: "Dar es Salaam",
