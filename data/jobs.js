@@ -48,6 +48,46 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Field Officer Intern",
+    org: "Ifakara Health Institute (IHI)",
+    location: "Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-15",
+    deadline: "2026-12-28",
+    link: "https://recruitment.ihi.or.tz/ihicareers/Career.aspx?ext=7&cc=jDjnpaqYiKk%3d",
+    field: "Health Research",
+    sector: "health",
+    summary: "Paid internship on a vaccine research project, helping with community awareness, recruiting study participants, collecting field data and tracking mosquitoes.",
+    requirements: [
+      "Bachelor's degree in Social Sciences or a related field",
+      "Good at managing time and meeting project deadlines",
+      "Able to coordinate meetings, solve conflicts and make decisions",
+      "Strong people skills and a hard-working attitude",
+      "Fluent in both English and Kiswahili, spoken and written"
+    ],
+    howToApply: "Apply online through the IHI careers portal with an updated CV and a short cover letter before 28 December 2026. IHI does not charge any fee at any stage."
+  },
+  {
+    title: "Assistant Field Officer Intern",
+    org: "Ifakara Health Institute (IHI)",
+    location: "Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-15",
+    deadline: "2026-12-28",
+    link: "https://recruitment.ihi.or.tz/ihicareers/Career.aspx?ext=7&cc=jDjnpaqYiKk%3d",
+    field: "Health Research",
+    sector: "health",
+    summary: "Paid internship supporting field work on a vaccine research project, from community outreach and participant recruitment to data collection and mosquito surveillance.",
+    requirements: [
+      "Diploma in Animal Health or a related field",
+      "Good at managing time and meeting project deadlines",
+      "Able to coordinate meetings, solve conflicts and make decisions",
+      "Strong people skills and a hard-working attitude",
+      "Fluent in both English and Kiswahili, spoken and written"
+    ],
+    howToApply: "Apply online through the IHI recruitment portal with an updated CV, a short cover letter and copies of your academic certificates before 28 December 2026. IHI does not charge any fee at any stage."
+  },
+  {
     title: "Mechanical Technician",
     org: "LJ Ascendant Group",
     location: "Tanga",
