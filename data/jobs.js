@@ -48,6 +48,22 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Logistics Officer",
+    org: "East, Central and Southern Africa Health Community (ECSA-HC)",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Logistics",
+    sector: ["health", "logistics"],
+    summary: "Run logistics work for a regional health body based in Arusha, on a three-year contract that can be renewed.",
+    requirements: [
+      "At least 10 years of relevant work experience"
+    ],
+    howToApply: "Scan the QR code on the ECSA-HC advert to read the full advert and apply online before 31 December 2026. ECSA-HC is on LinkedIn, Facebook, Instagram (ecsa.hc) and X (ECSA_HC)."
+  },
+  {
     title: "Youth Leadership Program 2027 (Kagera, Mwanza, Geita, Mara)",
     org: "Digital Opportunity Trust (DOT) with HakiZetu",
     location: "Kagera, Mwanza, Geita, Mara",
