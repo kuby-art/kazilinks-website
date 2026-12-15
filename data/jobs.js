@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Mechanical Technician",
+    org: "LJ Ascendant Group",
+    location: "Tanga",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-20",
+    link: "",
+    field: "Mechanical Engineering",
+    sector: "engineering",
+    summary: "Recruiting for a client factory, this role keeps plastic moulding machines, crushers and air compressors running through daily checks, preventive maintenance and repairs.",
+    requirements: [
+      "Higher Diploma or Bachelor's degree in Mechanical Engineering or Mechatronics",
+      "At least 3 years of experience, including work in plastics processing",
+      "Cosmetics or pharmaceutical factory experience is a plus",
+      "Hands-on skills with hydraulic, pneumatic and mechanical faults",
+      "Good with Word and Excel for maintenance and ISO reports"
+    ],
+    howToApply: "Merge your CV and all academic and work certificates into one PDF and email it to info@ljascendant.co.tz with the subject \"Mechanical Technician\" before 20 December 2026."
+  },
+  {
     title: "Assistant Manager - IT Audit",
     org: "Diamond Trust Bank (DTB)",
     location: "Tanzania",
