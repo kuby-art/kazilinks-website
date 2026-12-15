@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Medical Doctor Intern",
+    org: "Ifakara Health Institute (IHI)",
+    location: "Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-15",
+    deadline: "2026-12-28",
+    link: "https://recruitment.ihi.or.tz/ihicareers/Career.aspx?ext=7&cc=jDjnpaqYiKk%3d",
+    field: "Health",
+    sector: "health",
+    summary: "Paid internship as the study doctor on a vaccine clinical trial, looking after the health and safety of participants from screening to follow-up.",
+    requirements: [
+      "Doctor of Medicine (MD) degree",
+      "Registered with the Medical Council of Tanganyika",
+      "Good at planning time and meeting project deadlines",
+      "Able to lead meetings, settle conflicts and make decisions",
+      "Fluent in both English and Kiswahili, spoken and written"
+    ],
+    howToApply: "Apply online through the IHI recruitment portal with a short CV, a brief cover letter and copies of your academic and professional certificates before 28 December 2026. IHI does not charge any fee at any stage."
+  },
+  {
     title: "Direct Sales Agents",
     org: "People Project Co. Ltd (for a client company)",
     location: "Dar es Salaam",
