@@ -48,6 +48,212 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Assistant Manager - IT Audit",
+    org: "Diamond Trust Bank (DTB)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-29",
+    link: "",
+    field: "IT Audit",
+    sector: ["banking", "ict"],
+    summary: "Plan and lead audits of the bank's IT systems and applications and give independent assurance that IT and cybersecurity controls work.",
+    requirements: [
+      "Bachelor's degree in Computer Science or a related field",
+      "CISA certification (an MBA is an advantage)",
+      "5 to 10 years of audit experience, 5 of them at senior level in banking or a large organisation",
+      "ISACA or similar professional membership preferred",
+      "Strong evaluation, communication and reporting skills"
+    ],
+    howToApply: "Email your application letter and CV to recruitment2026@diamondtrust.co.tz before 29 December 2026."
+  },
+  {
+    title: "Youth Engagement Officer (Internship)",
+    org: "Tanzania Women Chamber of Commerce (TWCC)",
+    location: "Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-15",
+    deadline: "2026-12-23",
+    link: "",
+    field: "Youth Programmes",
+    sector: "ngo",
+    summary: "Internship helping a women's business chamber plan and run youth programmes, build partnerships, raise funds, report on results and lead advocacy work.",
+    howToApply: "Email your application to recruitment@twcc-tz.org before 23 December 2026. More information at www.twcc-tz.org or 0757 823 982."
+  },
+  {
+    title: "Accounts Officer (Graduate Opportunity)",
+    org: "Toyota Tanzania Ltd",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-21",
+    link: "https://forms.cloud.microsoft/r/S20kNTy3V3",
+    field: "Accounting & Finance",
+    sector: ["sales", "banking"],
+    summary: "Entry-level accounts job for fresh graduates: data entry, posting payments and expenses, bank reconciliations and helping with month-end closing.",
+    requirements: [
+      "Fresh graduate in Actuarial Science, Accounts with IT, or B.Com in Accounting or Finance only",
+      "GPA of 4 or above",
+      "Good Excel skills, including VLOOKUP/XLOOKUP and pivot tables",
+      "Good communication, attention to detail and eager to learn",
+      "CPA (T) studies are an advantage but not required"
+    ],
+    howToApply: "Fill the online form at https://forms.cloud.microsoft/r/S20kNTy3V3 before 21 December 2026, 5:00 PM."
+  },
+  {
+    title: "Office Secretary",
+    org: "HK Business and Technology Consultants",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-23",
+    link: "",
+    field: "Secretarial & Office Administration",
+    sector: "admin",
+    summary: "Secretary for a growing business and technology consultancy at Sinza Vatican, Dar es Salaam.",
+    requirements: [
+      "Good computer and office skills",
+      "Able to use AI tools",
+      "Content creation skills",
+      "Aged 20 to 30 years",
+      "A law, accounting or finance background is an advantage"
+    ],
+    howToApply: "Email your CV and cover letter to hkbusinesstechconsultancy@gmail.com before 23 December 2026. Phone: +255 763 800 939."
+  },
+  {
+    title: "Youth Engagement Specialist: Gender Justice and Feminist Leadership",
+    org: "MS TCDC (ActionAid Denmark)",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2027-01-03",
+    link: "",
+    field: "Gender & Youth Development",
+    sector: "ngo",
+    summary: "Help country teams and youth networks build gender-transformative and feminist leadership approaches into their programmes, training and learning.",
+    requirements: [
+      "Degree in Gender Studies, Development, Social Sciences, Human Rights, Education or a related field",
+      "At least 5 years of experience in gender justice, women's rights or youth work",
+      "Experience designing and running participatory learning for youth-led groups",
+      "Good understanding of social norms change and positive masculinities",
+      "Fluent English and strong facilitation skills"
+    ],
+    howToApply: "Apply online through the MS TCDC jobs page at www.mstcdc.or.tz/jobs before 3 January 2027."
+  },
+  {
+    title: "Youth Engagement Specialist: Young People's Leadership in Humanitarian Action",
+    org: "MS TCDC (ActionAid Denmark)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2027-01-03",
+    link: "",
+    field: "Humanitarian & Youth Development",
+    sector: "ngo",
+    summary: "One post supporting young people to lead in humanitarian action; the full job description is on the MS TCDC jobs page.",
+    howToApply: "Apply online through the MS TCDC jobs page at www.mstcdc.or.tz/jobs before 3 January 2027."
+  },
+  {
+    title: "Accountant",
+    org: "Mapinga Premium Foods (MPF)",
+    location: "Bagamoyo",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-18",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["agriculture", "banking"],
+    summary: "Keep the general ledger of a food company at Mapinga and prepare an accurate trial balance on time.",
+    requirements: [
+      "Bachelor's degree in Accounting or Finance (CPA (T), ACCA or similar is an advantage)",
+      "At least 2 years of accounting experience",
+      "Good with Excel, PowerPoint and ERP accounting systems, ideally Dynamics 365 Business Central",
+      "Accurate, honest and accountable",
+      "SME experience is preferred"
+    ],
+    howToApply: "Email your CV to careers@mapingapremiumfoods.com before 18 December 2026."
+  },
+  {
+    title: "Shift Coordinator",
+    org: "Mapinga Premium Foods (MPF)",
+    location: "Bagamoyo",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-18",
+    link: "",
+    field: "Food Production",
+    sector: ["agriculture", "engineering"],
+    summary: "Run production shifts at a food factory: lead the team, manage shift handovers, respond to emergencies and improve how work is done.",
+    requirements: [
+      "Bachelor's degree in Food Science, Engineering, Business Management or a related field",
+      "At least 3 years supervising in food processing or manufacturing",
+      "Good knowledge of food safety, quality control and production",
+      "Strong communication and problem-solving skills",
+      "Lean Manufacturing knowledge is an advantage"
+    ],
+    howToApply: "Email your CV to careers@mapingapremiumfoods.com before 18 December 2026."
+  },
+  {
+    title: "LV Fitter",
+    org: "Geofields Tanzania Limited (GTL)",
+    location: "Geita",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-26",
+    link: "",
+    field: "Mechanical Maintenance",
+    sector: ["mining", "engineering"],
+    summary: "Find and fix faults in light vehicles used underground at Geita Gold Mine, do breakdown repairs and scheduled servicing, and keep safety rules.",
+    requirements: [
+      "Relevant trade qualification and secondary school education",
+      "At least 2 years of experience after apprenticeship",
+      "Experience with underground mining vehicles, especially Toyota",
+      "Skilled in auto electrics and diesel engines",
+      "Valid Tanzanian driving licence and basic first aid"
+    ],
+    howToApply: "Email a CV of 1 to 2 pages and a one-page cover letter to recruitment@geofields.co.tz with the subject \"LV Fitter job at Geofields Tanzania Limited - December 2026\" before 26 December 2026, 18:00. Geofields does not take money for jobs."
+  },
+  {
+    title: "Maintenance Fitter",
+    org: "Geofields Tanzania Limited (GTL)",
+    location: "Geita",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-26",
+    link: "",
+    field: "Mechanical Maintenance",
+    sector: ["mining", "engineering"],
+    summary: "Diagnose, repair and service heavy underground mining machines such as loaders and trucks at Geita Gold Mine.",
+    requirements: [
+      "Relevant trade qualification and secondary school education",
+      "At least 2 years of experience after apprenticeship in underground mining",
+      "Experience with machines from Caterpillar, Sandvik, Normet, Volvo or similar",
+      "Skilled in auto electrics, hydraulics and diesel engines",
+      "Valid Tanzanian driving licence and basic first aid"
+    ],
+    howToApply: "Email a CV of 1 to 2 pages and a one-page cover letter to recruitment@geofields.co.tz with the subject \"Maintenance Fitter job at Geofields Tanzania Limited - December 2026\" before 26 December 2026, 18:00. Geofields does not take money for jobs."
+  },
+  {
+    title: "Loan Officer",
+    org: "ELM Microfinance",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-22",
+    link: "https://docs.google.com/forms/d/e/1FAIpQLSdJeA685KiRa-uwPeSeY9vERloWby9zEEcve8tswpGlJGyV9g/viewform?usp=dialog",
+    field: "Microfinance & Credit",
+    sector: "banking",
+    summary: "Find new borrowers, assess their loan requests, follow repayments and recover overdue loans while meeting lending targets.",
+    requirements: [
+      "Diploma or degree in Finance, Accounting, Business, Economics or a related field",
+      "Experience in microfinance, banking or loan recovery is an advantage",
+      "Good communication, negotiation and customer service skills",
+      "Computer literate and able to write reports",
+      "Honest and able to meet targets on your own"
+    ],
+    howToApply: "Fill the online application form (link above) before 22 December 2026 and attach your CV, a short cover letter and academic certificates. Only shortlisted candidates will be contacted."
+  },
+  {
     title: "Office Administrator",
     org: "iTrust Finance",
     location: "Dar es Salaam",
