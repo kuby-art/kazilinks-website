@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Admin and Event Coordinator",
+    org: "Oasis Village & Club",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-20",
+    link: "",
+    field: "Administration & Events",
+    sector: ["hospitality", "admin"],
+    summary: "Run the club's day-to-day office work and plan private functions, corporate events and club activities from first enquiry to the day itself.",
+    requirements: [
+      "At least 2 years of experience in sales, customer relations or hospitality",
+      "Well organised and able to handle several tasks at once",
+      "Good with Microsoft Office and event management tools",
+      "Strong communication and customer service skills",
+      "Able to negotiate with suppliers and keep to event budgets"
+    ],
+    howToApply: "Email your application to hr@ambongroup.com before 20 December 2026."
+  },
+  {
     title: "Field Officer Intern",
     org: "Ifakara Health Institute (IHI)",
     location: "Dar es Salaam",
