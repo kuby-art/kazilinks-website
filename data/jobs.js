@@ -48,6 +48,106 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Youth Leadership Program 2027 (Kagera, Mwanza, Geita, Mara)",
+    org: "Digital Opportunity Trust (DOT) with HakiZetu",
+    location: "Kagera, Mwanza, Geita, Mara",
+    type: "internship",
+    posted: "2026-12-15",
+    deadline: "2026-12-31",
+    link: "https://hakizetu.org/tz/call-for-application/",
+    field: "Youth Leadership & Community Development",
+    sector: ["ngo", "education"],
+    summary: "A 2027 youth programme by DOT's Going Beyond project for recent graduates who want to build leadership skills and make a positive change in their communities.",
+    requirements: [
+      "Living in Kagera, Mwanza, Geita or Mara region",
+      "Recent university or college graduate (TVET certificate accepted)",
+      "Aged 18 to 35",
+      "Basic computer skills",
+      "No work experience needed; women and people with disabilities encouraged"
+    ],
+    howToApply: "Fill in and submit the online application form on the HakiZetu call-for-application page before 31 December 2026. Questions: +255 759 251 033 or +255 762 351 937."
+  },
+  {
+    title: "Youth Leadership Program 2027 (Dar es Salaam, Tabora)",
+    org: "Digital Opportunity Trust (DOT) with Her Initiative",
+    location: "Dar es Salaam, Tabora",
+    type: "internship",
+    posted: "2026-12-15",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Youth Leadership & Community Development",
+    sector: ["ngo", "education"],
+    summary: "A 2027 youth programme by DOT's Going Beyond project, run with Her Initiative, for young people in Dar es Salaam and Tabora who want to grow as community leaders.",
+    requirements: [
+      "Living in Dar es Salaam or Tabora",
+      "Aged 18 to 35",
+      "Diploma, degree or TVET certificate",
+      "Basic digital skills",
+      "Women and people with disabilities encouraged to apply"
+    ],
+    howToApply: "Apply through the online form shared by Her Initiative (details at www.herinitiative.or.tz) before 31 December 2026."
+  },
+  {
+    title: "Crop System Agronomist",
+    org: "Bayer",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2027-01-15",
+    link: "https://bayer.wd103.myworkdayjobs.com/en-US/Bayer_External_Career_Site/job/Remote-Workforce-in-United-Republic-of-Tanzania/Crop-System-Agronomist_JR10003055/apply",
+    field: "Agriculture & Agronomy",
+    sector: "agriculture",
+    summary: "Fully remote role running field trials of seeds, crop protection and new farming technologies, and passing the results on to sales teams and farmers.",
+    requirements: [
+      "Bachelor's degree in a relevant field",
+      "At least 5 years in agricultural research",
+      "Able to plan and run quality field trials",
+      "Good knowledge of the seed and crop protection business",
+      "Fluent in English and Kiswahili"
+    ],
+    howToApply: "Apply online through the Bayer careers portal (job ID JR10003055) before 15 January 2027."
+  },
+  {
+    title: "Aftersales Field Support Associate",
+    org: "BURN Manufacturing (BURN)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2027-02-17",
+    link: "https://burnmanufacturing.applytojob.com/apply/rrnO1tDAq3/Aftersales-Field-Support-Associate-Dar-Es-Salaam",
+    field: "Customer Service & Technical Support",
+    sector: ["sales", "engineering"],
+    summary: "Handle warranty claims, cookstove swaps and repairs for customers at the Dar es Salaam service point, and keep case and stock records accurate.",
+    requirements: [
+      "Diploma in electrical, mechanical engineering, business or similar",
+      "1 to 2 years in aftersales, customer service or technical support",
+      "Able to use CRM or ticketing systems and Excel",
+      "Fluent in English and Kiswahili",
+      "Knows Dar es Salaam and nearby areas well"
+    ],
+    howToApply: "Apply online through the BURN careers portal with a short CV, a brief cover letter and copies of your certificates before 17 February 2027. BURN does not charge any fee."
+  },
+  {
+    title: "WASH Technician",
+    org: "Gadgetronix Technologies Ltd",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-15",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Water & Solar Technology",
+    sector: "engineering",
+    summary: "Install, service and repair water pumps, solar pumping systems and water treatment equipment for clients, with frequent travel to sites across Tanzania.",
+    requirements: [
+      "Diploma, FTC or similar in electrical, mechanical or renewable energy engineering",
+      "At least 1 year working on water pumps, solar PV or RO systems",
+      "Valid driving licence",
+      "Able to read technical and electrical drawings",
+      "Good English and Kiswahili"
+    ],
+    howToApply: "Email your CV, certificates and a short cover letter to recruitment@gadgetronix.net with the subject \"WASH Technician\" before 25 December 2026. Gadgetronix does not charge any fee."
+  },
+  {
     title: "Medical Doctor Intern",
     org: "Ifakara Health Institute (IHI)",
     location: "Dar es Salaam",
