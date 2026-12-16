@@ -48,6 +48,127 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Library Assistant",
+    org: "Tanzanian Training Centre for International Health (TTCIH)",
+    location: "Ifakara, Morogoro",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Library & Information Science",
+    sector: ["education", "admin"],
+    summary: "Run the daily library services at a health training college and help move it to a modern digital library.",
+    requirements: [
+      "Diploma in Library and Information Science, Records Management, IT or a related field",
+      "2 years' work in a library or academic institution; fresh graduates with strong ICT skills may be considered",
+      "Knows library systems, cataloguing and digital resources such as e-books and online databases",
+      "Good with MS Office, email and online search",
+      "Patient, organised and good with people"
+    ],
+    howToApply: "Email a signed application letter, CV with two referees, copies of certificates, any professional registration and a copy of your National ID or passport to info@ttcih.ac.tz with the subject \"Library Assistant\" before 25 December 2026 at 5:00 PM. No fee is charged."
+  },
+  {
+    title: "Optometry Tutor (3 posts)",
+    org: "Tanzanian Training Centre for International Health (TTCIH)",
+    location: "Ifakara, Morogoro",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Health / Teaching",
+    sector: ["education", "health"],
+    summary: "Teach optometry students in class and in the clinic, supervise their practice and assess their progress.",
+    requirements: [
+      "Diploma or Bachelor's degree in Optometry",
+      "Full registration with the Optometry Council of Tanzania and a valid practising licence",
+      "At least 2 years of clinical optometry work",
+      "Skilled in eye examinations, refraction and optometric equipment",
+      "A teaching qualification is an advantage"
+    ],
+    howToApply: "Email a signed application letter, CV with two referees, copies of certificates, proof of registration, practising licence and a copy of your National ID or passport to info@ttcih.ac.tz with the subject \"Optometry Tutor\" before 25 December 2026 at 5:00 PM. No fee is charged."
+  },
+  {
+    title: "Dumper Operator",
+    org: "Watumishi Housing Investments (WHI)",
+    location: "Dodoma",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-21",
+    link: "",
+    field: "Plant & Equipment Operation",
+    sector: ["engineering", "logistics"],
+    gov: true,
+    summary: "Drive a dumper truck on a 12-month building project, moving soil, sand and other materials safely around the site.",
+    requirements: [
+      "Form IV certificate",
+      "Valid driving licence of the right class for the dumper truck",
+      "Training or certificate in heavy vehicle or construction machine operation",
+      "At least 3 years operating dumper trucks or similar heavy vehicles",
+      "Tanzanian citizen aged 45 or below"
+    ],
+    howToApply: "Send a CV (1-2 pages), short cover letter, certified certificates and three referees to the Chief Executive Officer, Watumishi Housing Investments, 6th Floor Golden Jubilee Tower, P.O. Box 5119, Dar es Salaam, or by email to info@whi.go.tz with the subject \"Dumper Operator job at Watumishi Housing Investments (WHI) - December 2026\" before 21 December 2026 at 4:00 PM."
+  },
+  {
+    title: "Safety Officer",
+    org: "Watumishi Housing Investments (WHI)",
+    location: "Dodoma",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-21",
+    link: "",
+    field: "Health & Safety",
+    sector: "engineering",
+    gov: true,
+    summary: "Keep a 12-month building project safe: inspect the site daily, assess risks, train workers and report on accidents.",
+    requirements: [
+      "Diploma in Occupational Health and Safety, Environmental Health, Civil or Mechanical Engineering or Construction Management",
+      "OSHA Tanzania health and safety training certificate",
+      "Valid First Aid and Fire Safety certificates",
+      "At least 3 years in health and safety, ideally on multi-storey building projects",
+      "Tanzanian citizen aged 45 or below"
+    ],
+    howToApply: "Send a CV, certified certificates and three referees to the Chief Executive Officer, Watumishi Housing Investments, 6th Floor Golden Jubilee Tower, P.O. Box 5119, Dar es Salaam, or by email to info@whi.go.tz with the subject \"Safety Officer job at Watumishi Housing Investments (WHI) - December 2026\" before 21 December 2026 at 4:00 PM."
+  },
+  {
+    title: "Storekeeper",
+    org: "Watumishi Housing Investments (WHI)",
+    location: "Dodoma",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-21",
+    link: "",
+    field: "Stores & Supply Chain",
+    sector: ["engineering", "logistics"],
+    gov: true,
+    summary: "Receive, store and issue materials for a 12-month building project and keep stock records accurate.",
+    requirements: [
+      "Ordinary Diploma in Storekeeping, Procurement, Supply Chain or similar",
+      "At least 2 years of relevant work",
+      "Tanzanian citizen aged 45 or below"
+    ],
+    howToApply: "Send a short CV, brief cover letter, certified certificates and three referees to the Chief Executive Officer, Watumishi Housing Investments, 6th Floor Golden Jubilee Tower, P.O. Box 5119, Dar es Salaam, or by email to info@whi.go.tz with the subject \"Storekeeper job at Watumishi Housing Investments (WHI) - December 2026\" before 21 December 2026 at 4:00 PM."
+  },
+  {
+    title: "Technician (Civil)",
+    org: "Watumishi Housing Investments (WHI)",
+    location: "Dodoma",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-21",
+    link: "",
+    field: "Civil Engineering",
+    sector: "engineering",
+    gov: true,
+    summary: "Help coordinate daily work on a 12-month building project, handle site paperwork and write weekly progress reports.",
+    requirements: [
+      "Form IV certificate (CSEE)",
+      "Ordinary Diploma or FTC in Civil or Structural Engineering",
+      "At least 2 years of relevant work",
+      "Tanzanian citizen aged 45 or below"
+    ],
+    howToApply: "Send a brief cover letter, CV, certified certificates and three referees to the Chief Executive Officer, Watumishi Housing Investments, 6th Floor Golden Jubilee Tower, P.O. Box 5119, Dar es Salaam, or by email to info@whi.go.tz with the subject \"Technician (Civil) job at Watumishi Housing Investments (WHI) - December 2026\" before 21 December 2026 at 4:00 PM."
+  },
+  {
     title: "Group Credit Controller",
     org: "Karimjee Group",
     location: "Dar es Salaam",
