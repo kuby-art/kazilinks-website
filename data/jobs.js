@@ -48,6 +48,64 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Group Credit Controller",
+    org: "Karimjee Group",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-24",
+    link: "",
+    field: "Finance & Accounting",
+    sector: "banking",
+    summary: "Lead credit control for all Karimjee companies: check customers' credit risk, recover debts and manage money owed to the Group.",
+    requirements: [
+      "Bachelor's degree in Accounting, Finance, Business or similar; CPA (T) or ACCA preferred",
+      "At least 9 years in credit control or receivables, 5 of them as a supervisor or manager",
+      "Strong financial analysis, reporting and advanced Excel; ERP experience",
+      "Able to write credit policies and SOPs",
+      "Good leader and negotiator who can deal with senior managers"
+    ],
+    howToApply: "Email your application to recruitment@karimjee.com before 24 December 2026 at 5:00 PM."
+  },
+  {
+    title: "Billing Officer",
+    org: "Cerba Lancet Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-27",
+    link: "",
+    field: "Finance & Accounting",
+    sector: ["health", "banking"],
+    summary: "Prepare correct bills on time, allocate customer payments and handle cash for a medical laboratory, following finance and tax rules.",
+    requirements: [
+      "Bachelor's degree in Accounting, Finance or a business field",
+      "2 years in accounts receivable or general accounting",
+      "Knows accounting principles well",
+      "Good with Excel and other Microsoft Office tools",
+      "Strong with numbers, analysis and reconciliations"
+    ],
+    howToApply: "Email your CV, copies of certificates, contact details and references to career@lancet.co.tz before 27 December 2026. Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Procurement Officer",
+    org: "Cerba Lancet Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-27",
+    link: "",
+    field: "Procurement & Supply Chain",
+    sector: ["health", "logistics"],
+    summary: "Run the buying of goods and services for a medical laboratory on time and at good prices, following company procurement rules.",
+    requirements: [
+      "Diploma or higher in Procurement, Supply Chain or Stores Management",
+      "Procurement experience, ideally in a lab or health facility",
+      "Professional membership such as KISM or CIPS is an advantage"
+    ],
+    howToApply: "Email your CV, copies of certificates, contact details and references to career@lancet.co.tz before 27 December 2026. Only shortlisted candidates will be contacted."
+  },
+  {
     title: "Quality Assurance Documentation Assistant",
     org: "Tanzania Pharmaceutical Industries Ltd (TPIL)",
     location: "Arusha",
