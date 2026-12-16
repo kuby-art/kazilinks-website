@@ -48,6 +48,66 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Bonded Warehouse Supervisor",
+    org: "Tabono Consult Limited (for a client company)",
+    location: "Kisarawe, Pwani",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-23",
+    link: "https://apps.truebitstech.com/abantu/symfony/web/index.php/recruitmentApply/applyVacancy/id/131",
+    field: "Logistics & Warehousing",
+    sector: "logistics",
+    summary: "12-month contract running a large bonded warehouse at Kisarawe for a logistics company, from cargo coming off the port to customs papers, stock records and the warehouse team.",
+    requirements: [
+      "Diploma or Bachelor's degree in supply chain, logistics, customs and tax or similar",
+      "At least 4 years managing or supervising a bonded warehouse",
+      "Hands-on experience moving cargo from the port into a warehouse",
+      "Good knowledge of TRA customs rules and stock control",
+      "Valid Tanzanian driving licence, able to drive a pickup"
+    ],
+    howToApply: "Put your CV, a short application letter and copies of your certificates into one PDF and apply online on the recruitment portal (role listed as \"Bonded Warehouse Supervisor - Kisarawe\") before 23 December 2026. Tabono does not charge any fee."
+  },
+  {
+    title: "Truck Tyre Mechanic",
+    org: "JEMA Africa Ltd",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-18",
+    link: "",
+    field: "Automotive Mechanics",
+    sector: ["engineering", "logistics"],
+    summary: "Check, repair, fit and look after heavy truck tyres and wheels so the company's vehicles stay safe on the road.",
+    requirements: [
+      "Certificate in motor vehicle mechanics or similar technical training",
+      "Practical experience with heavy-duty truck tyres",
+      "Knows tyre sizes, types and correct pressures",
+      "Able to use tyre-changing and wheel-balancing machines",
+      "Physically fit and careful about safety"
+    ],
+    howToApply: "Email an application letter, a detailed CV and copies of your certificates to careers@jemaafrica.co.tz before 18 December 2026. Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Senior DevOps Engineer (2 posts)",
+    org: "Prophima Solutions (for a client company)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-20",
+    link: "",
+    field: "ICT / DevOps",
+    sector: "ict",
+    summary: "Build and run Kubernetes platforms, CI/CD pipelines and disaster recovery for a large sports betting company, and coach the engineering team.",
+    requirements: [
+      "Bachelor's degree in computer science, IT, software engineering or similar, or equal practical experience",
+      "At least 6 years in DevOps, SRE or platform engineering",
+      "At least 3 years running production Kubernetes or container platforms",
+      "Strong in GitOps, CI/CD, infrastructure as code, Linux and networking",
+      "Kubernetes, cloud or Terraform certificates are a plus"
+    ],
+    howToApply: "Email your CV with academic and professional certificates to info@prophima.co.tz with the subject \"Senior DevOps Engineer\" before 20 December 2026. Open to Tanzanians; only shortlisted candidates will be contacted."
+  },
+  {
     title: "Credit Officer",
     org: "Bank of Baroda (Tanzania) Limited",
     location: "Dar es Salaam",
