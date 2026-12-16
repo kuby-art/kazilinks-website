@@ -48,6 +48,84 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Technical Operator - Brewing",
+    org: "East African Breweries PLC (EABL) - Diageo",
+    location: "Mwanza",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-27",
+    link: "https://diageo.wd3.myworkdayjobs.com/Diageo_Careers/job/Mwanza-Tanzania/Technical-Operator-Brewing_JR1133290",
+    field: "Manufacturing / Brewing",
+    sector: "engineering",
+    summary: "Run and look after brewery production machines in Mwanza, keeping them safe, clean and producing beer to quality and food safety standards.",
+    requirements: [
+      "Diploma or degree in Food Science and Technology, or a degree in Chemical Engineering",
+      "At least 3 years running machines and doing routine maintenance in a factory",
+      "Able to spot and fix problems on the production line",
+      "Careful about safety, hygiene and product quality"
+    ],
+    howToApply: "Apply online on the Diageo careers portal (job reference JR1133290) with a 1-2 page CV and a one-page cover letter before 27 December 2026. Diageo does not charge any fee."
+  },
+  {
+    title: "Logistics and Transit Operations Officer",
+    org: "People Project Co. Ltd (for a client company)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-30",
+    link: "https://peopleproject-co-limited.careers-page.com/jobs/88f24e89-70ff-4258-853b-43193cfb5505",
+    field: "Logistics & Transport",
+    sector: "logistics",
+    summary: "Track trucks and drivers day to day for a transport company, keep deliveries on time and handle delays, including some evening and weekend duty.",
+    requirements: [
+      "Diploma or degree in logistics, transport, supply chain, business or a similar field",
+      "3 to 5 years in transport, logistics, fleet or transit work",
+      "Experience following truck movements and coordinating drivers",
+      "Comfortable with GPS tracking systems and Microsoft Office",
+      "Ready for on-call duty outside normal office hours"
+    ],
+    howToApply: "Apply online through the People Project Co. Ltd recruitment portal before 30 December 2026."
+  },
+  {
+    title: "Procurement Officer",
+    org: "Direct Aid Society",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-20",
+    link: "",
+    field: "Procurement",
+    sector: ["ngo", "logistics"],
+    summary: "Handle buying of goods and services for a charity working on care and development projects in Tanzania (1 post).",
+    howToApply: "Email your CV and cover letter to hrdirectaidsociety@gmail.com with the job title in the subject line before 20 December 2026."
+  },
+  {
+    title: "Civil Engineer",
+    org: "Direct Aid Society",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-20",
+    link: "",
+    field: "Civil Engineering",
+    sector: ["ngo", "engineering"],
+    summary: "Work on building and construction projects for a charity working on care and development in Tanzania (1 post).",
+    howToApply: "Email your CV and cover letter to hrdirectaidsociety@gmail.com with the job title in the subject line before 20 December 2026."
+  },
+  {
+    title: "Safety Officer",
+    org: "Direct Aid Society",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-20",
+    link: "",
+    field: "Health & Safety",
+    sector: ["ngo", "engineering"],
+    summary: "Keep workers and project sites safe for a charity running care and development projects in Tanzania (1 post).",
+    howToApply: "Email your CV and cover letter to hrdirectaidsociety@gmail.com with the job title in the subject line before 20 December 2026."
+  },
+  {
     title: "Lecturer in ICT (5 posts)",
     org: "Ruaha Catholic University (RUCU)",
     location: "Iringa",
