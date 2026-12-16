@@ -48,6 +48,106 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Credit Officer",
+    org: "Bank of Baroda (Tanzania) Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-22",
+    link: "",
+    field: "Banking & Finance",
+    sector: "banking",
+    summary: "Run the bank's lending work, from loan papers, approvals and payouts to checking borrowers can repay and keeping credit records up to date.",
+    requirements: [
+      "Bachelor's degree in banking, finance, accounting, economics, business or similar",
+      "At least 5 years in lending, credit analysis or credit operations, ideally at a bank",
+      "Good understanding of credit risk, loan documents and banking rules",
+      "Banking, credit risk or CPA (T) qualification is an advantage",
+      "Open to Tanzanian citizens"
+    ],
+    howToApply: "Email an application letter, CV, certified copies of certificates and three work referees to hrm.tanzania@bankofbaroda.co.tz, addressed to the Head of Human Resources, with the subject \"Credit Officer job at Bank of Baroda (Tanzania) Limited, December 2026\", before 22 December 2026, 4:00 PM. The bank does not charge any recruitment fee."
+  },
+  {
+    title: "Legal Officer / Company Secretary",
+    org: "Bank of Baroda (Tanzania) Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-22",
+    link: "",
+    field: "Legal & Corporate Governance",
+    sector: ["banking", "legal"],
+    summary: "Give the bank's board and management legal and governance advice, organise board meetings and keep the bank in line with the law and regulators.",
+    requirements: [
+      "Bachelor of Laws (LLB)",
+      "Advocate of the High Court of Tanzania with a valid practising certificate",
+      "3 to 5 years of legal work, ideally in banking or corporate governance",
+      "Good knowledge of banking law and governance rules",
+      "A Master's degree or extra professional training is an advantage"
+    ],
+    howToApply: "Email an application letter, CV, certified copies of certificates and three work referees to hrm.tanzania@bankofbaroda.co.tz, addressed to the Head of Human Resources, with the subject \"Legal Officer/Company Secretary job at Bank of Baroda (Tanzania) Limited, December 2026\", before 22 December 2026, 4:00 PM. The bank does not charge any recruitment fee."
+  },
+  {
+    title: "Finance Officer",
+    org: "Bank of Baroda (Tanzania) Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-22",
+    link: "",
+    field: "Accounting & Finance",
+    sector: "banking",
+    summary: "Handle the bank's daily accounts, prepare financial statements and reports, and make sure tax and regulatory returns are filed on time.",
+    requirements: [
+      "Bachelor's degree in accounting, finance, commerce or similar",
+      "CPA (T) qualification is a must",
+      "At least 3 years in accounting or finance, ideally at a bank",
+      "Comfortable with accounting software and Microsoft Office",
+      "Open to Tanzanian citizens"
+    ],
+    howToApply: "Email an application letter, CV, certified copies of certificates and three work referees to hrm.tanzania@bankofbaroda.co.tz, addressed to the Head of Human Resources, with the subject \"Finance Officer job at Bank of Baroda (Tanzania) Limited, December 2026\", before 22 December 2026, 4:00 PM. The bank does not charge any recruitment fee."
+  },
+  {
+    title: "Head of Risk Management",
+    org: "Bank of Baroda (Tanzania) Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-22",
+    link: "",
+    field: "Risk Management",
+    sector: "banking",
+    summary: "Lead the bank's risk team: spot and reduce major risks, watch liquidity, run stress tests and report on risk to management and the board.",
+    requirements: [
+      "Bachelor's degree in risk management, finance, banking, accounting, economics or similar",
+      "3 to 5 years in risk management, ideally at a bank",
+      "Good knowledge of banking rules and risk frameworks",
+      "Understands liquidity, operational and enterprise-wide risk",
+      "A Master's degree or professional certificate is an advantage"
+    ],
+    howToApply: "Email an application letter, CV, certified copies of certificates and three work referees to hrm.tanzania@bankofbaroda.co.tz, addressed to the Head of Human Resources, with the subject \"Head of Risk Management job at Bank of Baroda (Tanzania) Limited, December 2026\", before 22 December 2026, 4:00 PM. The bank does not charge any recruitment fee."
+  },
+  {
+    title: "Finance Personnel",
+    org: "Defreeh Logistics Company Ltd",
+    location: "Dar es Salaam, Mwanza",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["logistics", "banking"],
+    summary: "Look after the finances and reports of a clearing and forwarding company, with posts in Dar es Salaam and Mwanza.",
+    requirements: [
+      "Bachelor's degree in finance, accounting or similar",
+      "2 to 3 years at a logistics company, ideally in clearing and forwarding",
+      "Good grasp of basic accounting and financial reporting",
+      "Strong Excel and Word skills",
+      "Honest, accurate and able to meet deadlines under pressure"
+    ],
+    howToApply: "Email your CV to hr@defreehlogistics.co.tz before 25 December 2026. Only shortlisted candidates will be contacted."
+  },
+  {
     title: "Group General Manager",
     org: "Divine Logistics, Behold Capital & SeedCapital",
     location: "Dar es Salaam",
