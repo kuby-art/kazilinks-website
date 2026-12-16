@@ -21,7 +21,7 @@
    It counts page views, plus every WhatsApp and advert click as an event, e.g.
    "wa/cv-check", "wa/job", "advert/job", so you can see which buttons bring clients. */
 (function () {
-  var GOATCOUNTER = ''; // e.g. 'kazilinks'
+  var GOATCOUNTER = 'kazilinks'; // https://kazilinks.goatcounter.com
   if (!GOATCOUNTER || location.protocol === 'file:') return;
   window.goatcounter = { no_onload: false };
   var s = document.createElement('script');
