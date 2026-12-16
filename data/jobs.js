@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Pilot - Aerial Monitoring and Technical Advisor Law Enforcement (2 Posts)",
+    org: "Frankfurt Zoological Society (FZS)",
+    location: "Lindi / Morogoro",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2027-01-08",
+    link: "https://zoologisch.jobs.personio.de/job/2937257?_pc=3489203",
+    field: "Aviation / Wildlife Conservation",
+    sector: ["ngo", "other"],
+    summary: "Fly and look after conservation aircraft in Selous Game Reserve or Nyerere National Park, carrying out anti-poaching patrols and wildlife counts with TAWA and TANAPA.",
+    requirements: [
+      "Experienced pilot, ideally around 2,000 flying hours",
+      "Experience flying in remote field locations",
+      "Background in law enforcement and aerial monitoring in protected areas",
+      "Good knowledge of aircraft maintenance, safety rules and flight procedures",
+      "Valid pilot licence"
+    ],
+    howToApply: "Apply online on the FZS careers portal before 8 January 2027. Combine your cover letter, detailed CV with references, and copies of certificates and pilot licences into one PDF file."
+  },
+  {
     title: "Technical Operator - Brewing",
     org: "East African Breweries PLC (EABL) - Diageo",
     location: "Mwanza",
