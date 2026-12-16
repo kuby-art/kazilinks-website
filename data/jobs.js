@@ -48,6 +48,106 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Quality Assurance Documentation Assistant",
+    org: "Tanzania Pharmaceutical Industries Ltd (TPIL)",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-21",
+    link: "",
+    field: "Pharmacy / Quality Assurance",
+    sector: ["health", "admin"],
+    summary: "Keep the factory's quality documents and records in order, up to date and ready for TMDA and WHO inspections.",
+    requirements: [
+      "Diploma in Pharmacy",
+      "Registered with the Pharmacy Council",
+      "Understands WHO GMP and TMDA rules",
+      "Careful with detail, version control and record keeping",
+      "Trustworthy with confidential records; women are encouraged to apply"
+    ],
+    howToApply: "Email a CV (1-2 pages) and a one-page application letter to hr@auditaxinternational.co.tz with the subject \"Quality Assurance Documentation Assistant at Tanzania Pharmaceutical Industries Ltd, December 2026\" before 21 December 2026. No fee is charged."
+  },
+  {
+    title: "Production Operators (6 posts)",
+    org: "Tanzania Pharmaceutical Industries Ltd (TPIL)",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-21",
+    link: "",
+    field: "Pharmaceutical Manufacturing",
+    sector: ["health", "engineering"],
+    summary: "Set up and run medicine-making machines on shift, carry out quality checks and keep accurate batch records.",
+    requirements: [
+      "Form IV with science passes (Form VI science is a plus)",
+      "Ordinary Diploma (NTA 6) in pharmaceutical sciences, process technology, mechanical, electrical or mechatronics engineering",
+      "Experience with machines such as granulators, tablet presses, coaters or blister packers",
+      "Able to follow SOPs and keep clean, accurate production records",
+      "Strong on hygiene, safety and quality"
+    ],
+    howToApply: "Email a CV (1-2 pages) and a one-page application letter to hr@auditaxinternational.co.tz with the subject \"Production Operators (6 Posts) at Tanzania Pharmaceutical Industries Ltd, December 2026\" before 21 December 2026. No fee is charged."
+  },
+  {
+    title: "Electrical Technician",
+    org: "Tanzania Pharmaceutical Industries Ltd (TPIL)",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-21",
+    link: "",
+    field: "Electrical Maintenance",
+    sector: ["engineering", "health"],
+    summary: "Maintain, repair and install the electrical systems that keep a medicine factory and its utilities running safely.",
+    requirements: [
+      "Diploma or Advanced Diploma in electrical engineering, installation or industrial maintenance",
+      "Full technical certificates",
+      "Knows motors, control panels, PLCs and VFDs",
+      "Good at finding and fixing electrical faults",
+      "Follows safety rules such as lockout/tagout"
+    ],
+    howToApply: "Email a CV, a short application letter and copies of your certificates to hr@auditaxinternational.co.tz with the subject \"Electrical Technician at Tanzania Pharmaceutical Industries Ltd, December 2026\" before 21 December 2026. No fee is charged."
+  },
+  {
+    title: "Production Cleaners (2 posts)",
+    org: "Tanzania Pharmaceutical Industries Ltd (TPIL)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-18",
+    link: "",
+    field: "Cleaning & Hygiene",
+    sector: ["health", "other"],
+    summary: "Keep the medicine production rooms clean and hygienic by following strict cleaning steps and filling in cleaning logs.",
+    requirements: [
+      "Form IV (CSEE) certificate",
+      "Training in housekeeping, cleaning or environmental health is a plus",
+      "Knows how to handle detergents and disinfectants safely",
+      "Can read labels and fill in simple records in English and Kiswahili",
+      "Basic knowledge of GMP or cleanrooms is a plus"
+    ],
+    howToApply: "Email a CV (1-2 pages) and a one-page application letter to hr@auditaxinternational.co.tz with the subject \"Production Cleaners at Tanzania Pharmaceutical Industries Ltd - Job vacancies, December 2026\" before 18 December 2026. No fee is charged."
+  },
+  {
+    title: "Fleet Manager",
+    org: "Tabono Consult Limited (for a client company)",
+    location: "Kibaha, Pwani",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2026-12-23",
+    link: "https://apps.truebitstech.com/abantu/symfony/web/index.php/recruitmentApply/applyVacancy/id/130",
+    field: "Logistics & Transport",
+    sector: "logistics",
+    summary: "12-month contract running a cargo truck fleet on local and cross-border routes, covering maintenance, fuel costs, drivers and permits.",
+    requirements: [
+      "Bachelor's degree or Higher Diploma in logistics, transport, mechanical or automotive engineering",
+      "At least 4 years managing a commercial fleet",
+      "Experience with long-haul heavy trucks in East or Southern Africa is a strong plus",
+      "Knows GPS tracking, workshop management and cost control",
+      "Strong leader of mixed teams"
+    ],
+    howToApply: "Put your CV, a short application letter and copies of your certificates into one PDF and apply online on the recruitment portal (role listed as \"Fleet Manager - Kibaha\") before 23 December 2026. Tabono does not charge any fee."
+  },
+  {
     title: "Bonded Warehouse Supervisor",
     org: "Tabono Consult Limited (for a client company)",
     location: "Kisarawe, Pwani",

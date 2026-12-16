@@ -203,7 +203,7 @@ window.KAZI_SW = (function () {
     'WhatsApp, fastest': 'WhatsApp (njia ya haraka zaidi)',
     'Call us': 'Tupigie simu',
     'Hours': 'Saa za kazi',
-    'Sunday to Thursday, 8:00 to 20:00. Friday, 8:00 to 17:00. Closed on Saturday. Message us any time: we reply first thing when we open.': 'Jumapili hadi Alhamisi, saa 2:00 asubuhi hadi saa 2:00 usiku. Ijumaa, saa 2:00 asubuhi hadi saa 11:00 jioni. Jumamosi tumefunga. Unaweza kutuma ujumbe wakati wowote; tutakujibu mara tu tunapofungua.',
+    'Sunday to Friday, 8:00 to 20:00 (Friday until 17:00). Closed on Saturday. Message us any time: we reply first thing when we open.': 'Jumapili hadi Ijumaa, saa 2:00 asubuhi hadi saa 2:00 usiku (Ijumaa hadi saa 11:00 jioni). Jumamosi tumefunga. Unaweza kutuma ujumbe wakati wowote; tutakujibu mara tu tunapofungua.',
     'Send us a message': 'Tutumie ujumbe',
     'Your message opens in WhatsApp, so you can check it before sending.': 'Ujumbe wako utafunguka kwenye WhatsApp, hivyo utaweza kuusoma kabla ya kuutuma.',
     'Your name': 'Jina lako',
