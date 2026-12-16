@@ -48,6 +48,39 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Lecturer in ICT (5 posts)",
+    org: "Ruaha Catholic University (RUCU)",
+    location: "Iringa",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2027-01-15",
+    link: "",
+    field: "ICT / Teaching",
+    sector: ["education", "ict"],
+    summary: "Teach ICT courses to university students in Iringa as a full lecturer.",
+    requirements: [
+      "PhD in ICT or a related field"
+    ],
+    howToApply: "Send your application by email to dhrm@rucu.ac.tz before 15 January 2027. Phone: 0699 997 950."
+  },
+  {
+    title: "Assistant Lecturer in ICT (6 posts)",
+    org: "Ruaha Catholic University (RUCU)",
+    location: "Iringa",
+    type: "job",
+    posted: "2026-12-16",
+    deadline: "2027-01-15",
+    link: "",
+    field: "ICT / Teaching",
+    sector: ["education", "ict"],
+    summary: "Support teaching of ICT courses at the university as an assistant lecturer.",
+    requirements: [
+      "Master's degree in ICT or a related field",
+      "GPA of at least 3.5"
+    ],
+    howToApply: "Send your application by email to dhrm@rucu.ac.tz before 15 January 2027. Phone: 0699 997 950."
+  },
+  {
     title: "Library Assistant",
     org: "Tanzanian Training Centre for International Health (TTCIH)",
     location: "Ifakara, Morogoro",
