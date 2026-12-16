@@ -360,7 +360,7 @@ window.KAZI_JOBS = [
       "Good with Microsoft Office; GymMaster or similar systems is a plus",
       "Honest, well organised and able to keep information private"
     ],
-    howToApply: "Email your application to hr@ambongroup.com before 20 December 2026. Never pay any fee to apply."
+    howToApply: "Email your application to hr@ambonigroup.com before 20 December 2026. Never pay any fee to apply."
   },
   {
     title: "Admin and Event Coordinator",
@@ -380,7 +380,7 @@ window.KAZI_JOBS = [
       "Strong communication and customer service skills",
       "Able to negotiate with suppliers and keep to event budgets"
     ],
-    howToApply: "Email your application to hr@ambongroup.com before 20 December 2026."
+    howToApply: "Email your application to hr@ambonigroup.com before 20 December 2026."
   },
   {
     title: "Field Officer Intern",
