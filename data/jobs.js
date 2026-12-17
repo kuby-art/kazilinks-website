@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Accountant",
+    org: "Amacha Credit",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-23",
+    link: "https://amachacredit.co.tz/job-application-form/",
+    field: "Accounting & Finance",
+    sector: "banking",
+    summary: "Keep the company's books, reports, payroll, taxes and budgets accurate at its head office, on a contract basis.",
+    requirements: [
+      "Bachelor's degree in Accounting, Finance or a similar field",
+      "CPA (T), ACCA or a similar professional qualification is a plus",
+      "At least 3 years of relevant work experience",
+      "Good analytical and computer skills",
+      "Shortlisted candidates will present projects they have worked on"
+    ],
+    howToApply: "Apply online through the company's job application form, attaching an application letter, CV and copies of academic and professional certificates, by 23 December 2026. Only shortlisted candidates will be contacted."
+  },
+  {
     title: "IT Support Associate 1",
     org: "Grant Thornton Tanzania",
     location: "Dar es Salaam",
