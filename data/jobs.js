@@ -48,6 +48,86 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Accounts Payable Technician (VAT and Admin)",
+    org: "U.S. Embassy in Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["banking", "admin"],
+    summary: "Handle payments to suppliers and staff and money owed to the Embassy's finance office, making sure every transaction is accurate and follows the rules.",
+    requirements: [
+      "At least 2 years of college or university study in Finance, Accounting, Business Administration or similar",
+      "At least 2 years in accounts payable or receivable, disbursements or vouchering",
+      "Good English and fluent Swahili (both may be tested)",
+      "Good with Word, Excel, Outlook and PowerPoint",
+      "Able to get security and medical clearance"
+    ],
+    howToApply: "Apply online through the U.S. Embassy's Electronic Recruitment Application (ERA) system before 5 January 2027. Explain your education and experience clearly in the application."
+  },
+  {
+    title: "Audit Administrator",
+    org: "RSM Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-31",
+    link: "https://www.rsm.global/tanzania/auditadministrator",
+    field: "Administration",
+    sector: ["admin", "banking"],
+    summary: "Support the audit team with office work: keep proposal and marketing records up to date, prepare and format reports, and follow up on timesheets and training.",
+    requirements: [
+      "Diploma or Advanced Diploma in Business Administration, Office Management, Accounting or similar",
+      "2 to 3 years of office administration or coordination work",
+      "Very good Word and Excel skills, especially formatting reports",
+      "Well organised, able to meet deadlines and keep information confidential",
+      "Experience in an audit or accounting firm is an advantage"
+    ],
+    howToApply: "Apply online on the RSM Tanzania recruitment page before 31 December 2026. Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Business Finance Controller",
+    org: "Karimjee Group",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-24",
+    link: "",
+    field: "Finance & Accounting",
+    sector: "banking",
+    summary: "Lead the finance side of a Karimjee business: accounts, tax, financial controls and reports, while working closely with the operations teams.",
+    requirements: [
+      "Bachelor's degree in Commerce, Finance or Accounting; CPA, CA or ACCA strongly preferred",
+      "8 to 10 years in finance, including work as a Financial Controller or similar",
+      "Good knowledge of IFRS, local accounting rules and tax law",
+      "Experience with ERP systems and making finance work less manual",
+      "Background in automotive, distribution or manufacturing is an advantage"
+    ],
+    howToApply: "Email your application to recruitment@karimjee.com before 24 December 2026 at 5:00 PM."
+  },
+  {
+    title: "Sales Engineer - Mechanical",
+    org: "Mizztech Tanzania Limited",
+    location: "Mwanza",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Sales & Engineering",
+    sector: ["sales", "mining"],
+    summary: "A graduate role selling mining and industrial equipment in Mwanza: look after customers, help them choose the right products and find new business.",
+    requirements: [
+      "Bachelor's degree in Mechanical or Metallurgical Engineering",
+      "Basic knowledge of bearings and pumps",
+      "Good English and Swahili, spoken and written",
+      "Must live in Mwanza or be ready to move there, and be ready to travel",
+      "Tanzanian citizens only"
+    ],
+    howToApply: "Email your CV to charles.komen@mizztech.com or john.gittigan@mizztech.com before 31 December 2026 (reference MIZZ/HR/12/26)."
+  },
+  {
     title: "Technical Trainer - OHS",
     org: "Barrick Gold Corporation",
     location: "Tarime, Mara",
