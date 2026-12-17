@@ -48,6 +48,24 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Customer Care Staff",
+    org: "Ebrahim Haji Charitable Health Centre",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Customer Service",
+    sector: ["health", "sales"],
+    summary: "Welcome and help patients and visitors at a charitable health centre on Asia Street, answering questions and guiding them through their visit.",
+    requirements: [
+      "Speaks English and Kiswahili clearly and confidently",
+      "Can handle several tasks at the same time",
+      "Past work in a hospital or health centre is a plus"
+    ],
+    howToApply: "Email your application to operations@ebrahimhaji.co.tz before 31 December 2026. Phone: +255 22 211 4996. Office: Asia Street, Dar es Salaam."
+  },
+  {
     title: "Senior Social Worker",
     org: "Kafika House",
     location: "Arusha",
