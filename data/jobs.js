@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "IT Support Associate 1",
+    org: "Grant Thornton Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2027-01-03",
+    link: "",
+    field: "ICT",
+    sector: ["ict", "banking"],
+    summary: "Keep the firm's computers, network and user accounts running well and give day-to-day technical help to staff in the Operations Department.",
+    requirements: [
+      "Degree in Computer Engineering, IT, Computer Science or a related field",
+      "At least 2 years in a similar IT support role",
+      "Hands-on skills with firewalls, IPsec VPN and virtual machines",
+      "Experience with Office 365, Active Directory and antivirus tools",
+      "Good knowledge of IT security, backups and disaster recovery"
+    ],
+    howToApply: "Email your CV to recruitment@tz.gt.com with the subject ITA/OPD/January/2027, on or before 3 January 2027. Only shortlisted candidates will be contacted."
+  },
+  {
     title: "Accountant",
     org: "Epvate & Fortune International Consulting (for a client in the sports industry)",
     location: "Tanzania",
