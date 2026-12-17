@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Multi-Skilled Administrative Operative (Consular Section)",
+    org: "Embassy of Belgium in Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-29",
+    link: "",
+    field: "Administration & Customer Service",
+    sector: "admin",
+    summary: "Help visitors and applicants at the embassy's consular desk, check their documents, answer emails and calls, and review consular invoices and receipts. One-year full-time contract.",
+    requirements: [
+      "Completed upper secondary school, or relevant work experience",
+      "At least 2 years in consular work or customer service",
+      "Good with Word, Excel, PowerPoint and Outlook",
+      "Very good English, spoken and written",
+      "Dutch, French or Kiswahili is a plus"
+    ],
+    howToApply: "Email a short motivation letter and an English CV with a photo to Mr. Pierre Bertels, Head of Administration, at pierre.bertels@diplobel.fed.be before 29 December 2026. Shortlisted candidates will be invited for an interview and a test."
+  },
+  {
     title: "Driver",
     org: "Mwiba Holdings Limited",
     location: "Serengeti",
