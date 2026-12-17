@@ -48,6 +48,46 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Marketing Executive",
+    org: "ABC Group Tanzania (ABC Ceramics)",
+    location: "Kahama",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-20",
+    link: "",
+    field: "Marketing",
+    sector: ["media", "sales"],
+    summary: "Promote the ABC Ceramics brand in Kahama, study the local market and find new ways to reach customers.",
+    requirements: [
+      "Diploma or degree in Marketing, Business Administration, Communications or similar",
+      "1 to 3 years in marketing or brand promotion is preferred",
+      "Good at talking with people and giving presentations",
+      "Able to use Word, Excel, PowerPoint and basic digital marketing tools",
+      "The employer is asking for male candidates for this role"
+    ],
+    howToApply: "Email your CV to careers@abctanzania.com before 20 December 2026. Write the job title (Marketing Executive) in your application. Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Sales Executive",
+    org: "ABC Group Tanzania (ABC Ceramics)",
+    location: "Mwanza",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-20",
+    link: "",
+    field: "Sales",
+    sector: "sales",
+    summary: "Serve customers in the ABC Ceramics showroom in Mwanza, close sales and reach monthly targets.",
+    requirements: [
+      "Diploma or degree in Sales, Marketing, Business or similar",
+      "1 to 3 years in showroom sales, retail or customer service is preferred",
+      "Confident, well presented and good at negotiating",
+      "Able to use Excel, Word and a POS system",
+      "The employer is asking for male candidates for this role"
+    ],
+    howToApply: "Email your CV to careers@abctanzania.com before 20 December 2026. Write the job title (Sales Executive) in your application. Only shortlisted candidates will be contacted."
+  },
+  {
     title: "Accounts Payable Technician (VAT and Admin)",
     org: "U.S. Embassy in Tanzania",
     location: "Dar es Salaam",
