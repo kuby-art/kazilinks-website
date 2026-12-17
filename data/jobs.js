@@ -48,6 +48,146 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Senior Social Worker",
+    org: "Kafika House",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Social Work",
+    sector: ["ngo", "health"],
+    summary: "Lead the social work team at a children's care home for kids having surgery for treatable disabilities, handling difficult cases, supervising staff and keeping children safe.",
+    requirements: [
+      "Bachelor's degree in Social Work, Sociology, Community Development or similar",
+      "At least 5 years in case management, counselling or community outreach",
+      "1 to 2 years of supervising other staff",
+      "Experience with children or people with disabilities is a big plus",
+      "Fluent in Kiswahili and English; TASWO registration is a plus"
+    ],
+    howToApply: "Email a 1-2 page CV, a short cover letter and copies of your certificates to recruitment@kafikahouse.org with the subject \"Application for Senior Social Worker\" before 31 December 2026. Kafika House does not charge any fee."
+  },
+  {
+    title: "Social Worker",
+    org: "Kafika House",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Social Work",
+    sector: ["ngo", "health"],
+    summary: "Give counselling and day-to-day support to children having surgery for treatable disabilities and to their families, from admission to discharge.",
+    requirements: [
+      "Bachelor's degree or Advanced Diploma in Social Work, Sociology, Community Development or similar",
+      "At least 3 years in case management, counselling or community outreach",
+      "Experience in a hospital, NGO or social welfare office is preferred",
+      "Caring, reliable and able to keep patient information private",
+      "Fluent in Kiswahili and English; TASWO registration is a plus"
+    ],
+    howToApply: "Email your CV, a one-page cover letter and copies of your certificates to recruitment@kafikahouse.org with the subject \"Application for Social Worker\" before 31 December 2026. Kafika House does not charge any fee."
+  },
+  {
+    title: "Senior Research Scientist - Postdoc (Modelling)",
+    org: "Ifakara Health Institute (IHI)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Health Research",
+    sector: "health",
+    summary: "Build mathematical and map-based models that help national malaria programmes plan malaria control, and mentor young African modellers.",
+    requirements: [
+      "PhD in Biostatistics, Geostatistics, Mathematics, Disease Modelling, Climate Science or similar",
+      "Strong skills in modelling infectious or mosquito-borne diseases",
+      "Good at coding in R, Python or Stata, with clean, documented code",
+      "Experience working with national disease programmes",
+      "Able to lead research on your own and guide junior staff"
+    ],
+    howToApply: "The advert does not show the application steps. Check Ifakara Health Institute's official careers page and apply before 31 December 2026. IHI does not charge any fee."
+  },
+  {
+    title: "Research Scientist (PhD Student)",
+    org: "Ifakara Health Institute (IHI)",
+    location: "Dodoma",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Health Research & AI",
+    sector: ["health", "ict"],
+    summary: "Research how safe and accurate AI chat models are when used in health care, design ways to test them and publish the results.",
+    requirements: [
+      "Master's degree in Computer Science, Public Health, Statistics, Data Science or similar",
+      "Hands-on experience prompting, fine-tuning or testing large language models",
+      "Strong research and data analysis skills",
+      "Research publications or project management experience is a plus",
+      "Very good English and Kiswahili, spoken and written"
+    ],
+    howToApply: "The advert does not show the application steps. Check Ifakara Health Institute's official careers page and apply before 31 December 2026. IHI does not charge any fee."
+  },
+  {
+    title: "Community Program Coordinator",
+    org: "Plan International",
+    location: "Geita",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2027-01-08",
+    link: "",
+    field: "Community Development",
+    sector: "ngo",
+    summary: "Run child sponsorship and grant-funded projects in a Geita programme area, manage budgets and supervise interns and data clerks.",
+    requirements: [
+      "Bachelor's degree in Social Work, Sociology, Development Studies or similar",
+      "At least 5 years of work with an international NGO",
+      "Experience running projects that cover several sectors",
+      "Can ride a motorcycle and holds a motorcycle licence",
+      "Good with Word, Excel, Outlook and PowerPoint"
+    ],
+    howToApply: "Apply through Plan International's official online recruitment portal with your CV, a short cover letter and copies of your certificates before 8 January 2027."
+  },
+  {
+    title: "Driver & Operations Assistant",
+    org: "Plan International",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2027-01-08",
+    link: "https://jobs.plan-international.org/job/Dar-es-Salaam-Driver-&-Operations-Assistant/1467192533/",
+    field: "Driving & Administration",
+    sector: ["ngo", "logistics"],
+    summary: "Drive staff and visitors safely, look after the office vehicle and its records, and help with office work, meetings and project events.",
+    requirements: [
+      "Diploma in Business Administration, Office Management, Logistics or similar",
+      "At least 3 years as a professional driver with an NGO, government or big company",
+      "Valid Class C driving licence or higher and a defensive driving certificate",
+      "Clean driving record and basic vehicle maintenance skills",
+      "Can use Word, Excel and Outlook"
+    ],
+    howToApply: "Apply online through the Plan International recruitment portal (use the link) with a short CV, a brief cover letter and copies of your certificates before 8 January 2027."
+  },
+  {
+    title: "Senior Lead Technician",
+    org: "Power Providers Company Limited",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-30",
+    link: "https://docs.google.com/forms/d/e/1FAIpQLSe8liK8IuDMEKo2_fJVZlYMTpWzjBlWdws7OdS1SGvnQoNGHg/viewform",
+    field: "Solar & Renewable Energy",
+    sector: ["engineering", "mining"],
+    summary: "Lead a technical team that installs, starts up and maintains solar power systems, making sure site work is safe, well done and on time.",
+    requirements: [
+      "NTA Level 6 or higher in Electrical, Electronics, Renewable Energy or similar",
+      "At least 5 years of work on solar or renewable energy systems",
+      "Valid EWURA Class S3 or Class C licence",
+      "Valid driving licence and real driving experience",
+      "Experience leading technical teams"
+    ],
+    howToApply: "Do both steps before 30 December 2026: (1) email an application letter, CV, certificates, EWURA licence and driving licence to info@powerproviders.co.tz, and (2) fill in the company's screening questionnaire (use the link)."
+  },
+  {
     title: "Multi-Skilled Administrative Operative (Consular Section)",
     org: "Embassy of Belgium in Tanzania",
     location: "Dar es Salaam",
