@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Accountant",
+    org: "Epvate & Fortune International Consulting (for a client in the sports industry)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2027-01-07",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["banking", "other"],
+    summary: "Lead the finances of a sports organisation: budgets, reporting, cash flow, audits and advice to its executive committee.",
+    requirements: [
+      "Bachelor's or Master's degree in Accounting, Finance, Economics or similar",
+      "7 years of work experience, 3 of them in senior finance roles",
+      "CPA(T), ACCA or an equal accounting qualification",
+      "NBAA registration where it applies",
+      "Good leadership, planning and governance skills"
+    ],
+    howToApply: "Email your CV and cover letter, with the job title as the subject, to recruitment3@epvate-fortunetz.com before 7 January 2027. You may also apply through talenthub.co.tz."
+  },
+  {
     title: "Customer Care Staff",
     org: "Ebrahim Haji Charitable Health Centre",
     location: "Dar es Salaam",
