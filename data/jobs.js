@@ -48,6 +48,86 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Technical Trainer - OHS",
+    org: "Barrick Gold Corporation",
+    location: "Tarime, Mara",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-29",
+    link: "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/243635",
+    field: "Mining Safety & Training",
+    sector: ["mining", "education"],
+    summary: "Plan and run underground safety and technical training at the mine, check workers' skills, carry out inspections and help investigate incidents.",
+    requirements: [
+      "Secondary education plus a college qualification in training or a related field",
+      "At least 5 years in underground mining safety and training, including supervision",
+      "5 years or more operating heavy mobile equipment underground",
+      "Level III First Aid certificate, blasting certificate and a light vehicle driving licence",
+      "NOSHC I and II or Certificate IV in workplace training is an advantage"
+    ],
+    howToApply: "Apply online on the Barrick careers portal with an updated CV and your certificates before 29 December 2026. Barrick does not charge any fee to apply."
+  },
+  {
+    title: "UG Mechanical Fitter",
+    org: "Barrick Gold Corporation",
+    location: "Tarime, Mara",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-29",
+    link: "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/243594",
+    field: "Mechanical Engineering",
+    sector: ["mining", "engineering"],
+    summary: "Service, repair and inspect underground mining machines, plan maintenance work and keep equipment running safely with little downtime.",
+    requirements: [
+      "Trade qualification or technician certificate in mechanical engineering",
+      "At least 5 years after apprenticeship working on underground mobile mining machines",
+      "Experience with Sandvik and Caterpillar equipment is a strong plus",
+      "Good fault-finding skills and a strong safety record",
+      "Basic computer skills (Excel, Word, Outlook), good English and able to drive"
+    ],
+    howToApply: "Apply online on the Barrick careers portal (job reference 243594) with an updated CV before 29 December 2026. Barrick does not charge any fee to apply."
+  },
+  {
+    title: "Operational Risk Manager",
+    org: "NBC Bank (National Bank of Commerce)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-22",
+    link: "",
+    field: "Banking & Risk Management",
+    sector: "banking",
+    summary: "Oversee operational risk across the bank's business units, check risk reports and controls, train risk champions and report to management committees.",
+    requirements: [
+      "Bachelor's degree or advanced diploma in finance, accounting, economics, IT, business or a related field",
+      "At least 3 years in risk and control work, with 2 years or more in operational risk",
+      "Good knowledge of current risk trends in banking",
+      "Able to prepare clear risk reports and dashboards for management",
+      "Good communication and training skills"
+    ],
+    howToApply: "Apply on NBC Bank's official careers page using job reference R-15993061 before 22 December 2026."
+  },
+  {
+    title: "Manager Capital Expenditure (CAPEX)",
+    org: "CRDB Bank PLC",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Banking & Finance",
+    sector: "banking",
+    summary: "Run the bank's budgeting and tracking of capital projects such as branches and technology, report on spending and find ways to cut costs.",
+    requirements: [
+      "Bachelor's degree in computer science, engineering, statistics, data science, project management or a related field",
+      "At least 5 years in FP&A, budgeting, cost management, project finance or investment appraisal",
+      "Skilled in financial modelling and investment appraisal (NPV, IRR, payback)",
+      "Good with Power BI, Excel, SQL and ERP systems",
+      "A Master's degree or CPA, ACCA, CFA or PMP is an advantage"
+    ],
+    howToApply: "Apply on CRDB Bank's official careers portal with an updated CV before 30 December 2026."
+  },
+  {
     title: "Manager Operational Expenditure (OPEX)",
     org: "CRDB Bank PLC",
     location: "Tanzania",
