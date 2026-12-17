@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Driver",
+    org: "Mwiba Holdings Limited",
+    location: "Serengeti",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-21",
+    link: "",
+    field: "Driving & Transport",
+    sector: ["logistics", "hospitality"],
+    summary: "Drive guests, staff and supplies for a hospitality company, based in Serengeti and moving to other company sites when needed.",
+    requirements: [
+      "A valid driving licence",
+      "At least 3 years of driving experience",
+      "Training or knowledge in driving or vehicle mechanics",
+      "Can do basic vehicle maintenance and use GPS and map apps",
+      "Reliable, on time and good with customers"
+    ],
+    howToApply: "Email your CV to recruitment@kdtl.co.tz with the subject \"Application - Driver\" before 21 December 2026. If you hear nothing within 30 days after the deadline, take it that you were not selected."
+  },
+  {
     title: "Marketing Executive",
     org: "ABC Group Tanzania (ABC Ceramics)",
     location: "Kahama",
