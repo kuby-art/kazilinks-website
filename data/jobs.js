@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Manager Operational Expenditure (OPEX)",
+    org: "CRDB Bank PLC",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-17",
+    deadline: "2026-12-30",
+    link: "https://careers.crdbbank.co.tz/jobs",
+    field: "Banking & Finance",
+    sector: "banking",
+    summary: "Lead the planning and control of the bank's running costs, tracking spending against budget, reporting to management and finding ways to save money.",
+    requirements: [
+      "Bachelor's degree in Finance, Accounting, Economics, Business, Statistics or a similar field",
+      "At least 5 years in budgeting, cost management, FP&A or management accounting",
+      "Experience preparing budgets, analysing costs and writing management reports",
+      "Good skills in Excel, Power BI and ERP systems",
+      "CPA, ACCA, CFA, CIMA or a Master's degree is an advantage"
+    ],
+    howToApply: "Apply online on the CRDB Bank careers portal with an updated CV before 30 December 2026. CRDB does not charge any fee to apply."
+  },
+  {
     title: "Pilot - Aerial Monitoring and Technical Advisor Law Enforcement (2 Posts)",
     org: "Frankfurt Zoological Society (FZS)",
     location: "Lindi / Morogoro",
