@@ -48,6 +48,106 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Chief Executive Officer (CEO)",
+    org: "Benjamin William Mkapa Foundation (BMF)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-21",
+    link: "",
+    field: "Executive Leadership / Health Systems",
+    sector: ["health", "ngo"],
+    summary: "Lead the whole foundation on a five-year renewable contract, reporting to the Board of Trustees, managing a budget of about USD 15 million and growing its health-workforce work across Africa.",
+    requirements: [
+      "Ready for frequent travel within Tanzania, the region and abroad"
+    ],
+    howToApply: "Email your application to impact@impactacademy.co.tz before 21 December 2026."
+  },
+  {
+    title: "Senior Finance Grants Officer - Faith and Community Initiative (3 posts)",
+    org: "World Vision Tanzania (WVT)",
+    location: "Arusha, Dar es Salaam, Mbeya, Mwanza, Tabora, Zanzibar",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["ngo", "banking"],
+    summary: "Handle budgets, forecasts, partner grant finances, audit readiness and financial controls for a health programme run through five regional hubs.",
+    requirements: [
+      "Open to Tanzanian (local) applicants only"
+    ],
+    howToApply: "Apply on World Vision's official careers website (search for the job title) before 25 December 2026. The job offer depends on donor approval."
+  },
+  {
+    title: "Monitoring, Evaluation, Reporting and Learning (MERL) Officer - Hub Level (6 posts)",
+    org: "World Vision Tanzania (WVT)",
+    location: "Arusha, Dar es Salaam, Mbeya, Mwanza, Tabora, Zanzibar",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Monitoring & Evaluation",
+    sector: ["ngo", "health"],
+    summary: "Track programme indicators, check data quality against national health systems such as DHIS2 and monitor partner results at a regional hub.",
+    requirements: [
+      "Open to Tanzanian (local) applicants only"
+    ],
+    howToApply: "Apply on World Vision's official careers website (search for the job title) before 25 December 2026. The job offer depends on donor approval."
+  },
+  {
+    title: "Project Officer - Hub Level (6 posts)",
+    org: "World Vision Tanzania (WVT)",
+    location: "Arusha, Dar es Salaam, Mbeya, Mwanza, Tabora, Zanzibar",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Project Management",
+    sector: ["ngo", "health"],
+    summary: "Plan and follow up hub activities, coordinate faith-based partners and health facilities, and keep records and weekly progress reports for a health programme.",
+    requirements: [
+      "Open to Tanzanian (local) applicants only"
+    ],
+    howToApply: "Apply on World Vision's official careers website (search for the job title) before 25 December 2026. The job offer depends on donor approval."
+  },
+  {
+    title: "Logistics & Administrative Officer - Faith and Community Initiative (3 posts)",
+    org: "World Vision Tanzania (WVT)",
+    location: "Arusha, Dar es Salaam, Mbeya, Mwanza, Tabora, Zanzibar",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Logistics & Administration",
+    sector: ["ngo", "logistics"],
+    summary: "Organise procurement follow-up, travel, vehicles, events, assets and office support for a programme with five regional hubs.",
+    requirements: [
+      "Open to Tanzanian (local) applicants only"
+    ],
+    howToApply: "Apply on World Vision's official careers website (search for the job title) before 25 December 2026. The job offer depends on donor approval."
+  },
+  {
+    title: "Driver - Faith and Community Initiative (6 posts)",
+    org: "World Vision Tanzania (WVT)",
+    location: "Arusha, Dar es Salaam, Mbeya, Mwanza, Tabora, Zanzibar",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Driving & Transport",
+    sector: ["ngo", "logistics"],
+    summary: "Drive staff and goods safely, keep vehicles clean, serviced and properly documented, fill in the logbook and deliver documents.",
+    requirements: [
+      "Form IV education and a valid Class C driving licence",
+      "At least 3 years of work in NGOs",
+      "NIT or VETA advanced driving certificate is a plus",
+      "Speaks English and good Kiswahili",
+      "Must be a committed Christian"
+    ],
+    howToApply: "Prepare a 1-2 page CV and a one-page cover letter, then apply on World Vision's official careers website before 25 December 2026. The job offer depends on donor approval."
+  },
+  {
     title: "Process Plant Operator I (2 posts)",
     org: "Barrick Gold Corporation",
     location: "Tarime, Mara",
