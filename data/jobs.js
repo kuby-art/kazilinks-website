@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Sales Associates (100 posts)",
+    org: "Hope Holding (Amal Home)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-24",
+    link: "",
+    field: "Sales",
+    sector: "sales",
+    summary: "Entry-level sales roles for recent graduates, starting with company training and exams; the advert is open to women only.",
+    requirements: [
+      "Bachelor's degree in Business Administration, Marketing, Economics or a related field",
+      "Upper second class degree (GPA 3.5 or above)",
+      "Aged 24 to 30 years",
+      "Strong communication and persuasion skills",
+      "Graduates of UDSM, IFM and CBE are especially encouraged"
+    ],
+    howToApply: "Email your CV to hr@hopeholding.co.tz before 24 December 2026. For enquiries call 0657 199 662."
+  },
+  {
     title: "Chief Executive Officer (CEO)",
     org: "Epvate & Fortune International Consulting (for a client in the sports industry)",
     location: "Tanzania",
