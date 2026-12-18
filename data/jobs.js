@@ -49,6 +49,88 @@
 window.KAZI_JOBS = [
   {
     title: "Chief Executive Officer (CEO)",
+    org: "Epvate & Fortune International Consulting (for a client in the sports industry)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2027-01-07",
+    link: "",
+    field: "Executive Leadership / Sports Management",
+    sector: ["admin", "other"],
+    summary: "Head a sports organisation: set its strategy, run daily operations, raise funds, build partnerships and grow Olympic-related sports programmes.",
+    requirements: [
+      "Bachelor's or Master's degree in Business, Management, Sports Management, Public Administration or similar",
+      "At least 10 years of work experience with strong leadership and planning skills",
+      "Experience in financial management and corporate governance",
+      "Good knowledge of strategic management and organisational development"
+    ],
+    howToApply: "Email your CV and a cover letter, with the job title as the subject, to recruitment3@epvate-fortunetz.com before 7 January 2027. You may also apply through talenthub.co.tz."
+  },
+  {
+    title: "Professors / Senior Lecturers and Affiliates (7 posts)",
+    org: "University of Iringa (UoI)",
+    location: "Iringa",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Education / Lecturing",
+    sector: "education",
+    summary: "Teach and lead academic work at the University of Iringa as a professor, senior lecturer or affiliate.",
+    howToApply: "Send an application letter, an updated CV and copies of your certificates and transcripts to: Vice Chancellor, University of Iringa, P.O. Box 200, Iringa, or by email to uoi@uoi.ac.tz, before 25 December 2026."
+  },
+  {
+    title: "Assistant Lecturers (7 posts)",
+    org: "University of Iringa (UoI)",
+    location: "Iringa",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Education / Lecturing",
+    sector: "education",
+    summary: "Join the University of Iringa teaching staff as an assistant lecturer.",
+    howToApply: "Send an application letter, an updated CV and copies of your certificates and transcripts to: Vice Chancellor, University of Iringa, P.O. Box 200, Iringa, or by email to uoi@uoi.ac.tz, before 25 December 2026."
+  },
+  {
+    title: "Head of Sales and Marketing - Petroleum and Lubricants",
+    org: "Tabono Consult Limited (for a client in oil marketing)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-28",
+    link: "https://apps.truebitstech.com/abantu/symfony/web/index.php/recruitmentApply/applyVacancy/id/132",
+    field: "Sales & Marketing",
+    sector: ["sales", "mining"],
+    summary: "Lead the sales and marketing team of a fuel and lubricants company, growing volumes, market share, retail outlets and big business customers.",
+    requirements: [
+      "Bachelor's degree in Marketing, Business Administration, Sales Management or similar",
+      "At least 8 years in sales and marketing, with senior leadership experience",
+      "Work experience in an oil marketing company, especially lubricants",
+      "Has led a sales team of more than 20 people, including regional managers",
+      "Strong negotiation, business growth and sales planning skills"
+    ],
+    howToApply: "Apply online through the recruitment link, under the title \"Head of Sales and Marketing\", before 28 December 2026. Put your CV and all documents in one PDF file. No fee is charged."
+  },
+  {
+    title: "Zonal Technical and Programming Manager - Faith and Community Initiative (6 posts)",
+    org: "World Vision Tanzania (WVT)",
+    location: "Arusha, Dar es Salaam, Mbeya, Mwanza, Tabora, Zanzibar",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Programme Management / Health",
+    sector: ["ngo", "health"],
+    summary: "Lead a regional hub team that helps health facilities give joined-up HIV, TB, malaria, mother and child health and nutrition services, with better referrals and clinical mentoring.",
+    requirements: [
+      "Experience in health programme leadership",
+      "Open to Tanzanian (local) applicants only"
+    ],
+    howToApply: "Apply on World Vision's official careers website (search for the job title) before 25 December 2026. The job offer depends on donor approval."
+  },
+  {
+    title: "Chief Executive Officer (CEO)",
     org: "Benjamin William Mkapa Foundation (BMF)",
     location: "Dar es Salaam",
     type: "job",
