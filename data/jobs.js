@@ -48,6 +48,106 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Process Plant Operator I (2 posts)",
+    org: "Barrick Gold Corporation",
+    location: "Tarime, Mara",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-23",
+    link: "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/243614",
+    field: "Mining / Plant Operations",
+    sector: ["mining", "engineering"],
+    summary: "Run the water treatment plant at North Mara Gold Mine on shift, using the SCADA system, mixing chemicals, taking samples and reporting faults.",
+    requirements: [
+      "Form IV certificate; a diploma, FTC or trade certificate in Mineral Processing is a plus",
+      "At least 2 years running a process plant, including 1 year in water treatment",
+      "Experience handling and mixing chemicals and reagents",
+      "Knows reverse osmosis, filtration and SCADA operations",
+      "Valid Tanzanian driving licence"
+    ],
+    howToApply: "Apply online on the Barrick careers portal (use the link) with an updated CV, a one-page cover letter and copies of your certificates before 23 December 2026."
+  },
+  {
+    title: "Senior Accountant",
+    org: "SBC Tanzania Limited",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-24",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["banking", "other"],
+    summary: "Keep the books of the beverage maker's Arusha plant accurate and up to date, close the accounts each month on time and support tax work and audits.",
+    requirements: [
+      "Degree or Master's degree in Accounting, Finance or a related field",
+      "At least 5 years of work in the FMCG industry",
+      "Must hold CPA modules",
+      "Skilled in financial reports, month-end closing and tax compliance",
+      "Able to meet deadlines with little supervision"
+    ],
+    howToApply: "Combine your CV and copies of your certificates into one PDF and email it to sbc-recruitment@sbc.co.tz with the subject \"Senior Accountant\" before 24 December 2026. Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Driver",
+    org: "Geofields Tanzania Limited (GTL)",
+    location: "Geita",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-26",
+    link: "",
+    field: "Driving & Transport",
+    sector: ["mining", "logistics"],
+    summary: "Drive staff, equipment and supplies safely at Geita Gold Mine, check the vehicle every day and follow site traffic rules.",
+    requirements: [
+      "Form IV certificate",
+      "At least 2 years as a driver, ideally in mining or heavy industry",
+      "Experience driving Coaster buses or similar passenger vehicles",
+      "Valid Tanzanian driving licence with the needed classes (C, D, E and others)",
+      "First aid or advanced driving certificate is a plus"
+    ],
+    howToApply: "Email your CV, a cover letter and copies of your certificates to recruitment@geofields.co.tz with the subject \"Driver at Geofields Tanzania Limited (GTL) in Geita - December 2026\" before 26 December 2026 at 6:00 PM. Geofields does not take money for jobs."
+  },
+  {
+    title: "Digital Sales Manager",
+    org: "World Vision Tanzania (WVT)",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Sales & Digital Financial Services",
+    sector: ["ngo", "sales"],
+    summary: "Grow the use of digital banking services such as the mobile app, USSD, agents, digital payments and digital loans, and bring in new savers and savings groups.",
+    requirements: [
+      "Bachelor's degree in Business, Marketing, Finance, Economics, Banking, IT or similar",
+      "At least 3 years in banking, microfinance, digital financial services or sales",
+      "Proven record in sales management and winning new customers",
+      "Good knowledge of mobile money, USSD, ATMs and agency banking",
+      "Open to Tanzanian applicants only"
+    ],
+    howToApply: "Apply online on World Vision's official careers portal (job reference JR54742) before 31 December 2026."
+  },
+  {
+    title: "Assistant to the Head of Mission",
+    org: "Embassy of Switzerland in Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-18",
+    deadline: "2027-01-25",
+    link: "",
+    field: "Administration / Executive Assistance",
+    sector: "admin",
+    summary: "Work as the senior secretary to the Swiss Ambassador: manage the diary and letters, plan official trips and events, and handle protocol with ministries and other missions.",
+    requirements: [
+      "Bachelor's degree in Business Administration or Social Sciences",
+      "At least 5 years of office administration work, 2 of them as a senior secretary",
+      "Must have worked for an international employer or a foreign mission",
+      "Very good English and Kiswahili; French or German is a plus",
+      "Strong skills in Outlook, Word, Excel and PowerPoint"
+    ],
+    howToApply: "Email daressalaam.jobapplication@eda.admin.ch to ask for the official application form, then fill it in and follow the embassy's instructions before 25 January 2027. Open to Tanzanians; only shortlisted candidates will be contacted."
+  },
+  {
     title: "Accountant",
     org: "Amacha Credit",
     location: "Dar es Salaam",
