@@ -48,6 +48,139 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Head of Business & Marketing",
+    org: "Azam Football Club (Azam FC) / Said Salim Bakhresa & Co. Ltd",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-19",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Sports Business & Marketing",
+    sector: ["media", "sales"],
+    summary: "Lead the club's commercial and marketing work, reporting to the CEO: win sponsors, grow ticket, merchandise and membership income, and build the Azam FC brand.",
+    requirements: [
+      "Bachelor's degree in Business, Marketing, Sales, Economics, Sports Management or similar",
+      "At least 5 years in commercial or marketing roles with proven revenue growth",
+      "Experience running marketing campaigns; sports, entertainment or telecom background is a plus",
+      "Good understanding of the Tanzanian market and strong negotiation and leadership skills",
+      "Fluent in English and Swahili"
+    ],
+    howToApply: "Email your CV to recruitment@bakhresa.com on or before 25 December 2026. Only shortlisted candidates will be contacted. No fee is charged."
+  },
+  {
+    title: "Sales and Marketing Officer",
+    org: "Raddy Electronics Tanzania Limited",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-19",
+    deadline: "2026-12-28",
+    link: "",
+    field: "Sales & Marketing",
+    sector: "sales",
+    summary: "Help an electronics company grow its sales, reach more customers and keep strong relationships with them.",
+    requirements: [
+      "Diploma or Bachelor's degree in Sales, Marketing, Business Administration, Commerce or similar",
+      "Sales, marketing or business development experience is an advantage",
+      "Good communication, negotiation and customer care skills"
+    ],
+    howToApply: "Email your CV and a short cover letter to hr@raddyelectronics.co.tz on or before 28 December 2026. No fee is charged."
+  },
+  {
+    title: "Serviced Property / Apartment Supervisor",
+    org: "BMG Group",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-19",
+    deadline: "2026-12-23",
+    link: "",
+    field: "Hospitality / Property Management",
+    sector: "hospitality",
+    summary: "Run the daily operations of serviced apartments, supervising front office, housekeeping, food and maintenance teams while keeping guests happy and costs under control.",
+    requirements: [
+      "Tanzanian citizen living in Dar es Salaam",
+      "Degree or diploma in Hospitality Management, Business Administration, Culinary or similar",
+      "1 to 4 years of experience in hotel or hospitality operations",
+      "Knowledge of food costing, stock and inventory control",
+      "Good leadership and team management skills"
+    ],
+    howToApply: "Put your CV, cover letter and certificates in one PDF file and email it to dngalula@bmggroup.co.tz between 19 and 23 December 2026. No fee is charged."
+  },
+  {
+    title: "Junior Digital Sales (E-commerce)",
+    org: "Smart Maintenance and Smart Park Hotel",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-19",
+    deadline: "2026-12-20",
+    link: "",
+    field: "Digital Sales & E-commerce",
+    sector: ["sales", "hospitality"],
+    summary: "Graduate job in Moshono selling online for an electrical engineering firm and a small hotel: find business clients, run the online shop and handle hotel bookings and Instagram. Full training is given.",
+    requirements: [
+      "Diploma or degree completed between 2024 and 2026",
+      "Studied Electrical Engineering, Marketing, Business, IT, Hospitality or similar",
+      "Fluent in English and Swahili",
+      "Comfortable with LinkedIn, WhatsApp Business, Instagram, email and Excel",
+      "No work experience needed"
+    ],
+    howToApply: "Email your CV and academic certificate or transcript to info@smartmaintenances.com, copying sales@smartparkhotel.com, with the subject Junior Digital Sales @E-commerce and your name, before 20 December 2026. Enquiries: +255 742 600 718 or +255 763 172 946."
+  },
+  {
+    title: "Media Sales",
+    org: "Showorld Optoelectronic Tanzania Co., Ltd",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-19",
+    deadline: "2027-01-15",
+    link: "",
+    field: "Advertising Sales",
+    sector: ["media", "sales"],
+    summary: "Sell advertising space on LED big screens to businesses, supermarkets, brands and event companies, and handle the deal from quote to payment.",
+    requirements: [
+      "Diploma in E-commerce, Media Communication or similar",
+      "At least 1 year of sales experience in advertising, outdoor media or event rentals",
+      "Skills in online and social media marketing"
+    ],
+    howToApply: "Email your CV and a short cover letter to yang@showorldtz.com before 15 January 2027."
+  },
+  {
+    title: "Sales Representative (LED Display Products)",
+    org: "Showorld Optoelectronic Tanzania Co., Ltd",
+    location: "Dar es Salaam, Arusha, Mwanza, Dodoma, Mbeya",
+    type: "job",
+    posted: "2026-12-19",
+    deadline: "2027-01-15",
+    link: "",
+    field: "Sales",
+    sector: ["sales", "ict"],
+    summary: "Grow sales of LED display screens in your region by winning company and government clients and meeting sales targets.",
+    requirements: [
+      "Bachelor's degree in Business, Marketing, E-commerce, IT or similar",
+      "At least 1 year of sales experience; IT, media, security or AV sales is a plus",
+      "Existing business-to-business contacts",
+      "Good digital marketing and social media skills"
+    ],
+    howToApply: "Email your CV and a short cover letter to yang@showorldtz.com before 15 January 2027."
+  },
+  {
+    title: "Social Media Specialist",
+    org: "Showorld Optoelectronic Tanzania Co., Ltd",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-19",
+    deadline: "2027-01-15",
+    link: "",
+    field: "Social Media & Digital Marketing",
+    sector: "media",
+    summary: "Film, edit and post video content and grow the company's social media pages.",
+    requirements: [
+      "Diploma in E-commerce, Media Communication or similar",
+      "At least 2 years managing social media accounts and online campaigns",
+      "Good with Photoshop, Canva, Illustrator, Premiere Pro or similar tools"
+    ],
+    howToApply: "Email your CV and a short cover letter to yang@showorldtz.com before 15 January 2027."
+  },
+  {
     title: "Sales Associates (100 posts)",
     org: "Hope Holding (Amal Home)",
     location: "Tanzania",
@@ -2211,39 +2344,6 @@ window.KAZI_JOBS = [
     howToApply: "Email your application to juniorscholar2015@gmail.com or send it by WhatsApp to 0667 360 247 before 20 December 2026."
   },
   {
-    title: "Branch Manager",
-    org: "Mkombozi Commercial Bank",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-11",
-    deadline: "2026-12-11",
-    link: "",
-    field: "Banking & Finance",
-    sector: "banking",
-    summary: "Lead and run one of the bank's branches.",
-    howToApply: "Email your CV and cover letter to recruitment@mkombozibank.co.tz on or before 11 December 2026."
-  },
-  {
-    title: "Risk and Compliance Officer",
-    org: "iTrust Finance",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-11",
-    deadline: "2026-12-11",
-    link: "",
-    field: "Risk & Compliance",
-    sector: "banking",
-    summary: "Build and monitor the company's risk and compliance systems so that its fund management and brokerage work follows Bank of Tanzania (BoT) and CMSA rules.",
-    requirements: [
-      "Good knowledge of regulatory compliance, risk management and internal controls",
-      "Strong analysis, problem solving and report writing skills",
-      "High integrity and able to keep information confidential",
-      "Good communication and stakeholder management skills",
-      "Able to work independently and use sound judgement"
-    ],
-    howToApply: "Scan the QR code on the advert to apply (company website: www.itrust.co.tz) before 11 December 2026."
-  },
-  {
     title: "Credit Analyst",
     org: "Equity Bank",
     location: "Tanzania",
@@ -2344,26 +2444,6 @@ window.KAZI_JOBS = [
       "Proven record managing large distribution networks and growing revenue"
     ],
     howToApply: "Apply online at https://careers.mcl.co.tz or email hrm@tz.nationmedia.com before 15 December 2026."
-  },
-  {
-    title: "Cashier (Intern, 2 posts)",
-    org: "Maisha na Murua",
-    location: "Tanzania",
-    type: "internship",
-    posted: "2026-12-10",
-    deadline: "2026-12-11",
-    link: "",
-    field: "Accounting & Finance",
-    sector: ["banking", "sales"],
-    summary: "Internship for two women to learn cashier work: taking payments, keeping accurate transaction records and helping customers.",
-    requirements: [
-      "Women only",
-      "Diploma or degree in Finance, Accounting or a related field",
-      "Good maths and basic computer skills",
-      "Good communication and customer service skills",
-      "Honest, trustworthy and careful with cash"
-    ],
-    howToApply: "Send your CV by WhatsApp to +255 627 965 595 before 11 December 2026."
   },
   {
     title: "Administrative Assistant",
