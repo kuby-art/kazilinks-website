@@ -48,6 +48,85 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Shift Supervisor - UG Mining",
+    org: "Barrick Gold Corporation",
+    location: "Tarime, Mara",
+    type: "job",
+    posted: "2026-12-20",
+    deadline: "2027-01-01",
+    link: "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/243675",
+    field: "Underground Mining",
+    sector: "mining",
+    summary: "Lead underground mining crews on each shift, keep work safe and within the Mines Act, and make sure staff and equipment are in place to hit shift targets.",
+    requirements: [
+      "At least 8 years in underground operations, including supervision at an underground mine",
+      "Knowledge of underground track mining methods",
+      "Able to read drawings and carry out hazard identification and risk assessment",
+      "Computer skills (Excel, Word, Outlook) and an ERP system such as SAP or Oracle",
+      "Strong safety record, able to drive and good English"
+    ],
+    howToApply: "Apply online on the Barrick careers portal (job reference 243675) with a 1-2 page CV and a one-page cover letter before 1 January 2027. Barrick does not charge any fee to apply."
+  },
+  {
+    title: "Underground Mine Foreman",
+    org: "Barrick Gold Corporation",
+    location: "Tarime, Mara",
+    type: "job",
+    posted: "2026-12-20",
+    deadline: "2027-01-01",
+    link: "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/243676",
+    field: "Underground Mining",
+    sector: "mining",
+    summary: "Guide the underground production team and supervisors so the mine follows its daily, weekly and monthly plans while meeting safety and environmental rules.",
+    requirements: [
+      "At least 5 years supervising underground production",
+      "Underground operations experience is a must",
+      "Degree or diploma in Mining Engineering is an advantage",
+      "Able to read mine plans and follow specifications",
+      "Good leadership and communication skills"
+    ],
+    howToApply: "Apply online on the Barrick careers portal (job reference 243676) with an up-to-date CV and a one-page cover letter before 1 January 2027. Barrick does not charge any fee to apply."
+  },
+  {
+    title: "Software Engineer (Full Stack, AI & Security)",
+    org: "YaTech Company Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-20",
+    deadline: "2026-12-22",
+    link: "",
+    field: "ICT / Software Development",
+    sector: "ict",
+    summary: "Build and run the company's own mobile and web products from start to finish, including AI features, secure payments and reliable systems that cope with heavy traffic.",
+    requirements: [
+      "At least 3 years building live web and mobile apps",
+      "Backend in Node.js/TypeScript or Python, frontend in React or Next.js, and Flutter or React Native",
+      "PostgreSQL or MySQL, Redis, Docker, CI/CD and AWS or GCP",
+      "Good grasp of app security (OWASP, OAuth2, JWT) and payment or mobile money APIs",
+      "Work you can show, such as GitHub or live products"
+    ],
+    howToApply: "Email your CV, a one-page cover letter and links to your GitHub, portfolio or live products to careers@yatech.tz by 22 December 2026, with the subject: Software Engineer | Your Name. The job is on-site in Dar es Salaam. Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Head of Department - Centre for Banking, Credit & Microfinance",
+    org: "Golden Eagle Institute of Business and Technology (GEIBT)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-20",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Banking & Finance / Training",
+    sector: ["education", "banking"],
+    summary: "Lead the institute's banking, credit and microfinance centre, running its training and advisory programmes, team and budget, and growing its clients and partnerships.",
+    requirements: [
+      "Bachelor's degree in Banking, Finance, Accounting, Economics or similar (Master's is a plus)",
+      "At least 3 years in banking, microfinance, credit, training or advisory work, with leadership experience",
+      "Good knowledge of Tanzania's financial sector and its regulators",
+      "Strong leadership, communication and analysis skills"
+    ],
+    howToApply: "Email your application letter, a detailed CV and certified copies of your academic and professional certificates to recruitment@goldeneagle.ac.tz before 25 December 2026."
+  },
+  {
     title: "Airworthiness Internship (10 positions)",
     org: "Tanzania Civil Aviation Authority (TCAA)",
     location: "Dar es Salaam",
