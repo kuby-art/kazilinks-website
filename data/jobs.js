@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Airworthiness Internship (10 positions)",
+    org: "Tanzania Civil Aviation Authority (TCAA)",
+    location: "Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-20",
+    deadline: "2027-01-03",
+    link: "",
+    field: "Aviation / Aircraft Maintenance",
+    sector: ["engineering", "logistics"],
+    gov: true,
+    summary: "A one-year placement for recent graduates in the TCAA Airworthiness Section, giving hands-on experience in aviation safety oversight (it is not permanent employment).",
+    requirements: [
+      "Tanzanian citizen",
+      "Bachelor's degree in Aircraft Maintenance or Aeronautical Engineering, completed between 2020 and 2026",
+      "No work experience needed",
+      "Foreign certificates must be verified by NECTA, TCU or NACTE"
+    ],
+    howToApply: "Email your CV, certified copies of certificates and transcripts, birth certificate, NIDA copy, contact details and two referees to internship@tcaa.go.tz, stating Airworthiness Internship. Address it to the Director General, TCAA, P.O. Box 2819, Dar es Salaam, before 3 January 2027."
+  },
+  {
     title: "Head of Business & Marketing",
     org: "Azam Football Club (Azam FC) / Said Salim Bakhresa & Co. Ltd",
     location: "Dar es Salaam",
@@ -2706,26 +2726,6 @@ window.KAZI_JOBS = [
     howToApply: "Send your application by WhatsApp to +255 771 434 949 before 30 December 2026."
   },
   {
-    title: "Office Secretary",
-    org: "Chengason Automotive",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-12",
-    link: "https://www.chengasonautomotive.co.tz",
-    field: "Secretarial & Office Administration",
-    sector: "admin",
-    summary: "Full-time secretary handling office administration and front-desk duties at an automotive and machinery company.",
-    requirements: [
-      "Diploma or certificate in Secretarial Studies, Office Administration or a related field",
-      "Good spoken and written English and Swahili",
-      "Good computer skills, especially Word, Excel and Outlook",
-      "Well organised, able to multitask and manage time",
-      "Honest, discreet and attentive to detail"
-    ],
-    howToApply: "Email your CV to info@chengasonautomotive.co.tz before 12 December 2026."
-  },
-  {
     title: "Pharmaceutical Technician",
     org: "Caica Pharmacy",
     location: "Tanzania",
@@ -2858,125 +2858,6 @@ window.KAZI_JOBS = [
     howToApply: "Deliver a signed application letter, CV, certified copies of certificates and birth certificate to UDART Depot Offices, Ubungo, Dar es Salaam. Address it to The Director General, UDA Rapid Transit Plc, P.O. Box 872, Dar es Salaam, before 22 December 2026."
   },
   {
-    title: "Ambulance Driver",
-    org: "Care & Cure Medical Centre",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-12",
-    link: "https://www.afyacare.co.tz",
-    field: "Health",
-    sector: ["health", "logistics"],
-    requirements: [
-      "Relevant qualifications and a valid licence",
-      "Work experience is an advantage",
-      "Good communication and teamwork skills"
-    ],
-    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
-  },
-  {
-    title: "Clinical Officer",
-    org: "Care & Cure Medical Centre",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-12",
-    link: "https://www.afyacare.co.tz",
-    field: "Health",
-    sector: "health",
-    requirements: [
-      "Relevant professional qualification and valid practising licence",
-      "Work experience is an advantage",
-      "Commitment to quality patient care and professional ethics"
-    ],
-    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
-  },
-  {
-    title: "Paramedic",
-    org: "Care & Cure Medical Centre",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-12",
-    link: "https://www.afyacare.co.tz",
-    field: "Health",
-    sector: "health",
-    requirements: [
-      "Relevant professional qualification and valid practising licence",
-      "Work experience is an advantage",
-      "Commitment to quality patient care and professional ethics"
-    ],
-    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
-  },
-  {
-    title: "Pharmacist",
-    org: "Care & Cure Medical Centre",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-12",
-    link: "https://www.afyacare.co.tz",
-    field: "Health",
-    sector: "health",
-    requirements: [
-      "Relevant professional qualification and valid practising licence",
-      "Work experience is an advantage",
-      "Commitment to quality patient care and professional ethics"
-    ],
-    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
-  },
-  {
-    title: "Registered Nurse",
-    org: "Care & Cure Medical Centre",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-12",
-    link: "https://www.afyacare.co.tz",
-    field: "Health",
-    sector: "health",
-    requirements: [
-      "Relevant professional qualification and valid practising licence",
-      "Work experience is an advantage",
-      "Commitment to quality patient care and professional ethics"
-    ],
-    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
-  },
-  {
-    title: "Social Worker",
-    org: "Care & Cure Medical Centre",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-12",
-    link: "https://www.afyacare.co.tz",
-    field: "Social Work",
-    sector: "health",
-    requirements: [
-      "Relevant professional qualification",
-      "Work experience is an advantage",
-      "Good communication and teamwork skills"
-    ],
-    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
-  },
-  {
-    title: "Store Supervisor",
-    org: "Care & Cure Medical Centre",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-12",
-    link: "https://www.afyacare.co.tz",
-    field: "Stores & Supplies",
-    sector: ["health", "logistics"],
-    requirements: [
-      "Relevant professional qualification",
-      "Work experience is an advantage",
-      "Good communication and teamwork skills"
-    ],
-    howToApply: "Email your updated CV and cover letter to recruitment.myafya@gmail.com before 12 December 2026."
-  },
-  {
     title: "Reconciliation Officer",
     org: "KCB Bank Tanzania",
     location: "Tanzania",
@@ -3013,43 +2894,6 @@ window.KAZI_JOBS = [
     howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 16 December 2026."
   },
   {
-    title: "Assistant Manager, Treasury FX Trader",
-    org: "Diamond Trust Bank (DTB)",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-12",
-    link: "https://www.diamondtrust.co.tz",
-    field: "Treasury & Finance",
-    sector: "banking",
-    summary: "Trade FX spot, forwards and derivatives in the interbank market, manage FX risk and grow the desk's income.",
-    requirements: [
-      "Bachelor's degree in Economics, Commerce, Banking and Finance or a related field",
-      "ACI Dealing Certificate",
-      "At least 4 years as a senior dealer in foreign exchange or money markets"
-    ],
-    howToApply: "Email your application letter and CV to recruitment2026@diamondtrust.co.tz before 12 December 2026."
-  },
-  {
-    title: "Treasury FI & MM Dealer",
-    org: "Diamond Trust Bank (DTB)",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-12",
-    link: "https://www.diamondtrust.co.tz",
-    field: "Treasury & Finance",
-    sector: "banking",
-    summary: "Manage the bank's money market, fixed income and liquidity: daily cash flows, funding and investments.",
-    requirements: [
-      "Bachelor's degree in Economics, Commerce, Banking and Finance or a related field",
-      "ACI Dealing Certificate",
-      "1 to 3 years' experience in treasury, FX trading or money markets",
-      "Good computer skills"
-    ],
-    howToApply: "Email your application letter and CV to recruitment2026@diamondtrust.co.tz before 12 December 2026."
-  },
-  {
     title: "WASH Finance Project Manager",
     org: "VisionFund Tanzania",
     location: "Tanzania",
@@ -3061,38 +2905,6 @@ window.KAZI_JOBS = [
     sector: ["ngo", "banking"],
     summary: "Lead VisionFund Tanzania's water, sanitation and hygiene (WASH) finance project.",
     howToApply: "Apply online on the World Vision careers site (search for the WASH Finance Project Manager role) before 18 December 2026."
-  },
-  {
-    title: "Sales Attendant",
-    org: "AS Recruit (for a glass products company)",
-    location: "Dodoma",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-12",
-    link: "",
-    field: "Sales",
-    sector: "sales",
-    requirements: [
-      "Experience in retail sales and customer service",
-      "Able to explain glass products and prepare quotations"
-    ],
-    howToApply: "Send your CV to hr@asrecruit.co.tz before 12 December 2026."
-  },
-  {
-    title: "Marketing Manager",
-    org: "AS Recruit (for a glass products company)",
-    location: "Dodoma",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-12",
-    link: "",
-    field: "Sales & Marketing",
-    sector: ["sales", "media"],
-    requirements: [
-      "Experience planning campaigns and developing business accounts",
-      "Knowledge of glass or building materials is an advantage"
-    ],
-    howToApply: "Send your CV to hr@asrecruit.co.tz before 12 December 2026."
   },
   {
     title: "Digital Content Officer",
