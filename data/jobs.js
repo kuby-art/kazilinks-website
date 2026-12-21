@@ -48,6 +48,39 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Treasury Sales Dealer",
+    org: "Exim Bank Tanzania",
+    location: "Zanzibar",
+    type: "job",
+    posted: "2026-12-21",
+    deadline: "2026-12-28",
+    link: "",
+    field: "Banking & Finance",
+    sector: ["banking", "sales"],
+    summary: "Handle foreign exchange and money market deals for the bank's clients in Zanzibar, set competitive prices, manage market risk and grow treasury sales.",
+    requirements: [
+      "Bachelor's degree in finance, economics, banking, business or a related field",
+      "3 to 5 years in treasury sales, financial markets or corporate banking",
+      "Proven client relationship and sales experience with FX and money market products",
+      "Good understanding of market risk and Bank of Tanzania rules",
+      "A master's degree or a dealing certificate such as ACI, CFA or FRM is an advantage"
+    ],
+    howToApply: "Email your CV and cover letter to hrrecruit@eximbank.co.tz on or before 28 December 2026. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Business Center Manager",
+    org: "VisionFund Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-21",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Banking & Finance",
+    sector: ["banking", "ngo"],
+    summary: "Lead one of VisionFund Tanzania's business centers, the microfinance arm of World Vision.",
+    howToApply: "Apply online on the World Vision careers site (worldvision.wd1.myworkdayjobs.com/WorldVisionInternational), searching for the Business Center Manager role, before 31 December 2026. Only selected candidates will be contacted."
+  },
+  {
     title: "Project Manager",
     org: "Doctors with Africa CUAMM",
     location: "Dodoma",
