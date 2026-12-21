@@ -48,6 +48,46 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Assistant Procurement Officer",
+    org: "Mega Beverages Limited",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-21",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Procurement & Supply Chain",
+    sector: ["logistics", "other"],
+    summary: "Help run purchasing, supplier records, warehouse and logistics work so the drinks maker buys well and keeps costs down.",
+    requirements: [
+      "Bachelor's degree in procurement, supply chain, accounting, business or a similar field",
+      "Registered with PSPTB",
+      "At least 3 years in procurement, with some supervisory experience",
+      "Good grasp of procurement processes, policies and systems",
+      "Knowing procurement software helps; Sage ERP is a plus"
+    ],
+    howToApply: "Email your CV to jobs@megabeverages.net with the subject \"Assistant Procurement Officer\" by 31 December 2026. Office: Plot 408 & 462, Kirika B Street, Mbauda, Arusha (P.O. Box 14134). Recruitment is free."
+  },
+  {
+    title: "Marketing Executive - Sales Operations",
+    org: "Kioo Glass",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-21",
+    deadline: "2026-12-23",
+    link: "",
+    field: "Sales & Marketing",
+    sector: ["sales", "media"],
+    summary: "Handle customer orders from start to finish: quotes, proforma invoices, SAP entry, delivery papers and payment follow-up.",
+    requirements: [
+      "Bachelor's degree in business, marketing, sales or a related field",
+      "3 to 5 years in sales operations, sales admin, customer service or order handling",
+      "Good Excel and MS Office skills; SAP or another ERP is a plus",
+      "Organised, detail-minded and able to meet deadlines",
+      "Clear communicator who follows up with customers"
+    ],
+    howToApply: "Email your CV and application to careers@kiooglass.co.tz with the subject \"Marketing Executive - Sales Operations\" by 23 December 2026. Only shortlisted candidates will be contacted. Recruitment is free."
+  },
+  {
     title: "National Finance Associate (G6)",
     org: "United Nations Population Fund (UNFPA)",
     location: "Dar es Salaam",
