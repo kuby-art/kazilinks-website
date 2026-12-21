@@ -48,6 +48,86 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Human Resource Officer",
+    org: "Fountain Gate Academy",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-21",
+    deadline: "2027-01-02",
+    link: "",
+    field: "Human Resources",
+    sector: ["education", "admin"],
+    summary: "Run the school's day-to-day HR work, from staff matters to labour law and statutory compliance.",
+    requirements: [
+      "Bachelor's degree in human resource management or a related field",
+      "Good knowledge of Tanzanian labour laws and employment rules",
+      "Familiar with NSSF, WCF, TRA and other statutory duties",
+      "Strong communication, leadership and people skills",
+      "HR work experience is an advantage"
+    ],
+    howToApply: "Email your application to hr@fountaingateacademy.com or estermmasy999@gmail.com before 2 January 2027. For questions call 0756 325 102. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Lake Tanganyika Basin MEL Lead",
+    org: "The Nature Conservancy (TNC)",
+    location: "Kigoma",
+    type: "job",
+    posted: "2026-12-21",
+    deadline: "2027-01-15",
+    link: "",
+    field: "Monitoring & Evaluation",
+    sector: ["ngo", "other"],
+    summary: "Build and lead the monitoring, evaluation and learning system for TNC's conservation work across the Lake Tanganyika Basin in Tanzania, Zambia, DRC and Burundi.",
+    requirements: [
+      "Bachelor's degree in M&E, conservation, environmental or social science, statistics or a related field",
+      "5 to 6 years of growing experience in MEL or programme performance work",
+      "Strong skills in results frameworks, indicators, data quality and evaluation",
+      "Experience coordinating programmes with many partners and good report writing",
+      "A master's degree and tools like KoboToolbox, ArcGIS/QGIS or SMART are an advantage"
+    ],
+    howToApply: "Apply online on The Nature Conservancy careers portal (job requisition ID JR104219) by 15 January 2027. Applications are reviewed as they come in, so apply early. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Account Developer",
+    org: "Coca-Cola Kwanza Ltd (CCBA)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-21",
+    deadline: "2026-12-26",
+    link: "https://ccba.erecruit.co/candidateapp/Jobs/View/CCB261221-2",
+    field: "Sales",
+    sector: "sales",
+    summary: "A field sales role that owns a territory, visits outlets daily, grows customer orders and wins new shops for Coca-Cola brands.",
+    requirements: [
+      "A degree in marketing, sales or a similar field is an advantage",
+      "Good with numbers: orders, stock needs and simple percentages",
+      "Comfortable using digital tools to take orders and track sales",
+      "Strong selling, negotiation and problem-solving skills",
+      "Enjoys field work and building lasting customer relationships"
+    ],
+    howToApply: "Apply online on the CCBA careers portal (use the link) with a short CV, a brief cover letter and copies of your certificates by 26 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Assistant Reservation Manager",
+    org: "Amani Safari Company",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-21",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Hospitality & Tourism",
+    sector: "hospitality",
+    summary: "Help the reservations manager lead the bookings team, handle tour operator bookings and keep lodges, camps and guests informed.",
+    requirements: [
+      "Diploma or degree in tourism, hospitality or business administration",
+      "3 to 4 years in hotel, lodge or safari reservations",
+      "Able to use reservation systems and booking platforms",
+      "Excellent written and spoken English",
+      "Good knowledge of safari tourism and tour operator rates"
+    ],
+    howToApply: "Email your CV to hrm@amanisafarilodge.co.tz with the subject \"Assistant Reservation Manager\" on or before 25 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Treasury Sales Dealer",
     org: "Exim Bank Tanzania",
     location: "Zanzibar",
