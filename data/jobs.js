@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Project Manager",
+    org: "Doctors with Africa CUAMM",
+    location: "Dodoma",
+    type: "job",
+    posted: "2026-12-21",
+    deadline: "2027-01-08",
+    link: "https://zinrec.intervieweb.it/app.php?opmode=guest&module=iframeAnnunci&act1=1&IdAnnuncio=164925&h=&d=doctorswithafrica.org&gim=fp&k=b40fc8101ec75862110bc9f5993fa97a&lang=en&back=0",
+    field: "Project Management",
+    sector: ["ngo", "health"],
+    summary: "Run a one-year clean cooking project from Dodoma, with regular trips to Shinyanga, handling partners, the team, budgets, stove distribution and reports to the donor.",
+    requirements: [
+      "Bachelor's degree in social sciences, international relations, economics or a related field",
+      "3 to 5 years managing projects in low-resource or fragile settings",
+      "Experience with large projects that involve distributing goods is a plus",
+      "Good English and Italian; Kiswahili is an advantage",
+      "Strong communication skills and ability to work well with many partners"
+    ],
+    howToApply: "Apply online on the Doctors with Africa CUAMM careers portal, quoting Job ID 156017, on or before 8 January 2027. Only shortlisted candidates will be contacted."
+  },
+  {
     title: "Shift Supervisor - UG Mining",
     org: "Barrick Gold Corporation",
     location: "Tarime, Mara",
