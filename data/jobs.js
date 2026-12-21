@@ -48,6 +48,46 @@
 
 window.KAZI_JOBS = [
   {
+    title: "National Finance Associate (G6)",
+    org: "United Nations Population Fund (UNFPA)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-21",
+    deadline: "2027-01-04",
+    link: "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38735",
+    field: "Accounting & Finance",
+    sector: ["banking", "ngo"],
+    summary: "Support budget control, financial monitoring and reporting for UNFPA's programmes at the Tanzania Country Office.",
+    requirements: [
+      "Secondary education; a bachelor's degree in finance, accounting or business is highly desirable",
+      "At least 6 years of work in finance, administration or office management",
+      "Comfortable with MS Office and ERP finance systems such as Oracle or Quantum",
+      "Good at analysing and explaining financial data",
+      "Good English and Kiswahili; UN or international NGO experience is a plus"
+    ],
+    howToApply: "Apply online on the UNFPA careers portal by 4 January 2027 with a 1-2 page CV, a short cover letter and copies of certificates. UNFPA does not charge any fee at any stage."
+  },
+  {
+    title: "Statutory Accountant",
+    org: "Sandvik Mining & Construction Tanzania Limited (SMCT)",
+    location: "Mwanza",
+    type: "job",
+    posted: "2026-12-21",
+    deadline: "2027-01-03",
+    link: "https://sandvik.wd3.myworkdayjobs.com/sandvik-jobs/job/Tanzania-Mwanza/Statutory-Accountant_R0101002",
+    field: "Accounting & Taxation",
+    sector: ["mining", "banking"],
+    summary: "Handle the company's tax returns, TRA audits, statutory filings and compliance reporting in line with Tanzanian law and Sandvik policy.",
+    requirements: [
+      "Bachelor's degree in accounting, finance, taxation or a related field",
+      "5 to 10 years in tax and statutory compliance, ideally in mining, a multinational or a tax advisory firm",
+      "Solid knowledge of Tanzania's Income Tax, VAT and Tax Administration laws",
+      "CPA(T), ACCA or similar is an added advantage",
+      "Careful, discreet and good at communicating in English"
+    ],
+    howToApply: "Apply online on the Sandvik careers portal by 3 January 2027 with a 1-2 page CV and a one-page cover letter. Applications are reviewed as they arrive, so apply early. Recruitment is free."
+  },
+  {
     title: "Human Resource Officer",
     org: "Fountain Gate Academy",
     location: "Tanzania",
