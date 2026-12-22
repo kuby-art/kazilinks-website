@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Finance Manager - Tanzania",
+    org: "Africa Healthcare Network (AHN)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-22",
+    deadline: "2027-01-03",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["health", "banking"],
+    summary: "Head the country finance team of a kidney dialysis provider with 20 centres, owning budgets, cash flow, billing and collections, tax compliance, payroll and audits.",
+    requirements: [
+      "Bachelor's degree in accounting, finance, economics or similar (a master's is preferred)",
+      "CPA(T), CPA, ACCA or an equal professional qualification is a must",
+      "At least 10 years of experience, 5 or more of them in senior finance roles",
+      "Practical knowledge of Tanzanian tax, statutory filings, IFRS and external audits",
+      "Strong Excel and accounting software skills (Sage preferred); Kiswahili is a plus"
+    ],
+    howToApply: "Email a 1-2 page CV, a short cover letter and copies of your academic and professional certificates to hr.tanzania@ahna.africa with the subject \"Job Application: Finance Manager - Tanzania at AHN\" by 3 January 2027. Applications are reviewed as they arrive, so apply early. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "IT Security Specialist",
     org: "KCB Bank Tanzania",
     location: "Dar es Salaam",
