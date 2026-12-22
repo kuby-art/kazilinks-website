@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "IT Security Specialist",
+    org: "KCB Bank Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-22",
+    deadline: "2027-01-05",
+    link: "https://eoin.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/7020",
+    field: "ICT & Cybersecurity",
+    sector: ["banking", "ict"],
+    summary: "Protect the bank's systems at Head Office by finding and fixing security weaknesses, reviewing user access, watching for attacks and responding to incidents.",
+    requirements: [
+      "Bachelor's degree in IT, Computer Science or a related field (a master's is a plus)",
+      "At least one security certificate such as Security+, CEH, OSCP, CISA or SSCP",
+      "At least 3 years of experience in total",
+      "1 year in IT or cyber security and 2 years in systems, database or network administration",
+      "Project work and user training experience is an advantage"
+    ],
+    howToApply: "Apply online on the KCB Bank Tanzania careers portal with an up-to-date CV and a short cover letter before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Lead Process Engineer",
     org: "Barrick Gold Corporation",
     location: "Tarime, Mara",
