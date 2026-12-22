@@ -48,6 +48,66 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Office Administrator",
+    org: "Goodlife Property",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-22",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Office Administration",
+    sector: ["admin", "other"],
+    summary: "Run the day-to-day office work of a property company at the PSSSF Commercial Complex in Dar es Salaam (1 position, open to female applicants).",
+    requirements: [
+      "Diploma or degree in Public Administration",
+      "1-2 years of experience in office administration",
+      "Good with Microsoft Office and other common computer programs",
+      "Strong organisation, admin and communication skills",
+      "Professional, responsible and reliable"
+    ],
+    howToApply: "Email your CV to goodlifeproperty21@gmail.com between 23 and 30 December 2026. Office: PSSSF Commercial Complex, Ground Floor, Parking Tower, Sam Nujoma Road, Dar es Salaam. Phone: +255 740 034 374. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Marketing Officers",
+    org: "Goodlife Property",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-22",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Marketing & Sales",
+    sector: ["media", "sales"],
+    summary: "Help clients find and buy property by promoting a real estate company's listings in Dar es Salaam (3 positions: 1 female and 2 male).",
+    requirements: [
+      "Diploma or degree in Marketing",
+      "1-2 years of marketing experience is an advantage",
+      "Strong communication, negotiation and people skills",
+      "Creative, takes initiative and focused on results",
+      "Able to work alone and in a team"
+    ],
+    howToApply: "Email your CV to goodlifeproperty21@gmail.com between 23 and 30 December 2026. Office: PSSSF Commercial Complex, Ground Floor, Parking Tower, Sam Nujoma Road, Dar es Salaam. Phone: +255 740 034 374. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "PA to the Head Teacher",
+    org: "Greenhill Schools",
+    location: "Uganda",
+    type: "abroad",
+    posted: "2026-12-22",
+    deadline: "2026-12-27",
+    link: "",
+    field: "Administration",
+    sector: ["education", "admin"],
+    summary: "Full-time personal assistant who supports the Head Teacher's office with letters, records, visitors and the planning of school activities.",
+    requirements: [
+      "Good at preparing letters and official documents to a high standard",
+      "Able to keep school records and files up to date and confidential",
+      "Polite and helpful with parents, visitors, staff and students",
+      "Organised enough to coordinate documents and school events",
+      "A valid practising licence where it applies"
+    ],
+    howToApply: "Send ONE merged PDF with a detailed CV, copies of academic and professional certificates, a practising licence (if applicable), a copy of your National ID and contacts of three professional referees (with emails), addressed to The Head of Human Capital, Greenhill Schools, to hr@greenhillacademy.ac.ug by 27 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Finance Manager - Tanzania",
     org: "Africa Healthcare Network (AHN)",
     location: "Dar es Salaam",
