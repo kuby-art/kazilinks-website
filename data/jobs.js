@@ -48,6 +48,46 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Lead Process Engineer",
+    org: "Barrick Gold Corporation",
+    location: "Tarime, Mara",
+    type: "job",
+    posted: "2026-12-22",
+    deadline: "2027-01-03",
+    link: "",
+    field: "Engineering & Metallurgy",
+    sector: ["mining", "engineering"],
+    summary: "Lead the process engineering and metallurgical side of Barrick's Tanzania project studies, from testwork and flowsheet choices through to project delivery and handover to operations.",
+    requirements: [
+      "Degree in chemical or metallurgical engineering, mineral processing or a close field",
+      "Around 10 years or more in minerals processing, including major studies or projects",
+      "Has led process engineering for pre-feasibility or feasibility studies",
+      "Gold or copper processing experience is strongly preferred",
+      "Strong technical writing and presentation skills; professional registration is a plus"
+    ],
+    howToApply: "Apply online on the Barrick careers portal with a 1-2 page CV and a short cover letter before 3 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Director, Resilient Food and Water Systems - Africa Region",
+    org: "The Nature Conservancy (TNC)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-22",
+    deadline: "2027-01-20",
+    link: "",
+    field: "Conservation & Programme Management",
+    sector: ["ngo", "agriculture"],
+    summary: "A senior leadership role that shapes and runs TNC's Africa strategy for healthy watersheds and nature-friendly food systems across several countries.",
+    requirements: [
+      "Advanced degree in conservation, water, agriculture, environment, economics, policy or similar (or equal experience)",
+      "Long senior leadership experience on multi-country programmes in Africa",
+      "Proven record in partnerships, donor relations and fundraising",
+      "Experience leading mixed teams and building strategy",
+      "Valid driving licence"
+    ],
+    howToApply: "Apply online on The Nature Conservancy careers portal by 20 January 2027. Applications are reviewed as they come in, so apply early. The portal may list the duty station as Kenya or Africa Region, so confirm it when applying. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Assistant Procurement Officer",
     org: "Mega Beverages Limited",
     location: "Arusha",
@@ -2844,26 +2884,6 @@ window.KAZI_JOBS = [
     sector: "banking",
     summary: "Internship for accountants joining the Active Mama team.",
     howToApply: "Send your CV to mamaactive7@gmail.com before 15 December 2026."
-  },
-  {
-    title: "Sales Engineer",
-    org: "Niajiri (for a client company)",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-10",
-    deadline: "2026-12-14",
-    link: "https://match.niajiri.africa/",
-    field: "Sales",
-    sector: ["sales", "engineering"],
-    summary: "Find and win new B2B clients for electrical, valve and instrumentation products, meet sales targets and look after customer relationships.",
-    requirements: [
-      "Experience in B2B sales of high and low voltage electrical equipment",
-      "Experience preparing tender submissions",
-      "5 years of relevant experience and good market knowledge",
-      "Strong communication and people skills",
-      "Customer-focused problem solver"
-    ],
-    howToApply: "Apply online through Niajiri at https://match.niajiri.africa/ before 14 December 2026."
   },
   {
     title: "Miller",
