@@ -48,6 +48,122 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Retail Manager (B2C - Liquid Home)",
+    org: "Liquid Intelligent Technologies Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Sales",
+    sector: ["ict", "sales"],
+    summary: "Own the profit and loss of the company's home fibre internet business, growing subscribers and revenue, leading the direct sales agents and opening up new buildings and regions.",
+    requirements: [
+      "Bachelor's degree in business, marketing, commerce or similar (an MBA is a plus)",
+      "At least 5 years in consumer sales or retail management with P&L responsibility",
+      "Telecom or home fibre (FTTH) experience is strongly preferred",
+      "Proven skill in coaching sales agent teams and using data to make decisions",
+      "Fluent in English and Kiswahili"
+    ],
+    howToApply: "Email your updated CV to careers@liquidtech.co.tz with the subject \"Retail Manager\" before 31 December 2026. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Corporate Relationship Manager",
+    org: "KCB Bank Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2026-12-29",
+    link: "",
+    field: "Banking & Finance",
+    sector: ["banking", "sales"],
+    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 29 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Branch Manager - Mbagala",
+    org: "KCB Bank Tanzania",
+    location: "Mbagala, Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Banking & Finance",
+    sector: "banking",
+    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Contact Centre Supervisor",
+    org: "KCB Bank Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Customer Service",
+    sector: ["banking", "sales"],
+    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Business Analyst",
+    org: "KCB Bank Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Banking & Finance",
+    sector: ["banking", "ict"],
+    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Manager iBank & Mobile Banking",
+    org: "KCB Bank Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Digital Banking",
+    sector: ["banking", "ict"],
+    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Quality Assurance & Engineering",
+    org: "KCB Bank Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-05",
+    link: "",
+    field: "ICT",
+    sector: ["banking", "ict"],
+    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Application Developer Lending",
+    org: "KCB Bank Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-05",
+    link: "",
+    field: "ICT",
+    sector: ["banking", "ict"],
+    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Senior Manager - Digital Products & Transformation",
+    org: "KCB Bank Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Digital Banking",
+    sector: ["banking", "ict"],
+    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Nursery School Teacher",
     org: "Living Minds Pre & Primary School",
     location: "Dar es Salaam",
