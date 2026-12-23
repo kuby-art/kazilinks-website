@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Sales Manager",
+    org: "Colorcrest Paints Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Sales",
+    sector: "sales",
+    summary: "Head the paint company's field sales team, grow its network of distributors and hardware shops around Tanzania, and make sure sales are paid for on time.",
+    requirements: [
+      "3 to 5 or more years selling paint, FMCG, building materials or hardware to businesses",
+      "At least 2 years leading a field sales team",
+      "A record of meeting sales and debt collection targets",
+      "Good English and Swahili",
+      "Ready to travel often to regions upcountry"
+    ],
+    howToApply: "Email your CV and a one-page cover letter showing your sales and team results to jannet@colorcrestpaints.com with the subject \"Sales Manager Application - Your Full Name\" before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Consultant: Communication and Knowledge Management Specialist",
     org: "Swiss Tropical and Public Health Institute (Swiss TPH)",
     location: "Dar es Salaam",
