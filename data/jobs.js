@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Consultant: Communication and Knowledge Management Specialist",
+    org: "Swiss Tropical and Public Health Institute (Swiss TPH)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-08",
+    link: "",
+    field: "Communications & Media",
+    sector: ["health", "media"],
+    summary: "Lead communication, storytelling, social media and knowledge sharing for a malaria elimination project in Tanzania Mainland and Zanzibar (3-month consultancy).",
+    requirements: [
+      "Bachelor's degree or higher in communications, journalism, PR, media or a related field",
+      "Experience building communication strategies for health, research or development programmes",
+      "Excellent writing and editing in both English and Swahili",
+      "Able to take photos, edit videos and design infographics and factsheets",
+      "Experience running an organisation's social media pages"
+    ],
+    howToApply: "Email your CV, motivation letter and supporting documents to admin.temt@netcell.org before 8 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Office Administrator",
     org: "Goodlife Property",
     location: "Dar es Salaam",
