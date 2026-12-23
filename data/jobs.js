@@ -74,10 +74,10 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-23",
     deadline: "2026-12-29",
-    link: "",
+    link: "https://kcbgroup.com/careers",
     field: "Banking & Finance",
     sector: ["banking", "sales"],
-    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 29 December 2026. Applying is free: never pay anyone for a job."
+    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 29 December 2026. Applying is free: never pay anyone for a job."
   },
   {
     title: "Branch Manager - Mbagala",
@@ -86,10 +86,10 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-23",
     deadline: "2027-01-05",
-    link: "",
+    link: "https://kcbgroup.com/careers",
     field: "Banking & Finance",
     sector: "banking",
-    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 5 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Contact Centre Supervisor",
@@ -98,10 +98,10 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-23",
     deadline: "2027-01-05",
-    link: "",
+    link: "https://kcbgroup.com/careers",
     field: "Customer Service",
     sector: ["banking", "sales"],
-    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 5 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Business Analyst",
@@ -110,10 +110,10 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-23",
     deadline: "2027-01-05",
-    link: "",
+    link: "https://kcbgroup.com/careers",
     field: "Banking & Finance",
     sector: ["banking", "ict"],
-    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 5 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Manager iBank & Mobile Banking",
@@ -122,10 +122,10 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-23",
     deadline: "2027-01-05",
-    link: "",
+    link: "https://kcbgroup.com/careers",
     field: "Digital Banking",
     sector: ["banking", "ict"],
-    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 5 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Quality Assurance & Engineering",
@@ -134,10 +134,10 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-23",
     deadline: "2027-01-05",
-    link: "",
+    link: "https://kcbgroup.com/careers",
     field: "ICT",
     sector: ["banking", "ict"],
-    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 5 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Application Developer Lending",
@@ -146,10 +146,10 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-23",
     deadline: "2027-01-05",
-    link: "",
+    link: "https://kcbgroup.com/careers",
     field: "ICT",
     sector: ["banking", "ict"],
-    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 5 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Senior Manager - Digital Products & Transformation",
@@ -158,10 +158,10 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-23",
     deadline: "2027-01-05",
-    link: "",
+    link: "https://kcbgroup.com/careers",
     field: "Digital Banking",
     sector: ["banking", "ict"],
-    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 5 January 2027. Applying is free: never pay anyone for a job."
+    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 5 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Nursery School Teacher",
@@ -338,24 +338,6 @@ window.KAZI_JOBS = [
       "Good judgement under pressure and good at building networks"
     ],
     howToApply: "Email your application letter and CV to recruitment2026@diamondtrust.co.tz by 29 December 2026. Applying is free: never pay anyone for a job."
-  },
-  {
-    title: "Finance Officer",
-    org: "Doris Mollel Foundation",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-23",
-    deadline: "2027-01-11",
-    link: "",
-    field: "Accounting & Finance",
-    sector: ["ngo", "banking"],
-    summary: "Handle the foundation's money matters, including budgets, financial reports and making sure donor funds follow donor rules.",
-    requirements: [
-      "Good knowledge of financial management and budgeting",
-      "Experience with donor rules and donor financial reporting",
-      "Careful and accurate with details"
-    ],
-    howToApply: "The poster does not say where to send applications. Check the Doris Mollel Foundation's official website or social media pages for application details before 11 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Head Mechanic",
@@ -559,7 +541,7 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-22",
     deadline: "2027-01-03",
-    link: "",
+    link: "https://jobs.barrick.com",
     field: "Engineering & Metallurgy",
     sector: ["mining", "engineering"],
     summary: "Lead the process engineering and metallurgical side of Barrick's Tanzania project studies, from testwork and flowsheet choices through to project delivery and handover to operations.",
@@ -570,7 +552,7 @@ window.KAZI_JOBS = [
       "Gold or copper processing experience is strongly preferred",
       "Strong technical writing and presentation skills; professional registration is a plus"
     ],
-    howToApply: "Apply online on the Barrick careers portal with a 1-2 page CV and a short cover letter before 3 January 2027. Applying is free: never pay anyone for a job."
+    howToApply: "Apply online on the Barrick jobs portal: jobs.barrick.com, then open this vacancy, before 3 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Director, Resilient Food and Water Systems - Africa Region",
@@ -579,7 +561,7 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-22",
     deadline: "2027-01-20",
-    link: "",
+    link: "https://careers.nature.org",
     field: "Conservation & Programme Management",
     sector: ["ngo", "agriculture"],
     summary: "A senior leadership role that shapes and runs TNC's Africa strategy for healthy watersheds and nature-friendly food systems across several countries.",
@@ -590,7 +572,7 @@ window.KAZI_JOBS = [
       "Experience leading mixed teams and building strategy",
       "Valid driving licence"
     ],
-    howToApply: "Apply online on The Nature Conservancy careers portal by 20 January 2027. Applications are reviewed as they come in, so apply early. The portal may list the duty station as Kenya or Africa Region, so confirm it when applying. Applying is free: never pay anyone for a job."
+    howToApply: "Apply online on the The Nature Conservancy careers site: careers.nature.org, then open this vacancy, before 20 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Assistant Procurement Officer",
@@ -699,7 +681,7 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-21",
     deadline: "2027-01-15",
-    link: "",
+    link: "https://careers.nature.org",
     field: "Monitoring & Evaluation",
     sector: ["ngo", "other"],
     summary: "Build and lead the monitoring, evaluation and learning system for TNC's conservation work across the Lake Tanganyika Basin in Tanzania, Zambia, DRC and Burundi.",
@@ -710,7 +692,7 @@ window.KAZI_JOBS = [
       "Experience coordinating programmes with many partners and good report writing",
       "A master's degree and tools like KoboToolbox, ArcGIS/QGIS or SMART are an advantage"
     ],
-    howToApply: "Apply online on The Nature Conservancy careers portal (job requisition ID JR104219) by 15 January 2027. Applications are reviewed as they come in, so apply early. Applying is free: never pay anyone for a job."
+    howToApply: "Apply online on the The Nature Conservancy careers site: careers.nature.org, then open this vacancy (reference JR104219), before 15 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Account Developer",
@@ -779,11 +761,11 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-21",
     deadline: "2026-12-31",
-    link: "",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Business%20Center%20Manager",
     field: "Banking & Finance",
     sector: ["banking", "ngo"],
     summary: "Lead one of VisionFund Tanzania's business centers, the microfinance arm of World Vision.",
-    howToApply: "Apply online on the World Vision careers site (worldvision.wd1.myworkdayjobs.com/WorldVisionInternational), searching for the Business Center Manager role, before 31 December 2026. Only selected candidates will be contacted."
+    howToApply: "Apply online on the World Vision careers site: worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Business%20Center%20Manager, before 31 December 2026. Only selected candidates will be contacted. Applying is free: never pay anyone for a job."
   },
   {
     title: "Project Manager",
@@ -1129,7 +1111,7 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-18",
     deadline: "2026-12-25",
-    link: "",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Zonal%20Technical%20and%20Programming%20Manager",
     field: "Programme Management / Health",
     sector: ["ngo", "health"],
     summary: "Lead a regional hub team that helps health facilities give joined-up HIV, TB, malaria, mother and child health and nutrition services, with better referrals and clinical mentoring.",
@@ -1137,7 +1119,7 @@ window.KAZI_JOBS = [
       "Experience in health programme leadership",
       "Open to Tanzanian (local) applicants only"
     ],
-    howToApply: "Apply on World Vision's official careers website (search for the job title) before 25 December 2026. The job offer depends on donor approval."
+    howToApply: "Apply online on the World Vision careers site: worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Zonal%20Technical%20and%20Programming%20Manager, before 25 December 2026. depends on donor approval. Applying is free: never pay anyone for a job."
   },
   {
     title: "Chief Executive Officer (CEO)",
@@ -1162,14 +1144,14 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-18",
     deadline: "2026-12-25",
-    link: "",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Senior%20Finance%20Grants%20Officer",
     field: "Accounting & Finance",
     sector: ["ngo", "banking"],
     summary: "Handle budgets, forecasts, partner grant finances, audit readiness and financial controls for a health programme run through five regional hubs.",
     requirements: [
       "Open to Tanzanian (local) applicants only"
     ],
-    howToApply: "Apply on World Vision's official careers website (search for the job title) before 25 December 2026. The job offer depends on donor approval."
+    howToApply: "Apply online on the World Vision careers site: worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Senior%20Finance%20Grants%20Officer, before 25 December 2026. depends on donor approval. Applying is free: never pay anyone for a job."
   },
   {
     title: "Monitoring, Evaluation, Reporting and Learning (MERL) Officer - Hub Level (6 posts)",
@@ -1178,14 +1160,14 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-18",
     deadline: "2026-12-25",
-    link: "",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Monitoring%2C%20Evaluation%2C%20Reporting%20and%20Learning%20Officer",
     field: "Monitoring & Evaluation",
     sector: ["ngo", "health"],
     summary: "Track programme indicators, check data quality against national health systems such as DHIS2 and monitor partner results at a regional hub.",
     requirements: [
       "Open to Tanzanian (local) applicants only"
     ],
-    howToApply: "Apply on World Vision's official careers website (search for the job title) before 25 December 2026. The job offer depends on donor approval."
+    howToApply: "Apply online on the World Vision careers site: worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Monitoring%2C%20Evaluation%2C%20Reporting%20and%20Learning%20Officer, before 25 December 2026. depends on donor approval. Applying is free: never pay anyone for a job."
   },
   {
     title: "Project Officer - Hub Level (6 posts)",
@@ -1194,14 +1176,14 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-18",
     deadline: "2026-12-25",
-    link: "",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Project%20Officer",
     field: "Project Management",
     sector: ["ngo", "health"],
     summary: "Plan and follow up hub activities, coordinate faith-based partners and health facilities, and keep records and weekly progress reports for a health programme.",
     requirements: [
       "Open to Tanzanian (local) applicants only"
     ],
-    howToApply: "Apply on World Vision's official careers website (search for the job title) before 25 December 2026. The job offer depends on donor approval."
+    howToApply: "Apply online on the World Vision careers site: worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Project%20Officer, before 25 December 2026. depends on donor approval. Applying is free: never pay anyone for a job."
   },
   {
     title: "Logistics & Administrative Officer - Faith and Community Initiative (3 posts)",
@@ -1210,14 +1192,14 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-18",
     deadline: "2026-12-25",
-    link: "",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Logistics%20%26%20Administrative%20Officer",
     field: "Logistics & Administration",
     sector: ["ngo", "logistics"],
     summary: "Organise procurement follow-up, travel, vehicles, events, assets and office support for a programme with five regional hubs.",
     requirements: [
       "Open to Tanzanian (local) applicants only"
     ],
-    howToApply: "Apply on World Vision's official careers website (search for the job title) before 25 December 2026. The job offer depends on donor approval."
+    howToApply: "Apply online on the World Vision careers site: worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Logistics%20%26%20Administrative%20Officer, before 25 December 2026. depends on donor approval. Applying is free: never pay anyone for a job."
   },
   {
     title: "Driver - Faith and Community Initiative (6 posts)",
@@ -1226,7 +1208,7 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-18",
     deadline: "2026-12-25",
-    link: "",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Driver",
     field: "Driving & Transport",
     sector: ["ngo", "logistics"],
     summary: "Drive staff and goods safely, keep vehicles clean, serviced and properly documented, fill in the logbook and deliver documents.",
@@ -1237,7 +1219,7 @@ window.KAZI_JOBS = [
       "Speaks English and good Kiswahili",
       "Must be a committed Christian"
     ],
-    howToApply: "Prepare a 1-2 page CV and a one-page cover letter, then apply on World Vision's official careers website before 25 December 2026. The job offer depends on donor approval."
+    howToApply: "Apply online on the World Vision careers site: worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Driver, before 25 December 2026. depends on donor approval. Applying is free: never pay anyone for a job."
   },
   {
     title: "Process Plant Operator I (2 posts)",
@@ -1306,7 +1288,7 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-18",
     deadline: "2026-12-31",
-    link: "",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=JR54742",
     field: "Sales & Digital Financial Services",
     sector: ["ngo", "sales"],
     summary: "Grow the use of digital banking services such as the mobile app, USSD, agents, digital payments and digital loans, and bring in new savers and savings groups.",
@@ -1317,7 +1299,7 @@ window.KAZI_JOBS = [
       "Good knowledge of mobile money, USSD, ATMs and agency banking",
       "Open to Tanzanian applicants only"
     ],
-    howToApply: "Apply online on World Vision's official careers portal (job reference JR54742) before 31 December 2026."
+    howToApply: "Apply online on the World Vision careers site: worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=JR54742 (reference JR54742), before 31 December 2026. Applying is free: never pay anyone for a job."
   },
   {
     title: "Assistant to the Head of Mission",
@@ -1464,7 +1446,7 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-17",
     deadline: "2026-12-31",
-    link: "",
+    link: "https://recruitment.ihi.or.tz/ihicareers/Career.aspx",
     field: "Health Research",
     sector: "health",
     summary: "Build mathematical and map-based models that help national malaria programmes plan malaria control, and mentor young African modellers.",
@@ -1475,7 +1457,7 @@ window.KAZI_JOBS = [
       "Experience working with national disease programmes",
       "Able to lead research on your own and guide junior staff"
     ],
-    howToApply: "The advert does not show the application steps. Check Ifakara Health Institute's official careers page and apply before 31 December 2026. IHI does not charge any fee."
+    howToApply: "Apply online on the IHI recruitment portal: recruitment.ihi.or.tz/ihicareers/Career.aspx, then open this vacancy, before 31 December 2026. does not charge any fee."
   },
   {
     title: "Research Scientist (PhD Student)",
@@ -1484,7 +1466,7 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-17",
     deadline: "2026-12-31",
-    link: "",
+    link: "https://recruitment.ihi.or.tz/ihicareers/Career.aspx",
     field: "Health Research & AI",
     sector: ["health", "ict"],
     summary: "Research how safe and accurate AI chat models are when used in health care, design ways to test them and publish the results.",
@@ -1495,7 +1477,7 @@ window.KAZI_JOBS = [
       "Research publications or project management experience is a plus",
       "Very good English and Kiswahili, spoken and written"
     ],
-    howToApply: "The advert does not show the application steps. Check Ifakara Health Institute's official careers page and apply before 31 December 2026. IHI does not charge any fee."
+    howToApply: "Apply online on the IHI recruitment portal: recruitment.ihi.or.tz/ihicareers/Career.aspx, then open this vacancy, before 31 December 2026. does not charge any fee."
   },
   {
     title: "Community Program Coordinator",
@@ -1504,7 +1486,7 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-17",
     deadline: "2027-01-08",
-    link: "",
+    link: "https://jobs.plan-international.org",
     field: "Community Development",
     sector: "ngo",
     summary: "Run child sponsorship and grant-funded projects in a Geita programme area, manage budgets and supervise interns and data clerks.",
@@ -1515,7 +1497,7 @@ window.KAZI_JOBS = [
       "Can ride a motorcycle and holds a motorcycle licence",
       "Good with Word, Excel, Outlook and PowerPoint"
     ],
-    howToApply: "Apply through Plan International's official online recruitment portal with your CV, a short cover letter and copies of your certificates before 8 January 2027."
+    howToApply: "Apply online on the Plan International jobs portal: jobs.plan-international.org, then open this vacancy, before 8 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Driver & Operations Assistant",
@@ -1644,7 +1626,7 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-17",
     deadline: "2027-01-05",
-    link: "",
+    link: "https://tz.usembassy.gov/embassy/jobs/",
     field: "Accounting & Finance",
     sector: ["banking", "admin"],
     summary: "Handle payments to suppliers and staff and money owed to the Embassy's finance office, making sure every transaction is accurate and follows the rules.",
@@ -1655,7 +1637,7 @@ window.KAZI_JOBS = [
       "Good with Word, Excel, Outlook and PowerPoint",
       "Able to get security and medical clearance"
     ],
-    howToApply: "Apply online through the U.S. Embassy's Electronic Recruitment Application (ERA) system before 5 January 2027. Explain your education and experience clearly in the application."
+    howToApply: "Apply online on the U.S. Embassy Tanzania jobs page: tz.usembassy.gov/embassy/jobs/, then open this vacancy, before 5 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Audit Administrator",
@@ -1784,7 +1766,7 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-17",
     deadline: "2026-12-30",
-    link: "",
+    link: "https://crdbbank.co.tz/careers",
     field: "Banking & Finance",
     sector: "banking",
     summary: "Run the bank's budgeting and tracking of capital projects such as branches and technology, report on spending and find ways to cut costs.",
@@ -1795,7 +1777,7 @@ window.KAZI_JOBS = [
       "Good with Power BI, Excel, SQL and ERP systems",
       "A Master's degree or CPA, ACCA, CFA or PMP is an advantage"
     ],
-    howToApply: "Apply on CRDB Bank's official careers portal with an updated CV before 30 December 2026."
+    howToApply: "Apply online on the CRDB Bank careers page: crdbbank.co.tz/careers, then open this vacancy, before 30 December 2026. Applying is free: never pay anyone for a job."
   },
   {
     title: "Manager Operational Expenditure (OPEX)",
@@ -2453,14 +2435,14 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-15",
     deadline: "2026-12-31",
-    link: "",
+    link: "https://ecsahc.org/opportunities/jobs",
     field: "Logistics",
     sector: ["health", "logistics"],
     summary: "Run logistics work for a regional health body based in Arusha, on a three-year contract that can be renewed.",
     requirements: [
       "At least 10 years of relevant work experience"
     ],
-    howToApply: "Scan the QR code on the ECSA-HC advert to read the full advert and apply online before 31 December 2026. ECSA-HC is on LinkedIn, Facebook, Instagram (ecsa.hc) and X (ECSA_HC)."
+    howToApply: "Apply online on the ECSA-HC jobs page: ecsahc.org/opportunities/jobs, then open this vacancy, before 31 December 2026. Applying is free: never pay anyone for a job."
   },
   {
     title: "Youth Leadership Program 2027 (Kagera, Mwanza, Geita, Mara)",
@@ -2601,26 +2583,6 @@ window.KAZI_JOBS = [
       "Fluent Kiswahili; working English preferred"
     ],
     howToApply: "Apply online through the People Project Co. Ltd recruitment portal before 30 December 2026."
-  },
-  {
-    title: "Marketing Manager",
-    org: "People Project Co. Ltd (for a client company)",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-15",
-    deadline: "2026-12-30",
-    link: "",
-    field: "Marketing",
-    sector: ["media", "ict"],
-    summary: "Lead marketing, field sales teams, building partnerships and business-to-business sales for an internet service provider.",
-    requirements: [
-      "Bachelor's degree in marketing, business, commerce or a similar field",
-      "2 to 3 years in marketing, sales or business development, including leading a team",
-      "Good knowledge of the internet, telecoms and fibre industry",
-      "Experience selling to companies and handling corporate clients",
-      "Practical skill in social media and digital marketing"
-    ],
-    howToApply: "Apply online through the People Project Co. Ltd recruitment portal (peopleproject-co-limited.careers-page.com) before 30 December 2026."
   },
   {
     title: "Fiber-to-the-Home (FTTH) Technician",
@@ -3207,11 +3169,11 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-11",
     deadline: "2026-12-26",
-    link: "",
+    link: "https://equitygroupholdings.com/tz/careers",
     field: "Banking & Finance",
     sector: "banking",
     summary: "Analyse loan applications and customer credit for the bank as it grows.",
-    howToApply: "Apply through the link in Equity Bank's official Instagram bio before 26 December 2026."
+    howToApply: "Apply online on the Equity Bank Tanzania careers page: equitygroupholdings.com/tz/careers, then open this vacancy, before 26 December 2026. Applying is free: never pay anyone for a job."
   },
   {
     title: "Relationship Officer - Early Arrears",
@@ -3220,11 +3182,11 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-11",
     deadline: "2026-12-26",
-    link: "",
+    link: "https://equitygroupholdings.com/tz/careers",
     field: "Banking & Finance",
     sector: "banking",
     summary: "Follow up with customers whose loan repayments have recently fallen behind.",
-    howToApply: "Apply through the link in Equity Bank's official Instagram bio before 26 December 2026."
+    howToApply: "Apply online on the Equity Bank Tanzania careers page: equitygroupholdings.com/tz/careers, then open this vacancy, before 26 December 2026. Applying is free: never pay anyone for a job."
   },
   {
     title: "Business Manager",
@@ -3271,7 +3233,7 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-10",
     deadline: "2027-01-29",
-    link: "",
+    link: "https://ecsahc.org/opportunities/jobs",
     field: "Administration",
     sector: ["health", "admin"],
     summary: "Give administrative and communication support to the ECSA College of Obstetrics and Gynaecology (ECSACOG), handling records, letters and meetings.",
@@ -3280,7 +3242,7 @@ window.KAZI_JOBS = [
       "Good at managing records, correspondence and meetings",
       "Able to help coordinate college activities"
     ],
-    howToApply: "Full details and how to apply are on the ECSA-HC website (ecsahc.org) or the ECSACOG website (ecsacog.org). Apply before 29 January 2027."
+    howToApply: "Apply online on the ECSA-HC jobs page: ecsahc.org/opportunities/jobs, then open this vacancy, before 29 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Training and Examination Assistant",
@@ -3289,7 +3251,7 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-10",
     deadline: "2027-01-29",
-    link: "",
+    link: "https://ecsahc.org/opportunities/jobs",
     field: "Training & Education",
     sector: ["health", "education"],
     summary: "Support trainee registration, programme management, e-learning platforms and exams at the ECSA College of Obstetrics and Gynaecology (ECSACOG).",
@@ -3298,7 +3260,7 @@ window.KAZI_JOBS = [
       "Able to run e-learning platforms and exams",
       "Able to give logistical and technical support for training"
     ],
-    howToApply: "Full details and how to apply are on the ECSA-HC website (ecsahc.org) or the ECSACOG website (ecsacog.org). Apply before 29 January 2027."
+    howToApply: "Apply online on the ECSA-HC jobs page: ecsahc.org/opportunities/jobs, then open this vacancy, before 29 January 2027. Applying is free: never pay anyone for a job."
   },
   {
     title: "Mathematics Primary Teacher",
@@ -3572,10 +3534,10 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-09",
     deadline: "2026-12-16",
-    link: "",
+    link: "https://kcbgroup.com/careers",
     field: "Banking & Finance",
     sector: "banking",
-    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 16 December 2026."
+    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 16 December 2026. Applying is free: never pay anyone for a job."
   },
   {
     title: "Transaction Monitoring and Dispute Management Executive",
@@ -3584,10 +3546,10 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-09",
     deadline: "2026-12-16",
-    link: "",
+    link: "https://kcbgroup.com/careers",
     field: "Banking & Finance",
     sector: "banking",
-    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 16 December 2026."
+    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 16 December 2026. Applying is free: never pay anyone for a job."
   },
   {
     title: "DFS Support Manager, Digital Products & IMT",
@@ -3596,10 +3558,10 @@ window.KAZI_JOBS = [
     type: "job",
     posted: "2026-12-09",
     deadline: "2026-12-16",
-    link: "",
+    link: "https://kcbgroup.com/careers",
     field: "Digital Banking",
     sector: ["banking", "ict"],
-    howToApply: "Apply through the link in KCB Bank Tanzania's official Instagram bio before 16 December 2026."
+    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 16 December 2026. Applying is free: never pay anyone for a job."
   },
   {
     title: "WASH Finance Project Manager",
