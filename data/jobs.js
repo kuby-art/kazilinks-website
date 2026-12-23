@@ -48,6 +48,65 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Finance and Administration Officer",
+    org: "Stromme Foundation",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["ngo", "banking"],
+    summary: "Keep the country office's books, payments, budgets and donor reports in order, and help partner organisations manage their money well, on a one-year renewable contract.",
+    requirements: [
+      "Bachelor's degree in accounting, finance or a similar subject (CPA is a plus)",
+      "At least 3 years in accounting and financial management, ideally at an NGO",
+      "Experience running donor-funded projects and meeting donor rules",
+      "Good with accounting software (Unit 4 preferred) and advanced Excel",
+      "Open to Tanzanian citizens only"
+    ],
+    howToApply: "Email your CV, a short cover letter and contacts of at least 3 referees (including your recent employer) to tanzania@stromme.org with the subject \"Finance and Administration Officer at Stromme Foundation December 2026\" before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Natural Resources Management Officer",
+    org: "Enabel - Belgian Development Agency",
+    location: "Kigoma",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-10",
+    link: "https://jobs.enabel.be/job/Kigoma-Natural-Resources-Management-Officer/1469012033/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+    field: "Environment & Natural Resources",
+    sector: ["ngo", "agriculture"],
+    summary: "Help communities around Lake Tanganyika protect land, water, forests and fisheries and cope with climate-related displacement, under an EU-funded project, on a contract of at least 3 years.",
+    requirements: [
+      "Master's degree in environment, natural resources management or a related subject",
+      "At least 4 years of work in sustainable resource management",
+      "Good grasp of disaster risk management and gender-inclusive approaches",
+      "Knows how Tanzanian local government and public services work",
+      "Tanzanian citizen with very good English (French is a plus)"
+    ],
+    howToApply: "Apply online on the Enabel careers portal with an application letter and an up-to-date CV before 10 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Secondary Teacher - Chemistry",
+    org: "Braeburn Dar es Salaam International School",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-02-04",
+    link: "",
+    field: "Teaching",
+    sector: "education",
+    summary: "Teach chemistry, including A Level, at an international school following the English National Curriculum and Cambridge IGCSE, and take part in school activities outside class.",
+    requirements: [
+      "Bachelor's degree and a recognised teaching qualification",
+      "At least 4 years teaching in an international school",
+      "At least 2 years teaching A Level Chemistry",
+      "Willing to go through child protection background checks"
+    ],
+    howToApply: "Email a cover letter, a 2-page CV, a recent passport photo and contacts of 3 professional referees (one must be your current head teacher) to enquiries.dar@braeburn.sc.tz with the subject \"Secondary Teacher - Chemistry\" before 4 February 2027. The school may hire before the closing date, so apply early. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Contact Centre Officer",
     org: "KCB Bank Tanzania",
     location: "Dar es Salaam",
