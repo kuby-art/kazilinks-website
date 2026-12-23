@@ -48,6 +48,157 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Accountant - Bank Reconciliations",
+    org: "GSG Energies",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["mining", "banking"],
+    summary: "Make sure the fuel company's station sales, bank and mobile money collections all match up, chasing missing deposits and preparing reconciliation reports.",
+    requirements: [
+      "Degree in Accounting or Finance (CPA(T) is a plus)",
+      "At least 3 years in accounting or bank reconciliation work",
+      "Good with Excel and accounting software",
+      "Oil and gas experience is an advantage"
+    ],
+    howToApply: "Email your CV only to recruitment.tz@gsgenergies.com with the subject \"Accountant - Bank Reconciliations\" by 30 December 2026. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Yard Procurement Officer",
+    org: "GSG Energies",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Procurement & Supply Chain",
+    sector: ["mining", "logistics"],
+    summary: "Buy and keep stock of truck spares, tyres, lubricants and yard supplies for a fuel company's fleet, at good prices and without delays.",
+    requirements: [
+      "Diploma or degree in Procurement and Supply (PSPTB registration preferred)",
+      "At least 2 years in procurement, ideally in transport",
+      "Honest, organised and a good negotiator",
+      "Oil and gas experience is an advantage"
+    ],
+    howToApply: "Email your CV only to recruitment.tz@gsgenergies.com with the subject \"Yard Procurement Officer\" by 30 December 2026. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Accountant (5 positions)",
+    org: "CPJ Group Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-18",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["banking", "sales"],
+    summary: "Full-time accountant role at a trading company in Dar es Salaam, handling tax compliance, financial reports and account reconciliations.",
+    requirements: [
+      "Diploma or bachelor's degree in Accounting, Finance or a related field",
+      "1 to 2 years of accounting work, ideally in a trading company",
+      "Good knowledge of tax and tax compliance",
+      "Skilled in financial reporting and reconciling accounts"
+    ],
+    howToApply: "Email your updated CV to cpjgrouptz@gmail.com with the subject \"Accountant\" on or before 18 January 2027. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Digital Marketing Officer",
+    org: "CPJ Group Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-18",
+    link: "",
+    field: "Digital Marketing",
+    sector: "media",
+    summary: "Run the company's social media pages, create content, plan digital marketing and manage paid online adverts (1 full-time position).",
+    requirements: [
+      "Experience managing company social media pages",
+      "Able to create engaging content for online audiences",
+      "Can plan and carry out digital marketing strategies",
+      "Experience running and tracking online advert campaigns"
+    ],
+    howToApply: "Email your updated CV to cpjgrouptz@gmail.com with the subject \"Digital Marketing Officer\" on or before 18 January 2027. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Accountant",
+    org: "Koberg Construction Company Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-02",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["engineering", "banking"],
+    summary: "Accountant for a building, electrical and civil works contractor in Dar es Salaam (female applicants preferred).",
+    requirements: [
+      "Degree in Accountancy and Finance",
+      "Age 27 to 35",
+      "Able to use accounting software, ideally QuickBooks",
+      "CPA is an advantage"
+    ],
+    howToApply: "Email your application to noreenleonard14@gmail.com by 2 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Sales & Business Development Manager",
+    org: "AK Ventures",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Sales",
+    sector: ["hospitality", "sales"],
+    summary: "Full-time role growing a travel company's sales by finding new business, building partnerships, looking after customers and closing deals.",
+    requirements: [
+      "Passion for sales, customer relations and business growth",
+      "Experience in sales, tourism, hospitality, retail or business development is an advantage"
+    ],
+    howToApply: "Email your application to akventurestz@gmail.com by 31 December 2026. For more information call +255 620 407 037. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Driver",
+    org: "Africa Relief and Community Development (ARCD)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Driving & Administration",
+    sector: ["ngo", "logistics"],
+    summary: "Drive staff and guests to project sites, run office errands and help with simple admin work at the NGO's Tanzania regional office.",
+    requirements: [
+      "O-Level secondary education certificate",
+      "Valid commercial driving licence (class B, D, C1 or E) and a defensive driving certificate",
+      "3 years of work at a non-profit, with at least 2 years as a driver",
+      "Good English and Swahili and knowledge of roads and map apps",
+      "Age 25 to 40"
+    ],
+    howToApply: "Email a cover letter, CV and your salary expectations to tanzaniaoffice@africa-relief.org with the subject \"DRIVER POSITION - YourLastName\" by 6 January 2027. Incomplete applications will not be considered. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Nurse Warden",
+    org: "Greenhill Schools",
+    location: "Uganda",
+    type: "abroad",
+    posted: "2026-12-23",
+    deadline: "2026-12-29",
+    link: "",
+    field: "Health",
+    sector: ["health", "education"],
+    summary: "Full-time nurse for the boarding section of Greenhill International School, caring for learners' health and keeping the boarding house safe and orderly.",
+    requirements: [
+      "Nursing qualification with a valid practising licence",
+      "Able to give nursing care and first aid to learners",
+      "Keeps accurate health records and reports",
+      "Supports learners' welfare and boarding rules (being married is preferred)"
+    ],
+    howToApply: "Send ONE merged PDF with a detailed CV, copies of academic and professional certificates, your practising licence, a copy of your National ID and contacts of three professional referees (with emails), addressed to The Head of Human Capital, Greenhill Schools, to hr@greenhillacademy.ac.ug by 29 December 2026. Only online applications are accepted. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Retail Manager (B2C - Liquid Home)",
     org: "Liquid Intelligent Technologies Tanzania",
     location: "Tanzania",
