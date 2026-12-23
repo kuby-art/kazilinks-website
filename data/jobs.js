@@ -2841,26 +2841,6 @@ window.KAZI_JOBS = [
     howToApply: "Apply online at https://careers.mcl.co.tz or email hrm@tz.nationmedia.com before 31 December 2026."
   },
   {
-    title: "Project Manager",
-    org: "Camara Education Tanzania",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-10",
-    deadline: "2026-12-15",
-    link: "https://camara.or.tz/Careers",
-    field: "Project Management",
-    sector: ["education", "ngo"],
-    summary: "Lead technology-based learning programmes in schools and work with local education authorities.",
-    requirements: [
-      "Bachelor's or Master's degree in Project Management, ICT, Education or a related field",
-      "At least 5 years of work experience, 2 of them in project management or a similar role",
-      "Strong leadership, planning, organisation and stakeholder engagement skills",
-      "Good problem solver committed to child safeguarding and professional integrity",
-      "Able to deliver technology-led learning programmes in schools"
-    ],
-    howToApply: "Apply online at https://camara.or.tz/Careers before 15 December 2026. The full job description is at https://bit.ly/4AxeBYM."
-  },
-  {
     title: "Sales & Marketing Executive",
     org: "Afrimotion Mobility Ltd",
     location: "Dar es Salaam",
@@ -2878,24 +2858,6 @@ window.KAZI_JOBS = [
       "Confident, creative and hardworking"
     ],
     howToApply: "Email your CV to afrimotiontz@gmail.com before 18 December 2026. Do not pay anyone for this job."
-  },
-  {
-    title: "Head of Circulation",
-    org: "Mwananchi Communications Ltd (MCL)",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-10",
-    deadline: "2026-12-15",
-    link: "https://careers.mcl.co.tz",
-    field: "Distribution & Sales",
-    sector: ["media", "logistics"],
-    summary: "Senior role leading the distribution network for a major newspaper and media company and growing its circulation revenue.",
-    requirements: [
-      "Bachelor's degree in Business Administration, Marketing, Supply Chain, Logistics, Commerce or a related field",
-      "At least 7 years of relevant experience, 3 of them in senior leadership",
-      "Proven record managing large distribution networks and growing revenue"
-    ],
-    howToApply: "Apply online at https://careers.mcl.co.tz or email hrm@tz.nationmedia.com before 15 December 2026."
   },
   {
     title: "Administrative Assistant",
@@ -2952,38 +2914,6 @@ window.KAZI_JOBS = [
       "Fluent spoken and written English"
     ],
     howToApply: "Email your CV, cover letter and academic documents to humanresource@fkschools.sc.tz, or deliver them to the FK International School Pre and Primary Campus, before 16 December 2026."
-  },
-  {
-    title: "Assistant Architect",
-    org: "I.2e Construction Solutions",
-    location: "Arusha",
-    type: "job",
-    posted: "2026-12-10",
-    deadline: "2026-12-15",
-    link: "",
-    field: "Architecture",
-    sector: "engineering",
-    summary: "Help design company building projects, prepare schematic drawings, inspect sites and present designs to clients. Salary 900,000 to 1,200,000 TZS.",
-    requirements: [
-      "Bachelor's degree in Architecture or Architectural Technology",
-      "Skilled in 3Ds Max, D5 Render or Archicad",
-      "Good at 3D visualization and rendering",
-      "Architectural portfolio"
-    ],
-    howToApply: "Email your CV, academic certificates and architectural portfolio to i.2econstructionsolutions@gmail.com before 15 December 2026."
-  },
-  {
-    title: "Accountant (Intern)",
-    org: "Active Mama",
-    location: "Tanzania",
-    type: "internship",
-    posted: "2026-12-10",
-    deadline: "2026-12-15",
-    link: "",
-    field: "Accounting",
-    sector: "banking",
-    summary: "Internship for accountants joining the Active Mama team.",
-    howToApply: "Send your CV to mamaactive7@gmail.com before 15 December 2026."
   },
   {
     title: "Miller",
@@ -3079,26 +3009,6 @@ window.KAZI_JOBS = [
     howToApply: "Apply online through Niajiri at https://match.niajiri.africa/ before 13 January 2027."
   },
   {
-    title: "Sales and Store Operation Officer",
-    org: "BuyNowTZ",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-10",
-    deadline: "2026-12-15",
-    link: "",
-    field: "Sales",
-    sector: ["sales", "ict"],
-    summary: "Sell tech gadgets and accessories, run daily shop operations and stock, create social media content and follow up customers to meet sales targets.",
-    requirements: [
-      "Women aged 21 to 30",
-      "Diploma or degree in Marketing, Business, Sales or a related field",
-      "Fluent in English and Swahili",
-      "Good knowledge of smartphones, tech products and accessories",
-      "Strong communication, customer service and sales skills"
-    ],
-    howToApply: "Send your CV and a professional photo to Buynowtz1@gmail.com or WhatsApp 0656 807 483 before 15 December 2026."
-  },
-  {
     title: "Head of Human Resources and Administration",
     org: "AML Finance Limited",
     location: "Dar es Salaam",
@@ -3136,25 +3046,6 @@ window.KAZI_JOBS = [
       "Ready to work full time"
     ],
     howToApply: "Send your application by WhatsApp to +255 771 434 949 before 30 December 2026."
-  },
-  {
-    title: "Pharmaceutical Technician",
-    org: "Caica Pharmacy",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-15",
-    link: "",
-    field: "Pharmacy",
-    sector: "health",
-    summary: "Pharmaceutical technician role at a community pharmacy, with posting to any of its branches.",
-    requirements: [
-      "Certificate of enrollment",
-      "Experience working in a community pharmacy",
-      "Able to work with little supervision",
-      "Willing to work at any branch"
-    ],
-    howToApply: "Email your application to caicapharmacy@gmail.com before 15 December 2026."
   },
   {
     title: "Direct Sales Agent (52 posts)",
@@ -3350,44 +3241,5 @@ window.KAZI_JOBS = [
       "Shortlisted candidates will present projects they have worked on"
     ],
     howToApply: "Fill the application form at amachacredit.co.tz/career and send certified copies of your academic certificates to hr@amachagroup.com. Only shortlisted candidates will be contacted."
-  },
-  {
-    title: "Relationship Manager, Trade Finance",
-    org: "DCB Commercial Bank",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-15",
-    link: "https://www.dcb.co.tz/careers",
-    field: "Banking & Finance",
-    sector: "banking",
-    summary: "Manage trade finance customers and products such as letters of credit.",
-    howToApply: "Email a detailed CV, copies of academic certificates and three referees with contacts to recruitment@dcb.co.tz. Write reference DCB/RB/RMTF-12/2026 in the email subject."
-  },
-  {
-    title: "Relationship Manager, Business Banking",
-    org: "DCB Commercial Bank",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-15",
-    link: "https://www.dcb.co.tz/careers",
-    field: "Banking & Finance",
-    sector: "banking",
-    summary: "Grow and look after a portfolio of business banking customers.",
-    howToApply: "Email a detailed CV, copies of academic certificates and three referees with contacts to recruitment@dcb.co.tz. Write reference DCB/RB/RM-12/2026 in the email subject."
-  },
-  {
-    title: "Customer Service Supervisor",
-    org: "DCB Commercial Bank",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-15",
-    link: "https://www.dcb.co.tz/careers",
-    field: "Customer Service",
-    sector: ["banking", "sales"],
-    summary: "Supervise the customer service team and make sure customers are served well.",
-    howToApply: "Email a detailed CV, copies of academic certificates and three referees with contacts to recruitment@dcb.co.tz. Write reference DCB/RB/CSS-12/2026 in the email subject."
   }
 ];
