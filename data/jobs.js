@@ -48,6 +48,119 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Contact Centre Officer",
+    org: "KCB Bank Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-05",
+    link: "https://eoin.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/7034",
+    field: "Customer Service",
+    sector: ["banking", "sales"],
+    summary: "Answer and solve customer questions and complaints by phone, email, SMS and social media at the bank's head office contact centre, working in shifts.",
+    requirements: [
+      "Diploma or bachelor's degree in any field (an MBA is a plus)",
+      "A customer service certificate is a must",
+      "At least 1 year of work serving customers directly",
+      "Banking, credit or sales and marketing background is an advantage",
+      "Able to stay calm and keep pace in a busy, high-volume environment"
+    ],
+    howToApply: "Apply online on the KCB Bank Tanzania careers portal with an up-to-date CV, a short cover letter and copies of your certificates before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Assistant Relationship Manager - Prestige Banking",
+    org: "Diamond Trust Bank (DTB)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2026-12-29",
+    link: "",
+    field: "Banking & Finance",
+    sector: ["banking", "sales"],
+    summary: "Look after and grow a portfolio of high-value Prestige Banking clients, giving them fast personal service and finding new clients, based at Head Office or the Prestige Banking branch.",
+    requirements: [
+      "Bachelor's degree in business administration or a related field",
+      "Able to speak Chinese (required)",
+      "At least 3 years in bank sales or relationship management",
+      "Excellent communication and strong customer service attitude",
+      "Good judgement under pressure and good at building networks"
+    ],
+    howToApply: "Email your application letter and CV to recruitment2026@diamondtrust.co.tz by 29 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Finance Officer",
+    org: "Doris Mollel Foundation",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-11",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["ngo", "banking"],
+    summary: "Handle the foundation's money matters, including budgets, financial reports and making sure donor funds follow donor rules.",
+    requirements: [
+      "Good knowledge of financial management and budgeting",
+      "Experience with donor rules and donor financial reporting",
+      "Careful and accurate with details"
+    ],
+    howToApply: "The poster does not say where to send applications. Check the Doris Mollel Foundation's official website or social media pages for application details before 11 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Head Mechanic",
+    org: "Lemala Camps & Lodges",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Motor Vehicle Mechanics",
+    sector: ["hospitality", "engineering"],
+    summary: "Lead the safari fleet workshop in Arusha, handling major repairs and servicing of 4x4 vehicles, training the mechanics and going out to help with breakdowns in the northern parks.",
+    requirements: [
+      "Diploma or advanced certificate in motor vehicle mechanics",
+      "At least 5 years working on diesel 4x4 vehicles, including major overhauls",
+      "Strong experience with Toyota Land Cruiser, Prado, HiAce and Alphard",
+      "Skilled in electronic diagnostics and electrical fault finding",
+      "Valid Tanzanian driving licence, good English and Swahili, and ready to travel to remote camps"
+    ],
+    howToApply: "Email your application to hr@lemalacamps.com by 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Creative & Digital Marketing Manager",
+    org: "AK Ventures",
+    location: "Mikocheni, Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Digital Marketing",
+    sector: ["hospitality", "media"],
+    summary: "Full-time role creating travel content for a tour company, including videos, photos and managing its social media pages.",
+    requirements: [
+      "Passion for travel content, video editing and photography",
+      "Experience running social media pages",
+      "Skills in CapCut, Canva and Adobe Creative Suite are an advantage"
+    ],
+    howToApply: "Email your application to akventurestz@gmail.com by 31 December 2026. For more information call +255 620 407 037. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Tour Guide & Travel Consultant Intern",
+    org: "AK Ventures",
+    location: "Mikocheni, Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-23",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Tourism",
+    sector: "hospitality",
+    summary: "Internship at a tour company helping to guide travellers, plan trip itineraries and give clients a good travel experience.",
+    requirements: [
+      "Interest in tourism and guiding travellers",
+      "Background in tourism, hospitality, tour guiding or customer service is an advantage"
+    ],
+    howToApply: "Email your application to akventurestz@gmail.com by 31 December 2026. For more information call +255 620 407 037. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Sales Manager",
     org: "Colorcrest Paints Limited",
     location: "Dar es Salaam",
