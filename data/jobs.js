@@ -48,6 +48,83 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Nursery School Teacher",
+    org: "Living Minds Pre & Primary School",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Teaching",
+    sector: "education",
+    summary: "Teach the youngest pupils at an English-medium Christian school in Goba, Ubungo, using play, songs and stories to build early reading, counting and social skills, from January 2027 (net pay TZS 450,000 to 500,000 a month).",
+    requirements: [
+      "Diploma in Early Childhood Education or Development, or similar",
+      "At least 2 years teaching in early childhood education",
+      "Good at play-based teaching and classroom management",
+      "Good spoken and written English",
+      "Shares the school's Christian values"
+    ],
+    howToApply: "Email your CV, a cover letter and copies of your certificates to livingminds2021@gmail.com with the subject \"Nursery School Teacher Application\" before 25 December 2026 at 11:00 PM. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "French Teacher",
+    org: "Living Minds Pre & Primary School",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Teaching",
+    sector: "education",
+    summary: "Teach French to primary pupils aged 6 to 12 at an English-medium Christian school in Goba, Ubungo, through games, songs and role-play, from January 2027 (net pay TZS 600,000 to 650,000 a month).",
+    requirements: [
+      "Bachelor's degree in Education with French, or similar",
+      "Fluent in French, with good English",
+      "At least 2 years teaching French in a primary school",
+      "Teaching certificate is a plus"
+    ],
+    howToApply: "Email your CV, a cover letter and copies of your certificates to livingminds2021@gmail.com with the subject \"French Teacher Application\" before 25 December 2026 at 11:00 PM. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Mathematics and Science Teacher (Grades 4-7)",
+    org: "Living Minds Pre & Primary School",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Teaching",
+    sector: "education",
+    summary: "Teach Maths and Science to upper primary classes at an English-medium Christian school in Goba, Ubungo, including practical experiments, tests and record keeping, from January 2027 (net pay TZS 600,000 to 650,000 a month).",
+    requirements: [
+      "Diploma or Bachelor's degree in Education with Maths and Science",
+      "Good knowledge of the Tanzanian primary curriculum for Grades 4 to 7",
+      "Good English for an English-medium school",
+      "Experience in an English-medium primary school is a plus"
+    ],
+    howToApply: "Email your CV, a cover letter and copies of your certificates to livingminds2021@gmail.com with the subject \"Mathematics and Science Teacher Application\" before 25 December 2026 at 11:00 PM. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Chinese (Mandarin) Teacher",
+    org: "Living Minds Pre & Primary School",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-23",
+    deadline: "2026-12-25",
+    link: "",
+    field: "Teaching",
+    sector: "education",
+    summary: "Teach Mandarin and Chinese culture to primary pupils aged 6 to 12 at an English-medium Christian school in Goba, Ubungo, from January 2027 (net pay TZS 600,000 to 650,000 a month).",
+    requirements: [
+      "Bachelor's degree in Education or Languages, with Chinese training or certification",
+      "Chinese level of at least HSK 4 (HSK 5 or higher preferred)",
+      "Good English for an English-medium school",
+      "At least 1 year teaching in a primary school"
+    ],
+    howToApply: "Email your CV, a cover letter and copies of your certificates to livingminds2021@gmail.com with the subject \"Chinese Teacher Application\" before 25 December 2026 at 11:00 PM. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Finance and Administration Officer",
     org: "Stromme Foundation",
     location: "Dar es Salaam",
