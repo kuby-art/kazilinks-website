@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Digital Media Coordinator - Radio Brands",
+    org: "RJRGLEANER Communications Group",
+    location: "Jamaica",
+    type: "abroad",
+    posted: "2026-12-24",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Digital Media & Communications",
+    sector: "media",
+    summary: "Run the online presence of the group's radio stations, producing posts, audio and video, engaging listeners online and handling the digital side of campaigns and events.",
+    requirements: [
+      "Associate or Bachelor's degree in Digital Media, Marketing, Communications, Journalism or a related field",
+      "2 to 3 years of experience in content creation, social media or media production",
+      "Skilled with tools such as Canva, CapCut, Adobe Premiere Pro or Adobe Audition",
+      "Strong writing and editing skills and good knowledge of Jamaican culture and radio audiences",
+      "Ready to work evenings, weekends and at events"
+    ],
+    howToApply: "Email your CV to recruitment@rjrgleaner.com before 6 January 2027. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Senior Manager Enterprise Risk",
     org: "CRDB Bank PLC",
     location: "Dar es Salaam",
