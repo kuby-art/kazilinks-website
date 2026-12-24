@@ -48,6 +48,86 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Senior Manager Enterprise Risk",
+    org: "CRDB Bank PLC",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2027-01-07",
+    link: "https://careers.crdbbank.co.tz/jobs",
+    field: "Risk Management",
+    sector: "banking",
+    summary: "Head the bank's enterprise risk team, overseeing the group risk framework, risk appetite, stress testing, ICLAAP and risk reports to the Board.",
+    requirements: [
+      "Bachelor's degree in Finance, Economics, Accounting, Statistics, Risk Management or a related field",
+      "At least 8 years in enterprise risk, risk reporting, audit or similar work, 3 of them as a manager",
+      "Good knowledge of Bank of Tanzania rules, Basel, BCBS 239, ISO 31000 and COSO ERM",
+      "Experience preparing Board-level risk reports and coordinating ICLAAP",
+      "FRM, PRM, CIA, CFA, ACCA or CPA is an advantage"
+    ],
+    howToApply: "Apply online on the CRDB Bank careers portal with your CV, cover letter and certificates before 7 January 2027. CRDB does not charge any fee: never pay anyone for a job."
+  },
+  {
+    title: "Senior Specialist Corporate Development & Strategy",
+    org: "CRDB Bank PLC",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2027-01-06",
+    link: "https://careers.crdbbank.co.tz/jobs",
+    field: "Strategy & Business Development",
+    sector: "banking",
+    summary: "Help the bank's subsidiaries and affiliates plan and carry out their strategies, track their results and assess investment options through research and financial modelling.",
+    requirements: [
+      "Bachelor's degree in Finance, Economics, Business, Accounting, Banking or Strategic Management",
+      "At least 4 years of experience in banking, finance, strategy or business development",
+      "Experience working with many stakeholders and on cross-team projects",
+      "Understanding of Bank of Tanzania rules, corporate governance and financial analysis",
+      "A master's degree such as an MBA is an advantage"
+    ],
+    howToApply: "Apply online on the CRDB Bank careers portal with a short CV and cover letter before 6 January 2027. CRDB does not charge any fee: never pay anyone for a job."
+  },
+  {
+    title: "Senior Specialist Process Design & Workflow Integration",
+    org: "CRDB Bank PLC",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2027-01-06",
+    link: "https://careers.crdbbank.co.tz/jobs",
+    field: "Business Process & ICT",
+    sector: ["banking", "ict"],
+    summary: "Redesign the bank's business processes, connect them smoothly with its systems and lead the change work that gets staff to adopt them.",
+    requirements: [
+      "Bachelor's degree in IT, Computer Science, Data Science, Business Information Systems, Engineering or a related field",
+      "At least 4 years in process improvement, change management or digital transformation",
+      "Knowledge of workflow automation tools and business process management systems",
+      "Experience in banking or telecoms is preferred",
+      "Lean, Six Sigma or project management certification is an advantage"
+    ],
+    howToApply: "Apply online on the CRDB Bank careers portal with a short CV and a one-page cover letter before 6 January 2027. CRDB does not charge any fee: never pay anyone for a job."
+  },
+  {
+    title: "Treasury Accountant",
+    org: "TotalEnergies Marketing Tanzania Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2027-01-04",
+    link: "https://jobs.totalenergies.com/en_US/careers/JobDetail/Treasury-Accountant/88902",
+    field: "Accounting",
+    sector: ["mining", "banking"],
+    summary: "Handle the company's supplier and tax payments, letters of credit, foreign currency deals, bank reconciliations and monthly treasury reports.",
+    requirements: [
+      "Bachelor's degree in Accounting or Finance",
+      "CPA or ACCA (required)",
+      "At least 3 years of accounting experience",
+      "Good with SAP and Microsoft Excel, Word, PowerPoint and Power BI",
+      "Strong communication skills and close attention to detail"
+    ],
+    howToApply: "Apply online on the TotalEnergies careers portal with a short CV and a one-page cover letter before 4 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Branch Manager - Zanzibar Branch",
     org: "Diamond Trust Bank (DTB)",
     location: "Zanzibar",
