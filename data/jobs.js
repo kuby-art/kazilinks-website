@@ -48,6 +48,103 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Youth Training Officer",
+    org: "Swisscontact",
+    location: "Morogoro",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Vocational Training",
+    sector: ["ngo", "education"],
+    summary: "Organise and follow up youth vocational training in Morogoro region, working with training providers, checking quality in the field and reporting on progress.",
+    requirements: [
+      "Bachelor's degree in Community Development, Vocational Education, Rural Development, Entrepreneurship or similar",
+      "At least 4 years in vocational skills, youth employment or training programmes",
+      "Experience managing training providers, contracts and field monitoring",
+      "Good English and Swahili, spoken and written",
+      "Strong MS Word, Excel and PowerPoint skills"
+    ],
+    howToApply: "Email a short CV (1-2 pages), a cover letter and copies of your certificates to recruitment.set@swisscontact.org with the subject \"Youth Training Officer\" before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Community of Practice (CoP) Officer",
+    org: "Swisscontact",
+    location: "Iringa",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Vocational Training",
+    sector: ["ngo", "education"],
+    summary: "Bring together vocational trainers in Iringa into learning groups, run their meetings and workshops, and record and share what they learn.",
+    requirements: [
+      "Bachelor's degree in Education, Social Sciences, Community Development, Vocational Education or similar",
+      "At least 4 years in vocational skills, training support or community facilitation",
+      "Experience organising workshops or learning networks",
+      "Good English and Swahili, spoken and written",
+      "Strong MS Word, Excel and PowerPoint skills"
+    ],
+    howToApply: "Email a short CV (1-2 pages), a one-page cover letter and copies of your certificates to recruitment.set@swisscontact.org with the subject \"Community of Practice (CoP) Officer\" before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Intern - Chinese Businesses",
+    org: "Bank of Africa Tanzania",
+    location: "Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-24",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Banking & Finance",
+    sector: "banking",
+    summary: "Help a relationship manager grow and look after the bank's Chinese-speaking business customers, preparing credit files and checking customer risk.",
+    requirements: [
+      "Interest in commercial banking and credit analysis",
+      "Able to read and analyse financial statements",
+      "Good customer care and follow-up skills"
+    ],
+    howToApply: "Email your application to Recruitment@boatanzania.co.tz before 30 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Site Engineer",
+    org: "Sihotech Engineering Company Limited",
+    location: "Dodoma",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2026-12-27",
+    link: "",
+    field: "Civil Engineering",
+    sector: "engineering",
+    summary: "Run daily work on water supply construction sites, checking pipelines, pumping stations and tanks are built to the drawings and standards.",
+    requirements: [
+      "Bachelor's degree in Civil or Water Resources Engineering",
+      "Registered Professional Engineer with ERB",
+      "At least 8 years in civil works, water supply or pipeline projects",
+      "Open to Tanzanian citizens only"
+    ],
+    howToApply: "Email your CV, copies of academic certificates and proof of ERB registration to recruitment@sihotech.co.tz before 27 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Project Manager",
+    org: "Sihotech Engineering Company Limited",
+    location: "Dodoma",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2026-12-27",
+    link: "",
+    field: "Civil Engineering",
+    sector: "engineering",
+    summary: "Lead large water supply projects from planning to handover, managing budgets, schedules, teams and quality and safety standards.",
+    requirements: [
+      "Bachelor's degree in Civil or Water Resources Engineering",
+      "Registered Professional Engineer with ERB",
+      "At least 12 years in construction, water supply or irrigation projects",
+      "Proven record delivering large infrastructure projects",
+      "Open to Tanzanian citizens only"
+    ],
+    howToApply: "Email your CV, copies of academic certificates and proof of ERB registration to recruitment@sihotech.co.tz before 27 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Accountant - Bank Reconciliations",
     org: "GSG Energies",
     location: "Dar es Salaam",
@@ -3414,26 +3511,6 @@ window.KAZI_JOBS = [
     howToApply: "Apply online on the ECSA-HC jobs page: ecsahc.org/opportunities/jobs, then open this vacancy, before 29 January 2027. Applying is free: never pay anyone for a job."
   },
   {
-    title: "Mathematics Primary Teacher",
-    org: "FK International Schools",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-10",
-    deadline: "2026-12-16",
-    link: "",
-    field: "Teaching",
-    sector: "education",
-    summary: "Teach Mathematics at upper primary level, especially Year 6, at a Cambridge international school, starting January 2027.",
-    requirements: [
-      "Bachelor of Education, preferably in Mathematics",
-      "Good knowledge of the Cambridge primary Mathematics curriculum",
-      "At least 3 years teaching in Cambridge curriculum schools",
-      "Experience teaching upper primary Mathematics, especially Year 6",
-      "Fluent spoken and written English"
-    ],
-    howToApply: "Email your CV, cover letter and academic documents to humanresource@fkschools.sc.tz, or deliver them to the FK International School Pre and Primary Campus, before 16 December 2026."
-  },
-  {
     title: "Miller",
     org: "Kijenge Animal Products Limited (KAPL)",
     location: "Arusha",
@@ -3677,42 +3754,6 @@ window.KAZI_JOBS = [
       "Fluent in Kiswahili and English"
     ],
     howToApply: "Deliver a signed application letter, CV, certified copies of certificates and birth certificate to UDART Depot Offices, Ubungo, Dar es Salaam. Address it to The Director General, UDA Rapid Transit Plc, P.O. Box 872, Dar es Salaam, before 22 December 2026."
-  },
-  {
-    title: "Reconciliation Officer",
-    org: "KCB Bank Tanzania",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-16",
-    link: "https://kcbgroup.com/careers",
-    field: "Banking & Finance",
-    sector: "banking",
-    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 16 December 2026. Applying is free: never pay anyone for a job."
-  },
-  {
-    title: "Transaction Monitoring and Dispute Management Executive",
-    org: "KCB Bank Tanzania",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-16",
-    link: "https://kcbgroup.com/careers",
-    field: "Banking & Finance",
-    sector: "banking",
-    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 16 December 2026. Applying is free: never pay anyone for a job."
-  },
-  {
-    title: "DFS Support Manager, Digital Products & IMT",
-    org: "KCB Bank Tanzania",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-16",
-    link: "https://kcbgroup.com/careers",
-    field: "Digital Banking",
-    sector: ["banking", "ict"],
-    howToApply: "Apply online on the KCB Group careers page: kcbgroup.com/careers, then open this vacancy, before 16 December 2026. Applying is free: never pay anyone for a job."
   },
   {
     title: "WASH Finance Project Manager",
