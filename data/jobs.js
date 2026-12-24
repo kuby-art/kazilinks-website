@@ -48,6 +48,66 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Apartment Manager and Coordinator",
+    org: "BMG Group",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2026-12-28",
+    link: "",
+    field: "Hospitality Management",
+    sector: "hospitality",
+    summary: "Run the daily operations of serviced apartments in Dar es Salaam, leading the front office, housekeeping, food and maintenance teams while keeping guests happy and costs under control.",
+    requirements: [
+      "Diploma or degree in Hospitality Management, Business Administration or a similar field",
+      "At least 3 years in hotel, serviced apartment or hospitality operations",
+      "Good leadership, team management and problem-solving skills",
+      "Knowledge of budgeting and cost control is an advantage",
+      "Tanzanian citizen living in Dar es Salaam"
+    ],
+    howToApply: "Email your CV and cover letter combined in one PDF to dngalula@bmggroup.co.tz between 24 and 28 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Grant Finance Officer - DIGIVIBE Project",
+    org: "World Vision Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2027-01-08",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Dar-es-Salaam-Tanzania-United-Republic-Of/Grant-Finance-Officer--DIGIVIBE-Project_JR54833",
+    field: "Accounting & Finance",
+    sector: ["ngo", "banking"],
+    summary: "Look after the finances of an EU-funded digital project: project accounts, budgets and cash forecasts, donor financial reports, and checks on partner and sub-grant spending.",
+    requirements: [
+      "Bachelor's degree in Accounting, Finance, Commerce or a related field",
+      "CPA(T), ACCA or similar, or working towards it",
+      "At least 3 years in accounting or grants finance, ideally with an NGO or donor project",
+      "Skilled in budgets, reconciliations, variance analysis and accounting systems",
+      "Experience with EU-funded grants is an advantage"
+    ],
+    howToApply: "Apply online on the World Vision careers portal (job reference JR54833) with a CV tailored to the role and a one-page cover letter, before 8 January 2027. World Vision does not charge any fee at any stage. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Project MEAL Officer - DIGIVIBE Project",
+    org: "World Vision Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2027-01-08",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=DIGIVIBE",
+    field: "Monitoring & Evaluation",
+    sector: "ngo",
+    summary: "Set up and run the monitoring, evaluation, accountability and learning system for an EU-funded digital inclusion project, from data quality checks and surveys to results reports for the donor.",
+    requirements: [
+      "Bachelor's degree in M&E, Statistics, Economics, Social Sciences, Public Health or a related field",
+      "At least 5 years in MEAL, research or results-based management",
+      "Experience with indicator frameworks, baseline and endline surveys and data quality checks",
+      "Comfortable with KoBo or ODK, Excel and dashboards",
+      "A master's degree or EU project experience is an advantage"
+    ],
+    howToApply: "Search DIGIVIBE on the World Vision careers portal and apply online for the Project MEAL Officer role with a short CV and a brief cover letter, before 8 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Water Supply Engineer",
     org: "Sihotech Engineering Company Limited",
     location: "Dodoma",
