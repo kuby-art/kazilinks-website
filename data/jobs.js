@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Legal Advisor",
+    org: "iTrust Finance Ltd",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2026-12-30",
+    link: "https://itrust.app.n8n.cloud/form/46cd9e8d-85af-4eb5-bb1d-7ae27ebd6514",
+    field: "Law / Legal",
+    sector: ["legal", "banking"],
+    summary: "Give legal, governance and company secretary support to an investment and lending firm, working on capital markets deals, IPOs and fund matters and reporting to the CEO.",
+    requirements: [
+      "Bachelor of Laws (LL.B.) from a recognised institution",
+      "Advocate of the High Court of Tanzania with a valid practising certificate",
+      "At least 5 years of legal experience, ideally in financial services or a law firm",
+      "Strong in contract drafting, due diligence and corporate and regulatory advice",
+      "Knowledge of IPOs, securities or investment funds is an advantage"
+    ],
+    howToApply: "Apply online through the iTrust Finance application form (link above) before 30 December 2026. Company website: www.itrust.co.tz. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Apartment Manager and Coordinator",
     org: "BMG Group",
     location: "Dar es Salaam",
