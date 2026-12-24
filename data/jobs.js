@@ -48,6 +48,42 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Group Finance Manager",
+    org: "Favorite HR Services",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Accounting & Finance",
+    sector: "banking",
+    summary: "Lead the finance function of a group of companies, covering reporting, budgets, treasury, tax and financial controls across several business units.",
+    requirements: [
+      "Bachelor's degree in Accounting, Finance, Business Administration or a related field",
+      "Professional qualification such as ACCA, CPA or CIMA; an MBA or finance master's is a plus",
+      "8 to 10 years in finance and accounting, at least 5 of them in senior finance management",
+      "Experience running finance across several subsidiaries or business units",
+      "Strong skills in financial reporting, budgeting, treasury, tax and ERP systems"
+    ],
+    howToApply: "Email your application and CV to jobs@favoritegroup.co.tz before 30 December 2026. For more information call 0683 383 132, 0767 636 871, 0710 287 676 or 0750 048 993. International candidates may also apply. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Laboratory Technician",
+    org: "Bright Future Schools",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2026-12-27",
+    link: "",
+    field: "Education & Laboratory",
+    sector: "education",
+    summary: "Run and look after the school science laboratory, preparing equipment and materials for practical lessons at the school in Msongola Ward, Ilala District.",
+    requirements: [
+      "Diploma in Laboratory Technology or an equivalent qualification from a recognised institution"
+    ],
+    howToApply: "Send your application letter, detailed CV and certified copies of academic certificates by WhatsApp to 0659 591 371 before 27 December 2026. Postal address: Bright Future Schools, P.O. Box 21691, Dar es Salaam. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Digital Media Coordinator - Radio Brands",
     org: "RJRGLEANER Communications Group",
     location: "Jamaica",
