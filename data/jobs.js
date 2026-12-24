@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Water Supply Engineer",
+    org: "Sihotech Engineering Company Limited",
+    location: "Dodoma",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2026-12-27",
+    link: "",
+    field: "Civil Engineering",
+    sector: "engineering",
+    summary: "Plan and design water supply systems and supervise their building, testing and handover, from pipelines and pumps to storage tanks.",
+    requirements: [
+      "Bachelor's degree in Civil, Water Resources or Water Supply Engineering",
+      "Registered Professional Engineer with ERB",
+      "At least 13 years in water supply, hydraulic systems or infrastructure projects",
+      "Experience with pipeline networks, pumping systems and site supervision",
+      "Open to Tanzanian citizens only"
+    ],
+    howToApply: "Email your CV, copies of academic certificates and proof of ERB registration to recruitment@sihotech.co.tz before 27 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Youth Training Officer",
     org: "Swisscontact",
     location: "Morogoro",
