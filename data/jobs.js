@@ -48,6 +48,86 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Branch Manager - Zanzibar Branch",
+    org: "Diamond Trust Bank (DTB)",
+    location: "Zanzibar",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Banking & Finance",
+    sector: "banking",
+    summary: "Run the bank's Zanzibar branch, growing deposits, customers and fee income while leading the team and keeping operations within Bank of Tanzania rules.",
+    requirements: [
+      "Degree or advanced diploma in Business Administration, Banking, Finance or Marketing",
+      "At least 5 years of relevant experience, 3 of them as a manager in sales or business development",
+      "A master's degree in a related field is an advantage",
+      "Good knowledge of branch operations, digital banking and AML rules",
+      "Strong leadership, sales and communication skills"
+    ],
+    howToApply: "Email your application letter and CV to recruitment2026@diamondtrust.co.tz before 31 December 2026. Bank website: www.diamondtrust.co.tz. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Chief Accountant",
+    org: "Shree Hindu Mandal Schools",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2027-01-04",
+    link: "",
+    field: "Accounting",
+    sector: ["education", "banking"],
+    summary: "Lead the schools' finance team, handling daily accounts, monthly reports, reconciliations, tax compliance, budgets and audit preparation.",
+    requirements: [
+      "Bachelor's degree in Accounting, Finance or a related field",
+      "At least 4 years of accounting experience",
+      "ACCA, CPA or a similar qualification (full or partial) is an advantage",
+      "Good with accounting software and Microsoft Excel",
+      "Practical knowledge of Tanzanian tax laws and TRA compliance"
+    ],
+    howToApply: "Email your application letter, updated CV and supporting documents to ceo@edu.shm.or.tz and schools@edu.shm.or.tz with the subject \"Application - Chief Accountant\" before 4 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Junior Assistant Accountant",
+    org: "Shree Hindu Mandal Schools",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Accounting",
+    sector: ["education", "banking"],
+    summary: "Support the schools' finance office with records, payments, reconciliations, monthly reports and tax compliance, and help coordinate routine maintenance.",
+    requirements: [
+      "Diploma or Bachelor's degree in Accounting or Finance (CPA is an advantage)",
+      "At least 2 years of accounting or finance experience",
+      "Good bookkeeping and organisation skills",
+      "Comfortable with accounting software, Excel and TRA procedures",
+      "Experience in a school finance office is a plus"
+    ],
+    howToApply: "Email your application letter and supporting documents to ceo@edu.shm.or.tz, aakash.ladwa@edu.shm.or.tz and schools@edu.shm.or.tz with the subject \"Application - Junior Assistant Accountant\" before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Project Manager - DIGIVIBE Tanzania Project",
+    org: "World Vision Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2027-01-08",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational",
+    field: "Project Management",
+    sector: ["ngo", "ict"],
+    summary: "Lead an EU-funded digital inclusion and civic-tech project across three regions, managing partners, budgets, sub-grants, reporting and the project team.",
+    requirements: [
+      "Bachelor's degree in Development Studies, Project Management, Governance, ICT, Economics or a related field",
+      "At least 7 years managing donor-funded projects, 3 of them in a management or consortium role",
+      "Experience with EU or similar institutional grants: budgets, procurement, reporting and audits",
+      "Background in digital inclusion, governance, civic participation or youth programmes",
+      "Experience leading teams and working with government, civil society and private partners"
+    ],
+    howToApply: "Apply online on the World Vision careers portal (search for Project Manager - DIGIVIBE) before 8 January 2027. Local applicants only. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Project Officer - DIGIVIBE Project",
     org: "World Vision Tanzania",
     location: "Dar es Salaam",
