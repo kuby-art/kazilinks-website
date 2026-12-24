@@ -48,6 +48,39 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Project Officer - DIGIVIBE Project",
+    org: "World Vision Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2027-01-08",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Dar-es-Salaam-Tanzania-United-Republic-Of/Project-Officer---DIGIVIBE-Project_JR54835",
+    field: "Project Management",
+    sector: ["ngo", "ict"],
+    summary: "Lead day-to-day field work for an EU-funded digital inclusion project in three regions: setting up community digital hubs, mobilising communities, running citizen feedback activities and reporting results.",
+    howToApply: "Apply online on the World Vision careers portal (job reference JR54835) with a CV tailored to the role, a brief cover letter and copies of your certificates, before 8 January 2027. Local applicants only. World Vision does not charge any fee at any stage. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Driver - DIGIVIBE Project",
+    org: "World Vision Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-24",
+    deadline: "2027-01-08",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Dar-es-Salaam-Tanzania-United-Republic-Of/Driver---DIGIVIBE-Project_JR54832-1",
+    field: "Driving & Transport",
+    sector: ["ngo", "logistics"],
+    summary: "Drive project staff, visitors and supplies safely between Dar es Salaam, Mwanza and Tanga, keep the vehicle in good condition and keep trip and fuel records accurate.",
+    requirements: [
+      "Form Four certificate plus an NIT or VETA advanced driving certificate",
+      "Valid Tanzanian Class C driving licence (C1, C2 or C3)",
+      "At least 3 years of professional driving with a clean safety record, including long trips",
+      "Basic vehicle mechanics and good record keeping for logbooks and fuel",
+      "NGO experience, first aid or defensive driving training is a plus"
+    ],
+    howToApply: "Apply online on the World Vision careers portal (job reference JR54832) with a CV tailored to the role, a brief cover letter and copies of your certificates, before 8 January 2027. Local applicants only. World Vision does not charge any fee at any stage. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Legal Advisor",
     org: "iTrust Finance Ltd",
     location: "Dar es Salaam",
