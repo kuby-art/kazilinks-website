@@ -48,6 +48,242 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Senior Manager, Innovation",
+    org: "Mwanga Hakika Bank",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-27",
+    deadline: "2026-12-27",
+    link: "https://www.careers-page.com/mwanga-hakika-bank/job/3W7V887V",
+    field: "Digital Banking & Innovation",
+    sector: ["banking", "ict"],
+    summary: "Lead the bank's innovation team in turning ideas and partner needs into digital products, from pilot to full launch, reporting to the Head of Innovation and Business Development.",
+    requirements: [
+      "Bachelor's degree in Computer Science, IT, Engineering, Business or a related field",
+      "5 to 7 years in digital banking, fintech, mobile money or payments, with 3 or more years leading a product team",
+      "Has taken at least two digital financial products from idea to full scale",
+      "Hands-on with API integrations, partner onboarding and channels such as USSD, cards and QR",
+      "Knows Bank of Tanzania digital finance rules, AML/CFT and data protection law"
+    ],
+    howToApply: "Apply online on the Mwanga Hakika Bank careers page (link above) by 27 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Merchant Development Officer (4 posts)",
+    org: "HaloPesa",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-27",
+    deadline: "2026-12-27",
+    link: "",
+    field: "Sales & Business Development",
+    sector: ["banking", "sales"],
+    summary: "Grow the HaloPesa merchant network by signing up, activating and keeping businesses that accept mobile money payments, and help them do more transactions.",
+    requirements: [
+      "Bachelor's degree in Business, Marketing, Commerce, Economics, Finance or similar",
+      "Experience in mobile money, fintech, banking or business development",
+      "Has managed a merchant portfolio or digital payment products",
+      "Understands how mobile money and payment systems work",
+      "Good with Excel, PowerPoint and business reports"
+    ],
+    howToApply: "Email your CV to recruitment@halopesa.co.tz by 27 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Site Reliability Engineer - Observability",
+    org: "HaloPesa",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-27",
+    deadline: "2026-12-27",
+    link: "",
+    field: "ICT",
+    sector: ["ict", "banking"],
+    summary: "Build and automate the monitoring tools (metrics, logs and alerts) that keep HaloPesa's mobile money services running; open to interns and junior full-time engineers.",
+    requirements: [
+      "Diploma or degree in IT, Computer Science, Engineering or similar, or equal practical experience",
+      "Basics of Linux, networking, Docker or Kubernetes, databases and Git",
+      "Some Bash or Python scripting and exposure to a monitoring or logging tool",
+      "Curious, careful and a good team player",
+      "School, home lab or personal projects count as experience"
+    ],
+    howToApply: "Email your CV, with your projects and any GitHub or portfolio link, to recruitment@halopesa.co.tz by 27 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "ICT, Coding & Digital Learning Teacher",
+    org: "Compass Schools",
+    location: "Kigamboni, Dar es Salaam",
+    type: "job",
+    posted: "2026-12-27",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Teaching & ICT",
+    sector: ["education", "ict"],
+    summary: "Teach ICT, coding and digital skills to nursery and primary pupils at a school in Kigamboni (1 post).",
+    requirements: [
+      "Diploma or degree in ICT, Computer Science or similar, plus a teaching qualification",
+      "Able to teach coding with Scratch and ScratchJr",
+      "Good with computers, Microsoft Office and AI tools",
+      "Can teach internet safety and responsible digital use",
+      "Knows the MoEST/TIE curriculum and lesson planning"
+    ],
+    howToApply: "Email your application letter and CV to comnews77@gmail.com before 31 December 2026. For questions call 0769 600 806, 0746 101 124 or 0753 600 886. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Nursery Assistant Teacher (2 posts)",
+    org: "Compass Schools",
+    location: "Kigamboni, Dar es Salaam",
+    type: "job",
+    posted: "2026-12-27",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Early Childhood Education",
+    sector: "education",
+    summary: "Help run nursery classes at a school in Kigamboni, preparing learning materials and supporting play-based lessons for young children.",
+    requirements: [
+      "Certificate or diploma in Early Childhood Education, Nursery Teaching or Childcare",
+      "Good spoken English",
+      "Understands how young children learn through play",
+      "Knows child safety and hygiene",
+      "Montessori experience is a plus"
+    ],
+    howToApply: "Email your application letter and CV to comnews77@gmail.com before 31 December 2026. For questions call 0769 600 806, 0746 101 124 or 0753 600 886. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Chief Finance Officer",
+    org: "Iringa Hope",
+    location: "Iringa",
+    type: "job",
+    posted: "2026-12-27",
+    deadline: "2027-01-07",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["ngo", "banking"],
+    summary: "Head the finances of an NGO that brings financial services, training and farm inputs to rural families in Iringa and Njombe, covering budgets, reports, audits and donor funds.",
+    requirements: [
+      "Degree in Accounting or Finance plus CPA (T) or an equal international qualification",
+      "At least 5 years of relevant experience, 3 of them in senior finance leadership",
+      "Experience with donor reporting and grants management",
+      "Good knowledge of Tanzanian and international finance rules",
+      "Fluent in English and Kiswahili and comfortable with financial technology"
+    ],
+    howToApply: "Email your CV and relevant certificates to careers@iringahope.org with the subject \"Chief Finance Officer (CFO)\" before 7 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Intern Accountant",
+    org: "The Pink Box Initiative",
+    location: "Karatu, Arusha",
+    type: "internship",
+    posted: "2026-12-27",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["ngo", "banking"],
+    summary: "Accounting internship at a youth-led organisation in Karatu, open only to people who already live in Karatu District.",
+    requirements: [
+      "Diploma or Bachelor's degree in Accounting, Finance or similar",
+      "Must already live in Karatu District, Arusha",
+      "Basic computer skills, especially Excel and Word",
+      "Good with numbers, organised and a clear communicator",
+      "Honest, careful and keen to learn"
+    ],
+    howToApply: "Email your CV and cover letter to recruitment@thepinkboxinitiative.or.tz by 31 December 2026. Website: www.thepinkboxinitiative.or.tz. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Librarian",
+    org: "Macedonia Nursery and Primary School",
+    location: "Tabata Segerea, Dar es Salaam",
+    type: "job",
+    posted: "2026-12-27",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Library & Information",
+    sector: "education",
+    summary: "Run the library of a nursery and primary school in Tabata Segerea (Bonyokwa), Dar es Salaam.",
+    requirements: [
+      "Bachelor's degree or diploma in Library and Information Studies, Library Science or Information Management",
+      "At least 2 years working as a librarian"
+    ],
+    howToApply: "Email your CV, cover letter and academic certificates to info@macedoniaschools.ac.tz by 5 January 2027. For questions call 0677 047 699 or 0677 047 701. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Regional Operations Manager - Lake & Northern Zone",
+    org: "Africa Healthcare Network (AHN)",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-27",
+    deadline: "2027-01-03",
+    link: "",
+    field: "Healthcare Management",
+    sector: "health",
+    summary: "Lead 3 to 7 dialysis centres in the Lake and Northern Zone, owning their profit and loss, quality of care, staff and growth, and reporting to the Country Director.",
+    requirements: [
+      "Bachelor's degree in a health-related field; a master's is preferred",
+      "At least 5 years of relevant work experience",
+      "Strong leader, communicator and problem solver",
+      "Very good with MS Office",
+      "Ready to travel 25% to 50% of the time within the zone"
+    ],
+    howToApply: "Email your CV and cover letter to hr.tanzania@ahn.africa with the subject \"Job Application: Regional Operations Manager - Lake & Northern Zone at AHN\" by 3 January 2027. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Contract Specialist",
+    org: "Karimjee Group",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-27",
+    deadline: "2027-01-11",
+    link: "",
+    field: "Law / Legal",
+    sector: "legal",
+    summary: "Permanent full-time role drafting, reviewing and negotiating contracts across the Karimjee Group's businesses and advising teams on contract risks.",
+    requirements: [
+      "LL.B. degree and a registered Advocate with a valid practising certificate",
+      "3 to 5 years drafting and negotiating contracts, including in-house work",
+      "Experience with government tenders, FIDIC project contracts and logistics contracts",
+      "Good knowledge of Tanzanian contract law, the Public Procurement Act and Incoterms",
+      "Comfortable with contract management, e-signature and AI contracting tools"
+    ],
+    howToApply: "Email your application to recruitment@karimjee.com before 11 January 2027, 5:00 PM. Website: www.karimjee.com. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Accounting Intern",
+    org: "EITAN Business Solution Limited",
+    location: "Kigamboni, Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-27",
+    deadline: "2027-01-02",
+    link: "",
+    field: "Accounting & Finance",
+    sector: "banking",
+    summary: "Six-month hands-on internship at a business and accounting consultancy in Kigamboni, keeping clients' books, filing records and doing bank reconciliations.",
+    requirements: [
+      "Certificate, diploma or bachelor's degree in Accounting",
+      "Recent graduate at the start of your career",
+      "Must live in Kigamboni, Dar es Salaam",
+      "Good with Excel and accurate with numbers",
+      "Can serve clients in both Kiswahili and English"
+    ],
+    howToApply: "Email your CV and copies of your academic certificates to info@eitan.co.tz by 2 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Graphic Designer & Digital Content Creator",
+    org: "SkyConnect | SasaRide",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-27",
+    deadline: "2027-01-02",
+    link: "",
+    field: "Graphic Design & Media",
+    sector: ["media", "ict"],
+    summary: "Full-time role designing social media, campaign, print and outdoor graphics and making reels and motion graphics for a tech and ride-hailing company.",
+    requirements: [
+      "Relevant diploma or degree",
+      "Design experience with a portfolio of past work",
+      "Skilled in Adobe creative tools, Canva Pro and CapCut",
+      "AI tools, photography, video and advanced editing skills are a plus"
+    ],
+    howToApply: "Email your CV and portfolio (work samples and a short list of the design software you use) to career@skyconnect.co.tz by 2 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Group Finance Manager",
     org: "Favorite HR Services",
     location: "Dar es Salaam",
@@ -2767,26 +3003,6 @@ window.KAZI_JOBS = [
     howToApply: "Email a CV, a short application letter and copies of your certificates to hr@auditaxinternational.co.tz with the subject \"Electrical Technician at Tanzania Pharmaceutical Industries Ltd, December 2026\" before 21 December 2026. No fee is charged."
   },
   {
-    title: "Production Cleaners (2 posts)",
-    org: "Tanzania Pharmaceutical Industries Ltd (TPIL)",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-18",
-    link: "",
-    field: "Cleaning & Hygiene",
-    sector: ["health", "other"],
-    summary: "Keep the medicine production rooms clean and hygienic by following strict cleaning steps and filling in cleaning logs.",
-    requirements: [
-      "Form IV (CSEE) certificate",
-      "Training in housekeeping, cleaning or environmental health is a plus",
-      "Knows how to handle detergents and disinfectants safely",
-      "Can read labels and fill in simple records in English and Kiswahili",
-      "Basic knowledge of GMP or cleanrooms is a plus"
-    ],
-    howToApply: "Email a CV (1-2 pages) and a one-page application letter to hr@auditaxinternational.co.tz with the subject \"Production Cleaners at Tanzania Pharmaceutical Industries Ltd - Job vacancies, December 2026\" before 18 December 2026. No fee is charged."
-  },
-  {
     title: "Fleet Manager",
     org: "Tabono Consult Limited (for a client company)",
     location: "Kibaha, Pwani",
@@ -2825,26 +3041,6 @@ window.KAZI_JOBS = [
       "Valid Tanzanian driving licence, able to drive a pickup"
     ],
     howToApply: "Put your CV, a short application letter and copies of your certificates into one PDF and apply online on the recruitment portal (role listed as \"Bonded Warehouse Supervisor - Kisarawe\") before 23 December 2026. Tabono does not charge any fee."
-  },
-  {
-    title: "Truck Tyre Mechanic",
-    org: "JEMA Africa Ltd",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-18",
-    link: "",
-    field: "Automotive Mechanics",
-    sector: ["engineering", "logistics"],
-    summary: "Check, repair, fit and look after heavy truck tyres and wheels so the company's vehicles stay safe on the road.",
-    requirements: [
-      "Certificate in motor vehicle mechanics or similar technical training",
-      "Practical experience with heavy-duty truck tyres",
-      "Knows tyre sizes, types and correct pressures",
-      "Able to use tyre-changing and wheel-balancing machines",
-      "Physically fit and careful about safety"
-    ],
-    howToApply: "Email an application letter, a detailed CV and copies of your certificates to careers@jemaafrica.co.tz before 18 December 2026. Only shortlisted candidates will be contacted."
   },
   {
     title: "Senior DevOps Engineer (2 posts)",
@@ -3448,46 +3644,6 @@ window.KAZI_JOBS = [
     howToApply: "Apply online through the MS TCDC jobs page at www.mstcdc.or.tz/jobs before 3 January 2027."
   },
   {
-    title: "Accountant",
-    org: "Mapinga Premium Foods (MPF)",
-    location: "Bagamoyo",
-    type: "job",
-    posted: "2026-12-15",
-    deadline: "2026-12-18",
-    link: "",
-    field: "Accounting & Finance",
-    sector: ["agriculture", "banking"],
-    summary: "Keep the general ledger of a food company at Mapinga and prepare an accurate trial balance on time.",
-    requirements: [
-      "Bachelor's degree in Accounting or Finance (CPA (T), ACCA or similar is an advantage)",
-      "At least 2 years of accounting experience",
-      "Good with Excel, PowerPoint and ERP accounting systems, ideally Dynamics 365 Business Central",
-      "Accurate, honest and accountable",
-      "SME experience is preferred"
-    ],
-    howToApply: "Email your CV to careers@mapingapremiumfoods.com before 18 December 2026."
-  },
-  {
-    title: "Shift Coordinator",
-    org: "Mapinga Premium Foods (MPF)",
-    location: "Bagamoyo",
-    type: "job",
-    posted: "2026-12-15",
-    deadline: "2026-12-18",
-    link: "",
-    field: "Food Production",
-    sector: ["agriculture", "engineering"],
-    summary: "Run production shifts at a food factory: lead the team, manage shift handovers, respond to emergencies and improve how work is done.",
-    requirements: [
-      "Bachelor's degree in Food Science, Engineering, Business Management or a related field",
-      "At least 3 years supervising in food processing or manufacturing",
-      "Good knowledge of food safety, quality control and production",
-      "Strong communication and problem-solving skills",
-      "Lean Manufacturing knowledge is an advantage"
-    ],
-    howToApply: "Email your CV to careers@mapingapremiumfoods.com before 18 December 2026."
-  },
-  {
     title: "LV Fitter",
     org: "Geofields Tanzania Limited (GTL)",
     location: "Geita",
@@ -3548,19 +3704,6 @@ window.KAZI_JOBS = [
     howToApply: "Fill the online application form (link above) before 22 December 2026 and attach your CV, a short cover letter and academic certificates. Only shortlisted candidates will be contacted."
   },
   {
-    title: "Office Administrator",
-    org: "iTrust Finance",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-14",
-    deadline: "2026-12-17",
-    link: "",
-    field: "Office Administration",
-    sector: ["banking", "admin"],
-    summary: "Full-time office administration role at the Dar es Salaam office of an investment and finance company.",
-    howToApply: "See the full advert and apply through iTrust Finance (company website: www.itrust.co.tz) before 17 December 2026."
-  },
-  {
     title: "Sales and Marketing Manager",
     org: "Gaini Company Ltd",
     location: "Pwani",
@@ -3597,19 +3740,6 @@ window.KAZI_JOBS = [
       "Strong communication and inspection skills"
     ],
     howToApply: "Email your updated CV, academic certificates and a cover letter to gainicompany2018@gmail.com with the subject \"Application for Safety Officer\" before 30 December 2026. Only shortlisted candidates will be contacted."
-  },
-  {
-    title: "Logistics Officer",
-    org: "Tanzania Enlightenment Development Innovations (TEDI)",
-    location: "Tabora",
-    type: "job",
-    posted: "2026-12-14",
-    deadline: "2026-12-18",
-    link: "",
-    field: "Logistics",
-    sector: ["ngo", "logistics"],
-    summary: "One logistics officer post based in Tabora; the full job description is in the careers section of the TEDI website.",
-    howToApply: "Email your CV and a one-page cover letter to careers@tedi.or.tz before 18 December 2026. Job details are on www.tedi.or.tz (careers section). Only shortlisted candidates will be contacted."
   },
   {
     title: "Sales Executive",
@@ -3805,25 +3935,6 @@ window.KAZI_JOBS = [
     howToApply: "Apply online at https://careers.mcl.co.tz or email hrm@tz.nationmedia.com before 31 December 2026."
   },
   {
-    title: "Sales & Marketing Executive",
-    org: "Afrimotion Mobility Ltd",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-10",
-    deadline: "2026-12-18",
-    link: "",
-    field: "Sales & Marketing",
-    sector: ["sales", "media"],
-    summary: "Permanent job at Mwenge finding new customers for bajajs, tricycles and electric motorbikes and running the company's Instagram, Facebook and TikTok. Pay is TZS 300,000 a month, TZS 100,000 a week field allowance and 2% commission on sales.",
-    requirements: [
-      "Form Four education or higher",
-      "Sales or marketing experience is an advantage",
-      "Able to use a smartphone, social media and CapCut",
-      "Confident, creative and hardworking"
-    ],
-    howToApply: "Email your CV to afrimotiontz@gmail.com before 18 December 2026. Do not pay anyone for this job."
-  },
-  {
     title: "Administrative Assistant",
     org: "East, Central and Southern Africa Health Community (ECSA-HC)",
     location: "Arusha",
@@ -3858,43 +3969,6 @@ window.KAZI_JOBS = [
       "Able to give logistical and technical support for training"
     ],
     howToApply: "Apply online on the ECSA-HC jobs page: ecsahc.org/opportunities/jobs, then open this vacancy, before 29 January 2027. Applying is free: never pay anyone for a job."
-  },
-  {
-    title: "Miller",
-    org: "Kijenge Animal Products Limited (KAPL)",
-    location: "Arusha",
-    type: "job",
-    posted: "2026-12-10",
-    deadline: "2026-12-19",
-    link: "https://match.niajiri.africa/",
-    field: "Production",
-    sector: ["agriculture", "engineering"],
-    summary: "Set up, calibrate, clean and test milling and production machines at an agro-processing factory so production runs smoothly.",
-    requirements: [
-      "Degree or VETA training in Production Technology, Grain Milling, Mechanical Engineering or related field",
-      "3 to 5 years operating and maintaining industrial production machines",
-      "Experience in a maize flour mill or grain processing plant is an advantage"
-    ],
-    howToApply: "Apply online through Niajiri at https://match.niajiri.africa/ before 19 December 2026."
-  },
-  {
-    title: "Country Manager, Ethiopia",
-    org: "Niajiri (for a client company)",
-    location: "Ethiopia",
-    type: "abroad",
-    posted: "2026-12-10",
-    deadline: "2026-12-18",
-    link: "https://match.niajiri.africa/",
-    field: "Management",
-    sector: "banking",
-    summary: "Lead a digital payments company's business in Ethiopia, starting with over-the-counter trading and growing into full payment services.",
-    requirements: [
-      "Must be an Ethiopian citizen",
-      "Bachelor's degree in Business, Finance, Economics, Accounting, IS, Sales or related field",
-      "3 to 5 years in a senior leadership role",
-      "Fintech, banking, payments or treasury experience is an advantage"
-    ],
-    howToApply: "Apply online through Niajiri at https://match.niajiri.africa/ before 18 December 2026."
   },
   {
     title: "Compliance Officer",
@@ -3992,26 +4066,6 @@ window.KAZI_JOBS = [
     howToApply: "Send your application by WhatsApp to +255 771 434 949 before 30 December 2026."
   },
   {
-    title: "Direct Sales Agent (52 posts)",
-    org: "National Insurance Corporation (NIC)",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-18",
-    link: "https://www.nicinsurance.co.tz",
-    field: "Insurance Sales",
-    sector: ["banking", "sales"],
-    gov: true,
-    summary: "Contract job selling NIC's life and general insurance products. There are 2 posts in each of 26 regional offices in Mainland Tanzania and Zanzibar.",
-    requirements: [
-      "37 posts: O-Level/A-Level, Certificate, Diploma or Advanced Diploma in Business, Marketing, Insurance, Risk Management or a related field",
-      "15 posts: Bachelor's degree in Business Administration, Marketing, Insurance, Actuarial Science, Risk Management or a related field",
-      "Experience selling insurance products is an advantage",
-      "Tanzanian citizen aged above 18"
-    ],
-    howToApply: "Email a signed application letter in English, CV, certified copies of academic certificates, an introduction letter from local government and three referees to direct.sales@nicinsurance.co.tz. Address it to the Managing Director, NIC, P.O. Box 9264, Dar es Salaam, before 18 December 2026."
-  },
-  {
     title: "Software Developer",
     org: "Net Solutions Limited (NESO)",
     location: "Tanzania",
@@ -4105,19 +4159,6 @@ window.KAZI_JOBS = [
     howToApply: "Deliver a signed application letter, CV, certified copies of certificates and birth certificate to UDART Depot Offices, Ubungo, Dar es Salaam. Address it to The Director General, UDA Rapid Transit Plc, P.O. Box 872, Dar es Salaam, before 22 December 2026."
   },
   {
-    title: "WASH Finance Project Manager",
-    org: "VisionFund Tanzania",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-18",
-    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational",
-    field: "Project Management",
-    sector: ["ngo", "banking"],
-    summary: "Lead VisionFund Tanzania's water, sanitation and hygiene (WASH) finance project.",
-    howToApply: "Apply online on the World Vision careers site (search for the WASH Finance Project Manager role) before 18 December 2026."
-  },
-  {
     title: "Digital Content Officer",
     org: "DCB Commercial Bank",
     location: "Tanzania",
@@ -4129,25 +4170,5 @@ window.KAZI_JOBS = [
     sector: ["banking", "media"],
     summary: "Create and manage the bank's digital content across social media and online channels.",
     howToApply: "Email a detailed CV, copies of academic certificates and three referees with contacts to recruitment@dcb.co.tz. Write reference DCB/M/DCO-12/2026 in the email subject."
-  },
-  {
-    title: "Public Relations & Corporate Affairs Officer",
-    org: "Amacha Credit",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-18",
-    link: "https://www.amachacredit.co.tz/career",
-    field: "Public Relations",
-    sector: ["banking", "media"],
-    summary: "Coordinate the company's public relations, corporate communication, stakeholder relations and events, based at head office.",
-    requirements: [
-      "Diploma or Bachelor's degree in Public Relations, Communication, Journalism, Marketing, Business Administration or a related field",
-      "At least 3 years' experience in public relations, corporate affairs or corporate communication",
-      "Experience planning and running communication or PR projects",
-      "Excellent written, spoken and presentation skills",
-      "Shortlisted candidates will present projects they have worked on"
-    ],
-    howToApply: "Fill the application form at amachacredit.co.tz/career and send certified copies of your academic certificates to hr@amachagroup.com. Only shortlisted candidates will be contacted."
   }
 ];
