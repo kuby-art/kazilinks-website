@@ -48,6 +48,377 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Sales Executive Officer (Bancassurance)",
+    org: "Jubilee Life Insurance (Jubilee Group)",
+    location: "Mwanza",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Insurance Sales",
+    sector: ["banking", "sales"],
+    summary: "Sell Jubilee life insurance products to customers inside partner banks in Mwanza and reach monthly sales targets.",
+    requirements: [
+      "Diploma or degree in Sales, Marketing, Business Administration or similar",
+      "Sales experience, ideally in insurance, banking or financial services",
+      "Good at talking with customers and building lasting relationships",
+      "Self-driven and focused on results",
+      "Fluent in English and Swahili"
+    ],
+    howToApply: "Email your CV to elias.wilson@jubileelifeinsurance.co.tz by 6 January 2027. For more information call +255 755 309 788. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Graphic Designer, Photographer & Live Streaming Specialist (Internship)",
+    org: "Dar es Salaam Stock Exchange (DSE)",
+    location: "Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Graphic Design & Media",
+    sector: ["media", "banking"],
+    summary: "Internship creating designs, photos and videos for DSE and running live streams of its events, AGMs and webinars.",
+    requirements: [
+      "Diploma or degree in Graphic Design, Photography, Multimedia, Mass Communication or similar",
+      "Practical experience in graphic design and photography",
+      "Able to run live streams with tools such as OBS, vMix or ATEM",
+      "Good with Photoshop, Illustrator, InDesign, Lightroom and Premiere Pro",
+      "A portfolio of your past work is a must"
+    ],
+    howToApply: "Email your CV, cover letter, portfolio and copies of academic and professional certificates to info@dse.co.tz by 5 January 2027."
+  },
+  {
+    title: "Marketing Manager's Assistant",
+    org: "Eternal Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-02",
+    link: "",
+    field: "Marketing",
+    sector: ["media", "sales"],
+    summary: "Support the marketing manager with daily work, promotions, sales support, market research and project follow-up.",
+    requirements: [
+      "Diploma or bachelor's degree, ideally in Business, Marketing or similar",
+      "Good communication and coordination skills",
+      "Comfortable with Microsoft Office, including Word and Excel",
+      "Fluent in English; Swahili is a plus",
+      "Responsible, proactive and works well in a team"
+    ],
+    howToApply: "Send your CV by WhatsApp to the hiring manager on +255 746 461 261 by 2 January 2027."
+  },
+  {
+    title: "Graphic Designer & Digital Media Officer",
+    org: "Jume & Company Ltd (for a livestock company)",
+    location: "Mlandizi, Pwani",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Graphic Design & Digital Marketing",
+    sector: ["media", "agriculture"],
+    summary: "Create designs, photos, videos and social media content for a livestock company's NASSAD and CENTRAL CHICKS brands and keep the brand look consistent.",
+    requirements: [
+      "Diploma or degree in Graphic Design, Multimedia, Digital Marketing or similar",
+      "At least 2 years of relevant work experience",
+      "Good with Photoshop, Illustrator, InDesign and Premiere Pro or similar tools",
+      "Experience running Facebook, Instagram, TikTok and YouTube pages",
+      "A portfolio of design, photo and video work is required"
+    ],
+    howToApply: "Email your CV and portfolio to recruitment@jume.co.tz with the subject \"GRAPHIC DESIGNER & DIGITAL MEDIA OFFICER\" by 6 January 2027. Only shortlisted candidates will be contacted. Enquiries: +255 791 290 291."
+  },
+  {
+    title: "Hotel Receptionist",
+    org: "Rufiji Sharp Target Hotel",
+    location: "Ikwiriri, Rufiji",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Hotel Front Office",
+    sector: "hospitality",
+    summary: "Welcome and serve guests at the front desk of a hotel in Ikwiriri, Rufiji.",
+    requirements: [
+      "Degree or diploma in Communication or Languages",
+      "Very good spoken English",
+      "Willing to live in Ikwiriri"
+    ],
+    howToApply: "Call the hotel's Human Resources Manager on +255 772 575 974 by 30 December 2026."
+  },
+  {
+    title: "Chef",
+    org: "Rufiji Sharp Target Hotel",
+    location: "Ikwiriri, Rufiji",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Kitchen & Food Production",
+    sector: "hospitality",
+    summary: "Cook a wide range of dishes for guests in the kitchen of a hotel in Ikwiriri, Rufiji.",
+    requirements: [
+      "Experience cooking many different kinds of dishes",
+      "Careful, professional and disciplined in the kitchen",
+      "Willing to live in Ikwiriri"
+    ],
+    howToApply: "Call the hotel's Human Resources Manager on +255 772 575 974 by 30 December 2026."
+  },
+  {
+    title: "Food and Beverage Services",
+    org: "Rufiji Sharp Target Hotel",
+    location: "Ikwiriri, Rufiji",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Food & Beverage Service",
+    sector: "hospitality",
+    summary: "Serve food and drinks to guests at a hotel in Ikwiriri, Rufiji.",
+    requirements: [
+      "Experience working in a 3-star to 5-star hotel",
+      "Willing to live in Ikwiriri"
+    ],
+    howToApply: "Call the hotel's Human Resources Manager on +255 772 575 974 by 30 December 2026."
+  },
+  {
+    title: "Housekeeping",
+    org: "Rufiji Sharp Target Hotel",
+    location: "Ikwiriri, Rufiji",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Housekeeping",
+    sector: "hospitality",
+    summary: "Keep guest rooms and hotel areas clean and ready at a hotel in Ikwiriri, Rufiji.",
+    requirements: [
+      "Hospitality training or hands-on hotel experience",
+      "Experience in a 3-star to 5-star hotel is preferred",
+      "Willing to live in Ikwiriri"
+    ],
+    howToApply: "Call the hotel's Human Resources Manager on +255 772 575 974 by 30 December 2026."
+  },
+  {
+    title: "Regional Manager GS Network Operations",
+    org: "Qatar Airways",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-10",
+    link: "https://careers.qatarairways.com/global/JobDetail/Regional-Manager-GS-Network-Operations-Dar-Es-Salaam/68939",
+    field: "Aviation & Airport Operations",
+    sector: "logistics",
+    summary: "Senior role based in Dar es Salaam leading the airline's airport ground services across East Africa, including safety, service quality, budgets and opening new stations.",
+    requirements: [
+      "Bachelor's degree and 8 years of relevant experience, or high school/vocational level and 9 years",
+      "Strong background in airline and airport operations, including management",
+      "Good knowledge of ground handling and airline service standards",
+      "Proven skill in leading and coaching teams",
+      "Excellent English, spoken and written"
+    ],
+    howToApply: "Apply online on the Qatar Airways careers portal (link above) by 10 January 2027 (reference 260000FJ)."
+  },
+  {
+    title: "Communication Officer",
+    org: "Hakizetu Women and Youth Organization",
+    location: "Mwanza",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-10",
+    link: "",
+    field: "Communications & Media",
+    sector: ["ngo", "media"],
+    summary: "Tell the stories of a youth-led NGO in Nyasaka, Mwanza through video, photos, design, social media and its website.",
+    requirements: [
+      "Experience shooting and editing video",
+      "Photography skills for events and field work",
+      "Able to design posters, reports and social media graphics",
+      "Experience planning and running social media pages",
+      "Able to update and look after a website"
+    ],
+    howToApply: "Email your CV, cover letter and portfolio to procurement@hakizetu.org by 10 January 2027."
+  },
+  {
+    title: "Agronomist",
+    org: "Amis Fresh",
+    location: "Njombe / Iringa",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-15",
+    link: "",
+    field: "Agronomy",
+    sector: "agriculture",
+    summary: "Look after avocado farms for a fresh-produce exporter in Njombe and Iringa, guiding field teams on crop care and sustainable production.",
+    requirements: [
+      "At least 3 years of hands-on avocado farming experience",
+      "Good knowledge of crop care, pests and diseases",
+      "Able to lead and organise field teams",
+      "Good communication and problem-solving skills",
+      "Women are strongly encouraged to apply"
+    ],
+    howToApply: "Email your updated CV and copies of all academic certificates to info@amisfresh.com by 15 January 2027."
+  },
+  {
+    title: "Programme Operations Technical Advisor",
+    org: "Frankfurt Zoological Society (FZS)",
+    location: "Nyerere National Park, Morogoro",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-15",
+    link: "https://zoologisch.jobs.personio.de/job/2952047?_pc=3489203",
+    field: "Conservation Operations",
+    sector: ["ngo", "admin"],
+    summary: "Permanent role for Tanzanians running field camps, logistics, budgets and reports for a conservation programme in Nyerere National Park, working with TANAPA.",
+    requirements: [
+      "Degree in Natural Resources Management; a master's is preferred",
+      "Experience running conservation work in large protected areas in Tanzania",
+      "Fluent in English and Kiswahili, with good computer skills",
+      "Valid driving licence and a clean driving record",
+      "Ready to live and work in a remote area"
+    ],
+    howToApply: "Apply online on the FZS careers portal (link above) by 15 January 2027 with a cover letter, detailed CV and contacts of three references. Open to Tanzanian nationals."
+  },
+  {
+    title: "Service Engineer (Electrical)",
+    org: "Jume & Company Ltd (for a Cummins generator distributor)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Electrical Engineering",
+    sector: "engineering",
+    summary: "Find and fix electrical faults in Cummins generators and engines, do preventive maintenance and visit customer sites.",
+    requirements: [
+      "Bachelor's degree in Electrical Engineering",
+      "At least 5 years in electrical maintenance and repair",
+      "Able to read schematics and use diagnostic tools",
+      "Cummins or generator experience is a plus",
+      "Valid driving licence and willing to travel"
+    ],
+    howToApply: "Email your CV to recruitment@jume.co.tz with the subject \"Service Engineer\" by 6 January 2027. Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Executive Assistant - Operations & Strategy",
+    org: "Jume & Company Ltd (for a livestock company)",
+    location: "Mlandizi, Pwani",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Executive Support & Business Analysis",
+    sector: ["admin", "agriculture"],
+    summary: "Support the General Manager and Managing Director by preparing reports and dashboards, tracking targets and following up on decisions and projects.",
+    requirements: [
+      "Bachelor's degree in Business Administration, Economics, Finance, Project Management or similar",
+      "At least 3 years in executive support, operations or management reporting",
+      "Strong Excel, report writing and presentation skills",
+      "Fluent in English and Kiswahili",
+      "Manufacturing, FMCG or agribusiness experience is a plus"
+    ],
+    howToApply: "Email your CV to recruitment@jume.co.tz with the subject \"Executive Assistant - Operations & Strategy\" by 6 January 2027. Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Assistant Transport & Fleet Manager",
+    org: "Jume & Company Ltd (for a livestock company)",
+    location: "Mlandizi, Pwani",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Transport & Fleet Management",
+    sector: ["logistics", "agriculture"],
+    summary: "Help run a company vehicle fleet: deliveries, workshop repairs, fuel control, GPS tracking and fleet reports.",
+    requirements: [
+      "Diploma or degree in Automobile or Mechanical Engineering, Transport, Logistics or similar",
+      "At least 3 years in fleet, transport or workshop management",
+      "Good technical knowledge of commercial vehicles and diesel engines",
+      "Experience with GPS fleet systems such as CARTRACK, WIALON or FLEETIO",
+      "Good at analysing costs and writing reports"
+    ],
+    howToApply: "Email your CV to recruitment@jume.co.tz with the subject \"Assistant Transport & Fleet Manager\" by 6 January 2027."
+  },
+  {
+    title: "Budget & Reporting Manager",
+    org: "TotalEnergies Marketing Tanzania Limited",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-04",
+    link: "https://jobs.totalenergies.com/en_US/careers/JobDetail/BUDGET-REPORTING-MANAGER/88972",
+    field: "Accounting & Finance",
+    sector: ["mining", "banking"],
+    summary: "Lead budgeting, monthly closing in SAP and financial reports to head office, and track costs, margins and investments for the fuel company.",
+    requirements: [
+      "Bachelor's degree in Accounting or Finance",
+      "CPA or ACCA is required",
+      "At least 5 to 6 years working in finance",
+      "Hands-on with SAP (FI, MM, SD) and strong in Excel",
+      "Good communication and people skills"
+    ],
+    howToApply: "Apply online on the TotalEnergies careers portal (link above) with your CV and a short cover letter by 4 January 2027."
+  },
+  {
+    title: "Hub Manager",
+    org: "Airtel Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-31",
+    link: "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/970",
+    field: "Retail & Sales Management",
+    sector: ["ict", "sales"],
+    summary: "Manage a group of Airtel shops, leading supervisors to hit sales targets, keep customers happy and follow company rules.",
+    requirements: [
+      "Advanced diploma or degree in Accountancy, Materials Management or Business Administration",
+      "At least 4 years in retail",
+      "At least 2 years in telecoms",
+      "Proven management skills",
+      "Strong IT and communication skills"
+    ],
+    howToApply: "Apply online on the Airtel Tanzania careers portal (link above) with your CV and a short cover letter by 31 January 2027."
+  },
+  {
+    title: "Business Development and Tender Officer (2 posts)",
+    org: "SF Group of Companies Ltd",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Business Development & Tenders",
+    sector: "sales",
+    summary: "Win new business by preparing tender bids, checking pricing and risks, and building relationships with current and new clients.",
+    requirements: [
+      "Bachelor's degree in Accounting, Finance, Marketing or another business field",
+      "At least 3 years of experience",
+      "Able to handle complex projects and several tasks at once",
+      "Strong communication and time management",
+      "An MBA is a plus"
+    ],
+    howToApply: "Email your CV only to recruitment@sfgroup.co.tz by 5 January 2027. Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Maintenance Manager",
+    org: "Mapinga Premium Foods (MPF)",
+    location: "Bagamoyo, Pwani",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Maintenance Engineering",
+    sector: ["engineering", "other"],
+    summary: "Lead the maintenance team at a food factory in Mapinga, keeping machines, utilities and refrigeration running reliably.",
+    requirements: [
+      "Bachelor's degree in Mechanical, Electrical or Mechatronics Engineering",
+      "8 to 10 years in engineering, including 3 years as a manager",
+      "Experience in food manufacturing, FMCG or industrial production",
+      "Strong in preventive and predictive maintenance",
+      "Knows CMMS, spare parts control and root cause analysis"
+    ],
+    howToApply: "Email your CV to careers@mapingapremiumfoods.com by 31 December 2026."
+  },
+  {
     title: "Senior Manager, Innovation",
     org: "Mwanga Hakika Bank",
     location: "Dar es Salaam",
@@ -1778,26 +2149,6 @@ window.KAZI_JOBS = [
     howToApply: "Put your CV, cover letter and certificates in one PDF file and email it to dngalula@bmggroup.co.tz between 19 and 23 December 2026. No fee is charged."
   },
   {
-    title: "Junior Digital Sales (E-commerce)",
-    org: "Smart Maintenance and Smart Park Hotel",
-    location: "Arusha",
-    type: "job",
-    posted: "2026-12-19",
-    deadline: "2026-12-20",
-    link: "",
-    field: "Digital Sales & E-commerce",
-    sector: ["sales", "hospitality"],
-    summary: "Graduate job in Moshono selling online for an electrical engineering firm and a small hotel: find business clients, run the online shop and handle hotel bookings and Instagram. Full training is given.",
-    requirements: [
-      "Diploma or degree completed between 2024 and 2026",
-      "Studied Electrical Engineering, Marketing, Business, IT, Hospitality or similar",
-      "Fluent in English and Swahili",
-      "Comfortable with LinkedIn, WhatsApp Business, Instagram, email and Excel",
-      "No work experience needed"
-    ],
-    howToApply: "Email your CV and academic certificate or transcript to info@smartmaintenances.com, copying sales@smartparkhotel.com, with the subject Junior Digital Sales @E-commerce and your name, before 20 December 2026. Enquiries: +255 742 600 718 or +255 763 172 946."
-  },
-  {
     title: "Media Sales",
     org: "Showorld Optoelectronic Tanzania Co., Ltd",
     location: "Dar es Salaam",
@@ -2413,46 +2764,6 @@ window.KAZI_JOBS = [
     howToApply: "Email your CV to recruitment@kdtl.co.tz with the subject \"Application - Driver\" before 21 December 2026. If you hear nothing within 30 days after the deadline, take it that you were not selected."
   },
   {
-    title: "Marketing Executive",
-    org: "ABC Group Tanzania (ABC Ceramics)",
-    location: "Kahama",
-    type: "job",
-    posted: "2026-12-17",
-    deadline: "2026-12-20",
-    link: "",
-    field: "Marketing",
-    sector: ["media", "sales"],
-    summary: "Promote the ABC Ceramics brand in Kahama, study the local market and find new ways to reach customers.",
-    requirements: [
-      "Diploma or degree in Marketing, Business Administration, Communications or similar",
-      "1 to 3 years in marketing or brand promotion is preferred",
-      "Good at talking with people and giving presentations",
-      "Able to use Word, Excel, PowerPoint and basic digital marketing tools",
-      "The employer is asking for male candidates for this role"
-    ],
-    howToApply: "Email your CV to careers@abctanzania.com before 20 December 2026. Write the job title (Marketing Executive) in your application. Only shortlisted candidates will be contacted."
-  },
-  {
-    title: "Sales Executive",
-    org: "ABC Group Tanzania (ABC Ceramics)",
-    location: "Mwanza",
-    type: "job",
-    posted: "2026-12-17",
-    deadline: "2026-12-20",
-    link: "",
-    field: "Sales",
-    sector: "sales",
-    summary: "Serve customers in the ABC Ceramics showroom in Mwanza, close sales and reach monthly targets.",
-    requirements: [
-      "Diploma or degree in Sales, Marketing, Business or similar",
-      "1 to 3 years in showroom sales, retail or customer service is preferred",
-      "Confident, well presented and good at negotiating",
-      "Able to use Excel, Word and a POS system",
-      "The employer is asking for male candidates for this role"
-    ],
-    howToApply: "Email your CV to careers@abctanzania.com before 20 December 2026. Write the job title (Sales Executive) in your application. Only shortlisted candidates will be contacted."
-  },
-  {
     title: "Accounts Payable Technician (VAT and Admin)",
     org: "U.S. Embassy in Tanzania",
     location: "Dar es Salaam",
@@ -2638,7 +2949,7 @@ window.KAZI_JOBS = [
     location: "Lindi / Morogoro",
     type: "job",
     posted: "2026-12-16",
-    deadline: "2027-01-08",
+    deadline: "2027-01-11",
     link: "https://zoologisch.jobs.personio.de/job/2937257?_pc=3489203",
     field: "Aviation / Wildlife Conservation",
     sector: ["ngo", "other"],
@@ -2650,7 +2961,7 @@ window.KAZI_JOBS = [
       "Good knowledge of aircraft maintenance, safety rules and flight procedures",
       "Valid pilot licence"
     ],
-    howToApply: "Apply online on the FZS careers portal before 8 January 2027. Combine your cover letter, detailed CV with references, and copies of certificates and pilot licences into one PDF file."
+    howToApply: "Apply online on the FZS careers portal (link above) by 11 January 2027. Combine your cover letter, detailed CV with references, and copies of certificates and pilot licences into one PDF file."
   },
   {
     title: "Technical Operator - Brewing",
@@ -2690,45 +3001,6 @@ window.KAZI_JOBS = [
       "Ready for on-call duty outside normal office hours"
     ],
     howToApply: "Apply online through the People Project Co. Ltd recruitment portal before 30 December 2026."
-  },
-  {
-    title: "Procurement Officer",
-    org: "Direct Aid Society",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-20",
-    link: "",
-    field: "Procurement",
-    sector: ["ngo", "logistics"],
-    summary: "Handle buying of goods and services for a charity working on care and development projects in Tanzania (1 post).",
-    howToApply: "Email your CV and cover letter to hrdirectaidsociety@gmail.com with the job title in the subject line before 20 December 2026."
-  },
-  {
-    title: "Civil Engineer",
-    org: "Direct Aid Society",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-20",
-    link: "",
-    field: "Civil Engineering",
-    sector: ["ngo", "engineering"],
-    summary: "Work on building and construction projects for a charity working on care and development in Tanzania (1 post).",
-    howToApply: "Email your CV and cover letter to hrdirectaidsociety@gmail.com with the job title in the subject line before 20 December 2026."
-  },
-  {
-    title: "Safety Officer",
-    org: "Direct Aid Society",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-20",
-    link: "",
-    field: "Health & Safety",
-    sector: ["ngo", "engineering"],
-    summary: "Keep workers and project sites safe for a charity running care and development projects in Tanzania (1 post).",
-    howToApply: "Email your CV and cover letter to hrdirectaidsociety@gmail.com with the job title in the subject line before 20 December 2026."
   },
   {
     title: "Lecturer in ICT (5 posts)",
@@ -3041,26 +3313,6 @@ window.KAZI_JOBS = [
       "Valid Tanzanian driving licence, able to drive a pickup"
     ],
     howToApply: "Put your CV, a short application letter and copies of your certificates into one PDF and apply online on the recruitment portal (role listed as \"Bonded Warehouse Supervisor - Kisarawe\") before 23 December 2026. Tabono does not charge any fee."
-  },
-  {
-    title: "Senior DevOps Engineer (2 posts)",
-    org: "Prophima Solutions (for a client company)",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-20",
-    link: "",
-    field: "ICT / DevOps",
-    sector: "ict",
-    summary: "Build and run Kubernetes platforms, CI/CD pipelines and disaster recovery for a large sports betting company, and coach the engineering team.",
-    requirements: [
-      "Bachelor's degree in computer science, IT, software engineering or similar, or equal practical experience",
-      "At least 6 years in DevOps, SRE or platform engineering",
-      "At least 3 years running production Kubernetes or container platforms",
-      "Strong in GitOps, CI/CD, infrastructure as code, Linux and networking",
-      "Kubernetes, cloud or Terraform certificates are a plus"
-    ],
-    howToApply: "Email your CV with academic and professional certificates to info@prophima.co.tz with the subject \"Senior DevOps Engineer\" before 20 December 2026. Open to Tanzanians; only shortlisted candidates will be contacted."
   },
   {
     title: "Credit Officer",
@@ -3438,46 +3690,6 @@ window.KAZI_JOBS = [
     howToApply: "Combine your application documents into one PDF and email it to sbc-recruitment@sbc.co.tz with the subject \"Distribution Manager\" before 22 December 2026."
   },
   {
-    title: "Information Desk Officer",
-    org: "Oasis Village & Club",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-15",
-    deadline: "2026-12-20",
-    link: "",
-    field: "Customer Service & Sales",
-    sector: ["hospitality", "sales"],
-    summary: "Be the first face members and guests meet at the club: answer enquiries, handle check-ins and payments, and sell memberships and gym packages.",
-    requirements: [
-      "Diploma or degree in hospitality, business, marketing, PR or a similar field",
-      "At least 2 years in reception, customer service or sales",
-      "Fluent in both English and Swahili",
-      "Good with Microsoft Office; GymMaster or similar systems is a plus",
-      "Honest, well organised and able to keep information private"
-    ],
-    howToApply: "Email your application to hr@ambonigroup.com before 20 December 2026. Never pay any fee to apply."
-  },
-  {
-    title: "Admin and Event Coordinator",
-    org: "Oasis Village & Club",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-15",
-    deadline: "2026-12-20",
-    link: "",
-    field: "Administration & Events",
-    sector: ["hospitality", "admin"],
-    summary: "Run the club's day-to-day office work and plan private functions, corporate events and club activities from first enquiry to the day itself.",
-    requirements: [
-      "At least 2 years of experience in sales, customer relations or hospitality",
-      "Well organised and able to handle several tasks at once",
-      "Good with Microsoft Office and event management tools",
-      "Strong communication and customer service skills",
-      "Able to negotiate with suppliers and keep to event budgets"
-    ],
-    howToApply: "Email your application to hr@ambonigroup.com before 20 December 2026."
-  },
-  {
     title: "Field Officer Intern",
     org: "Ifakara Health Institute (IHI)",
     location: "Dar es Salaam",
@@ -3516,26 +3728,6 @@ window.KAZI_JOBS = [
       "Fluent in both English and Kiswahili, spoken and written"
     ],
     howToApply: "Apply online through the IHI recruitment portal with an updated CV, a short cover letter and copies of your academic certificates before 28 December 2026. IHI does not charge any fee at any stage."
-  },
-  {
-    title: "Mechanical Technician",
-    org: "LJ Ascendant Group",
-    location: "Tanga",
-    type: "job",
-    posted: "2026-12-15",
-    deadline: "2026-12-20",
-    link: "",
-    field: "Mechanical Engineering",
-    sector: "engineering",
-    summary: "Recruiting for a client factory, this role keeps plastic moulding machines, crushers and air compressors running through daily checks, preventive maintenance and repairs.",
-    requirements: [
-      "Higher Diploma or Bachelor's degree in Mechanical Engineering or Mechatronics",
-      "At least 3 years of experience, including work in plastics processing",
-      "Cosmetics or pharmaceutical factory experience is a plus",
-      "Hands-on skills with hydraulic, pneumatic and mechanical faults",
-      "Good with Word and Excel for maintenance and ISO reports"
-    ],
-    howToApply: "Merge your CV and all academic and work certificates into one PDF and email it to info@ljascendant.co.tz with the subject \"Mechanical Technician\" before 20 December 2026."
   },
   {
     title: "Assistant Manager - IT Audit",
@@ -3742,24 +3934,6 @@ window.KAZI_JOBS = [
     howToApply: "Email your updated CV, academic certificates and a cover letter to gainicompany2018@gmail.com with the subject \"Application for Safety Officer\" before 30 December 2026. Only shortlisted candidates will be contacted."
   },
   {
-    title: "Sales Executive",
-    org: "Brand Craft",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-14",
-    deadline: "2026-12-20",
-    link: "",
-    field: "Sales",
-    sector: ["media", "sales"],
-    summary: "Sales role for a target-driven person at a branding company in Dar es Salaam; fresh graduates are welcome.",
-    requirements: [
-      "0 to 2 years of experience",
-      "Fresh graduates are welcome to apply",
-      "Passion for sales and meeting targets"
-    ],
-    howToApply: "Email your CV to hello@brandcraft.tz before 20 December 2026."
-  },
-  {
     title: "Italian & French Sales Experts",
     org: "African Scenic Safaris",
     location: "Moshi",
@@ -3869,25 +4043,6 @@ window.KAZI_JOBS = [
       "Introduction letter from your Ward Executive Officer"
     ],
     howToApply: "Take your CV, academic certificates, NIDA ID, TIN number and a letter from your Ward Executive Officer in person to NBC Mnazi Mmoja Branch, Dar es Salaam, before 14 January 2027. Contact Mzakilu Majid (Team Leader) on 0760 617 881. NBC does not charge any fee for recruitment."
-  },
-  {
-    title: "School Secretary",
-    org: "Junior Scholar School",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-14",
-    deadline: "2026-12-20",
-    link: "",
-    field: "Secretarial & Office Administration",
-    sector: ["education", "admin"],
-    summary: "Secretary for a day and boarding pre-primary and primary school.",
-    requirements: [
-      "Form Four certificate or higher",
-      "Computer skills",
-      "Good spoken and written English and Swahili",
-      "Experience as a secretary is an advantage"
-    ],
-    howToApply: "Email your application to juniorscholar2015@gmail.com or send it by WhatsApp to 0667 360 247 before 20 December 2026."
   },
   {
     title: "Credit Analyst",
