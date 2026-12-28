@@ -48,6 +48,388 @@
 
 window.KAZI_JOBS = [
   {
+    title: "AI Creative & Visual Storyteller",
+    org: "Promptly Innovations Ltd",
+    location: "Kijitonyama, Dar es Salaam",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Creative & Digital Content",
+    sector: ["media", "ict"],
+    summary: "Create cinematic videos, digital campaigns and short documentaries for a creative agency using AI image and video tools.",
+    requirements: [
+      "Hands-on with AI creative tools such as Midjourney, Runway, Kling and ChatGPT",
+      "Good at prompt writing, video editing and visual storytelling",
+      "A portfolio of past work is a must"
+    ],
+    howToApply: "Email your application and portfolio to info@promptly.co.tz before 31 December 2026, writing \"AI Creative & Visual Storyteller\" in the subject line. Office: Gem Plaza, 1st Floor, Makumbusho, Kijitonyama. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Office & Client Relations Assistant",
+    org: "Promptly Innovations Ltd",
+    location: "Kijitonyama, Dar es Salaam",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Office Administration & Client Service",
+    sector: ["admin", "media"],
+    summary: "Run the agency's front office, look after clients and help manage its social media pages.",
+    requirements: [
+      "Open to women aged 26 or below",
+      "Diploma or degree in Business Administration, Marketing, Communications or similar",
+      "Fluent in English and Kiswahili and good with computers",
+      "Keen interest in digital content"
+    ],
+    howToApply: "Email your application to info@promptly.co.tz before 31 December 2026, writing \"Office & Client Relations Assistant\" in the subject line. Office: Gem Plaza, 1st Floor, Makumbusho, Kijitonyama. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Information Officer - Volunteer (4 posts)",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam / Malya (Mwanza)",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Journalism & Public Relations",
+    sector: "media",
+    gov: true,
+    summary: "A one-year renewable volunteer placement for young graduates in the Ministry's information and communication units, with a small transport and lunch allowance (not permanent employment).",
+    requirements: [
+      "Degree in Journalism, Mass Communication or Public Relations",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Assistant Information Officer II - Volunteer (3 posts)",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Journalism & Communication",
+    sector: "media",
+    gov: true,
+    summary: "A one-year renewable volunteer placement for diploma holders in government communication and information work, with a small transport and lunch allowance.",
+    requirements: [
+      "Diploma in Journalism or Mass Communication",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Culture Officer II - Volunteer (2 posts)",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Culture & Heritage",
+    sector: "other",
+    gov: true,
+    summary: "A one-year renewable volunteer placement at the African Liberation Heritage Centre, with a small transport and lunch allowance.",
+    requirements: [
+      "Degree in Cultural Heritage Management, Cultural Tourism, Diplomatic and Military History, or Theatre and Film",
+      "Film shooting and production skills are a plus",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Quantity Surveyor II - Volunteer",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Quantity Surveying",
+    sector: "engineering",
+    gov: true,
+    summary: "A one-year renewable volunteer placement in the Sports Development Division, with a small transport and lunch allowance.",
+    requirements: [
+      "Degree in Quantity Surveying",
+      "Registered as a graduate with the Architects and Quantity Surveyors Registration Board (AQRB)",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Economist II - Volunteer (4 posts)",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Economics, Planning and M&E",
+    sector: "admin",
+    gov: true,
+    summary: "A one-year renewable volunteer placement in policy, planning and monitoring and evaluation, with a small transport and lunch allowance.",
+    requirements: [
+      "Degree in Economics, Statistics, or Agricultural Economics and Agribusiness",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Accounts Officer II - Volunteer (3 posts)",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Accounting",
+    sector: "banking",
+    gov: true,
+    summary: "A one-year renewable volunteer placement in the finance unit and the Tanzania Culture and Arts Fund, with a small transport and lunch allowance.",
+    requirements: [
+      "Degree or Advanced Diploma in Accountancy, or NBAA Intermediate Certificate (Module D)",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Internal Audit Officer - Volunteer (2 posts)",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Internal Audit",
+    sector: "banking",
+    gov: true,
+    summary: "A one-year renewable volunteer placement in internal audit, with a small transport and lunch allowance.",
+    requirements: [
+      "Degree or Advanced Diploma in Accountancy, or NBAA Intermediate Certificate (Module D)",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "ICT Officer II (Programmer) - Volunteer",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Software Development",
+    sector: "ict",
+    gov: true,
+    summary: "A one-year renewable volunteer placement as a programmer in the Ministry's ICT unit, with a small transport and lunch allowance.",
+    requirements: [
+      "Degree in Software Engineering, Software Development or Computer Science",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Foreign Service Officer II - Volunteer",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "International Relations",
+    sector: "admin",
+    gov: true,
+    summary: "A one-year renewable volunteer placement at the African Liberation Heritage Centre, with a small transport and lunch allowance.",
+    requirements: [
+      "Degree in International Relations",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Games and Sports Development Officer II - Volunteer",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Malya, Kwimba (Mwanza)",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Physical Education & Sports",
+    sector: "education",
+    gov: true,
+    summary: "A one-year renewable volunteer placement at Malya College of Sports Development, with a small transport and lunch allowance.",
+    requirements: [
+      "Degree in Physical Education and Sports",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Trade Officer II - Volunteer (4 posts)",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam / Malya (Mwanza)",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Marketing, Business & Entrepreneurship",
+    sector: "sales",
+    gov: true,
+    summary: "A one-year renewable volunteer placement in marketing, business development and arts loans, with a small transport and lunch allowance.",
+    requirements: [
+      "Degree in Business Administration (Marketing, Entrepreneurship or Finance)",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Planning Officer II - Volunteer",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Planning",
+    sector: "admin",
+    gov: true,
+    summary: "A one-year renewable volunteer placement at the Tanzania Culture and Arts Fund, with a small transport and lunch allowance.",
+    requirements: [
+      "Degree in Planning",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Office Management Officer - Volunteer",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Office Management & Secretarial",
+    sector: "admin",
+    gov: true,
+    summary: "A one-year renewable volunteer placement running office work at the Tanzania Culture and Arts Fund, with a small transport and lunch allowance.",
+    requirements: [
+      "Degree in Secretarial Studies",
+      "Shorthand in Kiswahili and English at 80 words per minute",
+      "Computer skills: Word, Excel, PowerPoint, email and Publisher",
+      "Tanzanian citizen aged 18 to 35, not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Records Management Assistant II - Volunteer",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Records Management",
+    sector: "admin",
+    gov: true,
+    summary: "A one-year renewable volunteer placement handling records at the Tanzania Culture and Arts Fund, with a small transport and lunch allowance.",
+    requirements: [
+      "Diploma (NTA Level 6) in Records Management",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Driver II - Volunteer",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Driving",
+    sector: "logistics",
+    gov: true,
+    summary: "A one-year renewable volunteer placement as a driver for the Tanzania Culture and Arts Fund, with a small transport and lunch allowance.",
+    requirements: [
+      "Form IV certificate",
+      "Class C or E driving licence",
+      "Basic Driving Course from VETA or NIT",
+      "Tanzanian citizen aged 18 to 35, not employed by any public institution since leaving school",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Civil Engineer II - Volunteer",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Civil Engineering",
+    sector: "engineering",
+    gov: true,
+    summary: "A one-year renewable volunteer placement for a civil engineer in the Ministry's internal audit unit, with a small transport and lunch allowance.",
+    requirements: [
+      "BSc in Civil Engineering",
+      "Registered with the Engineers Registration Board (ERB)",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since graduating",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Electrical Technician II - Volunteer",
+    org: "Ministry of Information, Culture, Arts and Sports",
+    location: "Dodoma / Dar es Salaam",
+    type: "internship",
+    posted: "2026-12-28",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Electrical",
+    sector: "engineering",
+    gov: true,
+    summary: "A one-year renewable volunteer placement looking after electrical work for the Administration and HR division, with a small transport and lunch allowance.",
+    requirements: [
+      "Ordinary Diploma in electrical work, Trade Test Grade I (Electrical), or Form IV/VI plus 3/2 years of electrical training",
+      "Tanzanian citizen aged 18 to 35",
+      "Not employed by any public institution since finishing studies",
+      "Two guarantors who are public servants, plus three referees"
+    ],
+    howToApply: "Send an application letter and an up-to-date CV (postal address, email and phone) with three referees to the Permanent Secretary, Ministry of Information, Culture, Arts and Sports, by post or by email to barua@michezo.go.tz before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Regional Shop Manager",
     org: "Airtel Tanzania",
     location: "Tanzania",
