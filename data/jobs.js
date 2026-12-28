@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Regional Shop Manager",
+    org: "Airtel Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-28",
+    deadline: "2027-01-31",
+    link: "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/971",
+    field: "Retail & Sales Management",
+    sector: ["ict", "sales"],
+    summary: "Lead Airtel shops and partner shops in a region, growing sales, keeping service standards high and coaching the shop teams.",
+    requirements: [
+      "Degree in Business Administration, Administration or Materials Management",
+      "At least 5 years in retail",
+      "At least 2 years in telecoms",
+      "Proven management skills",
+      "Strong IT and communication skills"
+    ],
+    howToApply: "Apply online on the Airtel Tanzania careers portal (link above) with your CV and a one-page cover letter by 31 January 2027."
+  },
+  {
     title: "Sales Executive Officer (Bancassurance)",
     org: "Jubilee Life Insurance (Jubilee Group)",
     location: "Mwanza",
