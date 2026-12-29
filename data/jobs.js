@@ -2886,26 +2886,6 @@ window.KAZI_JOBS = [
     howToApply: "Apply online on the Barrick careers portal (job reference 243676) with an up-to-date CV and a one-page cover letter before 1 January 2027. Barrick does not charge any fee to apply."
   },
   {
-    title: "Software Engineer (Full Stack, AI & Security)",
-    org: "YaTech Company Limited",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-20",
-    deadline: "2026-12-22",
-    link: "",
-    field: "ICT / Software Development",
-    sector: "ict",
-    summary: "Build and run the company's own mobile and web products from start to finish, including AI features, secure payments and reliable systems that cope with heavy traffic.",
-    requirements: [
-      "At least 3 years building live web and mobile apps",
-      "Backend in Node.js/TypeScript or Python, frontend in React or Next.js, and Flutter or React Native",
-      "PostgreSQL or MySQL, Redis, Docker, CI/CD and AWS or GCP",
-      "Good grasp of app security (OWASP, OAuth2, JWT) and payment or mobile money APIs",
-      "Work you can show, such as GitHub or live products"
-    ],
-    howToApply: "Email your CV, a one-page cover letter and links to your GitHub, portfolio or live products to careers@yatech.tz by 22 December 2026, with the subject: Software Engineer | Your Name. The job is on-site in Dar es Salaam. Only shortlisted candidates will be contacted."
-  },
-  {
     title: "Head of Department - Centre for Banking, Credit & Microfinance",
     org: "Golden Eagle Institute of Business and Technology (GEIBT)",
     location: "Dar es Salaam",
@@ -3702,26 +3682,6 @@ window.KAZI_JOBS = [
     howToApply: "Apply online on the Barrick careers portal (job reference 243594) with an updated CV before 29 December 2026. Barrick does not charge any fee to apply."
   },
   {
-    title: "Operational Risk Manager",
-    org: "NBC Bank (National Bank of Commerce)",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-17",
-    deadline: "2026-12-22",
-    link: "",
-    field: "Banking & Risk Management",
-    sector: "banking",
-    summary: "Oversee operational risk across the bank's business units, check risk reports and controls, train risk champions and report to management committees.",
-    requirements: [
-      "Bachelor's degree or advanced diploma in finance, accounting, economics, IT, business or a related field",
-      "At least 3 years in risk and control work, with 2 years or more in operational risk",
-      "Good knowledge of current risk trends in banking",
-      "Able to prepare clear risk reports and dashboards for management",
-      "Good communication and training skills"
-    ],
-    howToApply: "Apply on NBC Bank's official careers page using job reference R-15993061 before 22 December 2026."
-  },
-  {
     title: "Manager Capital Expenditure (CAPEX)",
     org: "CRDB Bank PLC",
     location: "Tanzania",
@@ -3992,86 +3952,6 @@ window.KAZI_JOBS = [
     howToApply: "Put your CV, a short application letter and copies of your certificates into one PDF and apply online on the recruitment portal (role listed as \"Bonded Warehouse Supervisor - Kisarawe\") before 23 December 2026. Tabono does not charge any fee."
   },
   {
-    title: "Credit Officer",
-    org: "Bank of Baroda (Tanzania) Limited",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-22",
-    link: "",
-    field: "Banking & Finance",
-    sector: "banking",
-    summary: "Run the bank's lending work, from loan papers, approvals and payouts to checking borrowers can repay and keeping credit records up to date.",
-    requirements: [
-      "Bachelor's degree in banking, finance, accounting, economics, business or similar",
-      "At least 5 years in lending, credit analysis or credit operations, ideally at a bank",
-      "Good understanding of credit risk, loan documents and banking rules",
-      "Banking, credit risk or CPA (T) qualification is an advantage",
-      "Open to Tanzanian citizens"
-    ],
-    howToApply: "Email an application letter, CV, certified copies of certificates and three work referees to hrm.tanzania@bankofbaroda.co.tz, addressed to the Head of Human Resources, with the subject \"Credit Officer job at Bank of Baroda (Tanzania) Limited, December 2026\", before 22 December 2026, 4:00 PM. The bank does not charge any recruitment fee."
-  },
-  {
-    title: "Legal Officer / Company Secretary",
-    org: "Bank of Baroda (Tanzania) Limited",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-22",
-    link: "",
-    field: "Legal & Corporate Governance",
-    sector: ["banking", "legal"],
-    summary: "Give the bank's board and management legal and governance advice, organise board meetings and keep the bank in line with the law and regulators.",
-    requirements: [
-      "Bachelor of Laws (LLB)",
-      "Advocate of the High Court of Tanzania with a valid practising certificate",
-      "3 to 5 years of legal work, ideally in banking or corporate governance",
-      "Good knowledge of banking law and governance rules",
-      "A Master's degree or extra professional training is an advantage"
-    ],
-    howToApply: "Email an application letter, CV, certified copies of certificates and three work referees to hrm.tanzania@bankofbaroda.co.tz, addressed to the Head of Human Resources, with the subject \"Legal Officer/Company Secretary job at Bank of Baroda (Tanzania) Limited, December 2026\", before 22 December 2026, 4:00 PM. The bank does not charge any recruitment fee."
-  },
-  {
-    title: "Finance Officer",
-    org: "Bank of Baroda (Tanzania) Limited",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-22",
-    link: "",
-    field: "Accounting & Finance",
-    sector: "banking",
-    summary: "Handle the bank's daily accounts, prepare financial statements and reports, and make sure tax and regulatory returns are filed on time.",
-    requirements: [
-      "Bachelor's degree in accounting, finance, commerce or similar",
-      "CPA (T) qualification is a must",
-      "At least 3 years in accounting or finance, ideally at a bank",
-      "Comfortable with accounting software and Microsoft Office",
-      "Open to Tanzanian citizens"
-    ],
-    howToApply: "Email an application letter, CV, certified copies of certificates and three work referees to hrm.tanzania@bankofbaroda.co.tz, addressed to the Head of Human Resources, with the subject \"Finance Officer job at Bank of Baroda (Tanzania) Limited, December 2026\", before 22 December 2026, 4:00 PM. The bank does not charge any recruitment fee."
-  },
-  {
-    title: "Head of Risk Management",
-    org: "Bank of Baroda (Tanzania) Limited",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-22",
-    link: "",
-    field: "Risk Management",
-    sector: "banking",
-    summary: "Lead the bank's risk team: spot and reduce major risks, watch liquidity, run stress tests and report on risk to management and the board.",
-    requirements: [
-      "Bachelor's degree in risk management, finance, banking, accounting, economics or similar",
-      "3 to 5 years in risk management, ideally at a bank",
-      "Good knowledge of banking rules and risk frameworks",
-      "Understands liquidity, operational and enterprise-wide risk",
-      "A Master's degree or professional certificate is an advantage"
-    ],
-    howToApply: "Email an application letter, CV, certified copies of certificates and three work referees to hrm.tanzania@bankofbaroda.co.tz, addressed to the Head of Human Resources, with the subject \"Head of Risk Management job at Bank of Baroda (Tanzania) Limited, December 2026\", before 22 December 2026, 4:00 PM. The bank does not charge any recruitment fee."
-  },
-  {
     title: "Finance Personnel",
     org: "Defreeh Logistics Company Ltd",
     location: "Dar es Salaam, Mwanza",
@@ -4090,26 +3970,6 @@ window.KAZI_JOBS = [
       "Honest, accurate and able to meet deadlines under pressure"
     ],
     howToApply: "Email your CV to hr@defreehlogistics.co.tz before 25 December 2026. Only shortlisted candidates will be contacted."
-  },
-  {
-    title: "Group General Manager",
-    org: "Divine Logistics, Behold Capital & SeedCapital",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-15",
-    deadline: "2026-12-22",
-    link: "",
-    field: "General Management",
-    sector: ["logistics", "banking"],
-    summary: "Lead the day-to-day running and growth of a group made up of a transport company, an investment firm and a microfinance lender.",
-    requirements: [
-      "Bachelor's degree in business, finance, logistics, economics or a related field",
-      "About 8 years of business management experience, 3 of them leading a team with budget and profit duties",
-      "Record of growing a small business or startup and setting up internal controls",
-      "Logistics or financial services background is an advantage",
-      "Fluent in English and Kiswahili, good with spreadsheets"
-    ],
-    howToApply: "Email your application to info@divinedirectionlogistics.co.tz before 22 December 2026."
   },
   {
     title: "Hospital Receptionist / Patient Services Administrator",
@@ -4347,26 +4207,6 @@ window.KAZI_JOBS = [
     howToApply: "Apply online through the People Project Co. Ltd recruitment portal before 30 December 2026."
   },
   {
-    title: "Distribution Manager",
-    org: "SBC Tanzania Limited",
-    location: "Mwanza",
-    type: "job",
-    posted: "2026-12-15",
-    deadline: "2026-12-22",
-    link: "",
-    field: "Logistics & Distribution",
-    sector: "logistics",
-    summary: "Lead transport and distribution for the beverage maker in the Mwanza region, keeping trucks available, costs low and turnaround fast.",
-    requirements: [
-      "Bachelor's degree in logistics, supply chain, transport, procurement or business",
-      "5 to 7 years of experience in transport, logistics or distribution",
-      "Background in FMCG, beverages or manufacturing is preferred",
-      "Good at negotiating with transporters and controlling costs",
-      "Strong Excel and ERP skills, plus team leadership"
-    ],
-    howToApply: "Combine your application documents into one PDF and email it to sbc-recruitment@sbc.co.tz with the subject \"Distribution Manager\" before 22 December 2026."
-  },
-  {
     title: "Field Officer Intern",
     org: "Ifakara Health Institute (IHI)",
     location: "Dar es Salaam",
@@ -4531,26 +4371,6 @@ window.KAZI_JOBS = [
       "Valid Tanzanian driving licence and basic first aid"
     ],
     howToApply: "Email a CV of 1 to 2 pages and a one-page cover letter to recruitment@geofields.co.tz with the subject \"Maintenance Fitter job at Geofields Tanzania Limited - December 2026\" before 26 December 2026, 18:00. Geofields does not take money for jobs."
-  },
-  {
-    title: "Loan Officer",
-    org: "ELM Microfinance",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-15",
-    deadline: "2026-12-22",
-    link: "https://docs.google.com/forms/d/e/1FAIpQLSdJeA685KiRa-uwPeSeY9vERloWby9zEEcve8tswpGlJGyV9g/viewform?usp=dialog",
-    field: "Microfinance & Credit",
-    sector: "banking",
-    summary: "Find new borrowers, assess their loan requests, follow repayments and recover overdue loans while meeting lending targets.",
-    requirements: [
-      "Diploma or degree in Finance, Accounting, Business, Economics or a related field",
-      "Experience in microfinance, banking or loan recovery is an advantage",
-      "Good communication, negotiation and customer service skills",
-      "Computer literate and able to write reports",
-      "Honest and able to meet targets on your own"
-    ],
-    howToApply: "Fill the online application form (link above) before 22 December 2026 and attach your CV, a short cover letter and academic certificates. Only shortlisted candidates will be contacted."
   },
   {
     title: "Sales and Marketing Manager",
@@ -4875,78 +4695,5 @@ window.KAZI_JOBS = [
       "Technical documentation and Agile ways of working"
     ],
     howToApply: "Email your resume to recruitment@neso.co.tz with the subject \"<your name> Software developer role application\" before 10 January 2027."
-  },
-  {
-    title: "Internal Auditor Officer II",
-    org: "UDA Rapid Transit Plc (UDART)",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-22",
-    link: "",
-    field: "Auditing",
-    sector: ["logistics", "banking"],
-    summary: "Check imprest retirements, bank reconciliations and accounting documents, and help prepare internal audit plans.",
-    requirements: [
-      "Bachelor's degree or Advanced Diploma in Auditing, Accountancy, Finance, Commerce or Business Administration, or NBAA Module D",
-      "Fluent in Kiswahili and English"
-    ],
-    howToApply: "Deliver a signed application letter, CV, certified copies of certificates and birth certificate to UDART Depot Offices, Ubungo, Dar es Salaam. Address it to The Director General, UDA Rapid Transit Plc, P.O. Box 872, Dar es Salaam, before 22 December 2026."
-  },
-  {
-    title: "Senior Accountant II",
-    org: "UDA Rapid Transit Plc (UDART)",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-22",
-    link: "",
-    field: "Accounting",
-    sector: ["logistics", "banking"],
-    summary: "Keep ledgers and registers, prepare bank reconciliations, final accounts and the company's financial statements.",
-    requirements: [
-      "Bachelor's degree or Advanced Diploma in Accountancy, Finance, Commerce or Business Administration",
-      "CPA (T), ACCA, ACA, CIMA or an equivalent qualification recognised by NBAA",
-      "At least 7 years' experience in a similar role",
-      "Fluent in Kiswahili and English"
-    ],
-    howToApply: "Deliver a signed application letter, CV, certified copies of certificates and birth certificate to UDART Depot Offices, Ubungo, Dar es Salaam. Address it to The Director General, UDA Rapid Transit Plc, P.O. Box 872, Dar es Salaam, before 22 December 2026."
-  },
-  {
-    title: "Senior Planning Officer II",
-    org: "UDA Rapid Transit Plc (UDART)",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-22",
-    link: "",
-    field: "Planning & Economics",
-    sector: ["logistics", "admin"],
-    summary: "Prepare development and recurrent budgets, track plans and projects, and write performance reports for management and the board.",
-    requirements: [
-      "Bachelor's degree in Planning, Economics, Project Planning, Statistics, Agricultural Economics or a related field",
-      "At least 7 years' experience in a related field",
-      "Fluent in Kiswahili and English"
-    ],
-    howToApply: "Deliver a signed application letter, CV, certified copies of certificates and birth certificate to UDART Depot Offices, Ubungo, Dar es Salaam. Address it to The Director General, UDA Rapid Transit Plc, P.O. Box 872, Dar es Salaam, before 22 December 2026."
-  },
-  {
-    title: "Finance and Investment Manager",
-    org: "UDA Rapid Transit Plc (UDART)",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-22",
-    link: "",
-    field: "Finance",
-    sector: ["logistics", "banking"],
-    summary: "Lead the company's finances: accounts, budgets, cash flow, investments, financial reports and external audits.",
-    requirements: [
-      "Master's degree in Accountancy, Finance, Commerce or Business Administration",
-      "CPA (T), ACCA, ACA, CIMA or equivalent, registered with NBAA as Associate or Fellow",
-      "At least 8 years' experience, including at a senior level",
-      "Fluent in Kiswahili and English"
-    ],
-    howToApply: "Deliver a signed application letter, CV, certified copies of certificates and birth certificate to UDART Depot Offices, Ubungo, Dar es Salaam. Address it to The Director General, UDA Rapid Transit Plc, P.O. Box 872, Dar es Salaam, before 22 December 2026."
   }
 ];
