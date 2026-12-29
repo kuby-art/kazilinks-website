@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Credit Analyst",
+    org: "United Bank for Africa (UBA) Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-10",
+    link: "",
+    field: "Banking & Finance",
+    sector: "banking",
+    summary: "Check loan requests at the bank's head office for policy and regulatory compliance before money is released, and prepare monthly credit review reports.",
+    requirements: [
+      "Bachelor's degree at minimum",
+      "A relevant professional qualification is compulsory",
+      "2 to 5 years of experience in banking",
+      "Good at credit analysis, financial statements and risk assessment",
+      "Strong report writing and able to work under pressure"
+    ],
+    howToApply: "Email a detailed CV, cover letter and copies of all academic certificates to recruitment.tanzania@ubagroup.com by 10 January 2027. Use the subject: Application for Credit Analyst. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Technical Assistant to MD/CEO",
     org: "United Bank for Africa (UBA) Tanzania",
     location: "Dar es Salaam",
