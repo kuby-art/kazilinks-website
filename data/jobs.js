@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Upper Primary Mathematics & Science Teacher",
+    org: "Archer Pre & Primary School",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Teaching",
+    sector: "education",
+    summary: "Teach Mathematics and Science to upper primary classes, prepare pupils for mock and national exams and track their progress.",
+    requirements: [
+      "Diploma or degree in Education, majoring in Mathematics and/or Science",
+      "At least 3 years of teaching, ideally in upper primary",
+      "Solid subject knowledge and good classroom control",
+      "Clear spoken and written English",
+      "Reliable team player who values high standards"
+    ],
+    howToApply: "Send your CV, cover letter and relevant certificates by WhatsApp to +255 753 663 708 before 5 January 2027. The school is at Buyuni Taliani, Kigezi Road, Dar es Salaam. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Senior Finance Associate",
     org: "Sun King Tanzania",
     location: "Arusha",
