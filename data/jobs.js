@@ -48,6 +48,145 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Technical Assistant to MD/CEO",
+    org: "United Bank for Africa (UBA) Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-10",
+    link: "",
+    field: "Executive Support & Administration",
+    sector: ["banking", "admin"],
+    summary: "Run the bank chief executive's office: diary, visitors, letters, meeting minutes, English-Swahili translation and support for bank events and press work.",
+    requirements: [
+      "Bachelor's degree at minimum; a Master's or professional qualification is a plus",
+      "At least 2 years of relevant work experience",
+      "Fluent in both English and Swahili, spoken and written",
+      "Advanced Microsoft Office skills and well organised with documents",
+      "Able to keep confidential information private"
+    ],
+    howToApply: "Email a detailed CV, cover letter and copies of all academic certificates to recruitment.tanzania@ubagroup.com by 10 January 2027. Use the subject: Application for Technical Assistant to MD/CEO. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Team Lead, Internal Audit",
+    org: "United Bank for Africa (UBA) Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-10",
+    link: "",
+    field: "Internal Audit",
+    sector: "banking",
+    summary: "Plan and lead the bank's internal audits in Tanzania, check controls and KYC compliance, and investigate fraud and other irregularities.",
+    requirements: [
+      "Degree in Accounting, Banking & Finance or a related field",
+      "Master's degree or a professional qualification such as ACCA, ACA or NBAA (CPA)",
+      "At least 2 years of relevant audit experience",
+      "Good knowledge of internal controls, risk and banking operations",
+      "Strong data analysis and report writing"
+    ],
+    howToApply: "Email a detailed CV, cover letter and copies of all academic certificates to recruitment.tanzania@ubagroup.com by 10 January 2027. Use the subject: Application for Team Lead, Internal Audit. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "IT Support Officer",
+    org: "United Bank for Africa (UBA) Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-10",
+    link: "",
+    field: "ICT",
+    sector: ["banking", "ict"],
+    summary: "Fix computers, printers, software and network problems for bank staff and help users with office and banking systems such as Finacle.",
+    requirements: [
+      "Degree (B.Sc or B.Eng) in Computer Science or Business Information Systems",
+      "Microsoft and CCNA certifications",
+      "At least 2 years of experience, with 1 year in a similar job",
+      "Good with networks, Windows and MS Exchange",
+      "Finacle experience is an advantage"
+    ],
+    howToApply: "Email a detailed CV, cover letter and copies of all academic certificates to recruitment.tanzania@ubagroup.com by 10 January 2027. Use the subject: Application for IT Support Officer. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Head Corporate Services",
+    org: "United Bank for Africa (UBA) Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-10",
+    link: "",
+    field: "Corporate Services & Procurement",
+    sector: ["banking", "logistics"],
+    summary: "Lead the bank's procurement, facilities, vehicles, travel and health and safety work across Tanzania, reporting to the chief executive.",
+    requirements: [
+      "Degree in any field",
+      "A relevant professional certificate",
+      "5 to 7 years of relevant work experience",
+      "Strong in procurement, facilities management and health and safety",
+      "Proven leader and good negotiator"
+    ],
+    howToApply: "Email a detailed CV, cover letter and copies of all academic certificates to recruitment.tanzania@ubagroup.com by 10 January 2027. Use the subject: Application for Head Corporate Services. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Assistant HR Officer",
+    org: "Frostan Ltd",
+    location: "Iringa",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-11",
+    link: "",
+    field: "Human Resources",
+    sector: "admin",
+    summary: "Help run day-to-day HR work in Iringa: staff records, employee relations and making sure the company follows Tanzania's labour laws.",
+    requirements: [
+      "Bachelor's degree in Human Resource Management or similar",
+      "2 to 3 years of HR experience",
+      "Good knowledge of Tanzania labour laws",
+      "Good communication and people skills",
+      "Knowing Odoo is a plus"
+    ],
+    howToApply: "Email your CV, showing your first and last name, to recruitment@frostan.co.tz by 11 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Mining Engineer Internship (3 posts)",
+    org: "FEMA Mining and Drilling Limited",
+    location: "Katoro, Geita",
+    type: "internship",
+    posted: "2026-12-29",
+    deadline: "2027-01-21",
+    link: "",
+    field: "Mining Engineering",
+    sector: "mining",
+    summary: "A 6-month full-time internship giving hands-on practice in open-pit mining, drilling, blasting and site safety, with a certificate at the end.",
+    requirements: [
+      "Degree in Mining Engineering, Mineral Processing or similar (recent graduates or final-year students)",
+      "Good grounding in mining methods, drilling, blasting and safety",
+      "Comfortable with Excel, Word and PowerPoint",
+      "Ready to work shifts at a remote mine site in Katoro",
+      "Good English and Kiswahili and a valid national ID or passport"
+    ],
+    howToApply: "Email your CV, a one-page cover letter, copies of certificates and transcripts and a copy of your national ID or passport to hr@femamining.co.tz before 21 January 2027. Use the subject: Application for Mining Engineer Internship - Katoro (3 Positions). Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Sustainability Manager",
+    org: "Diamond Trust Bank (DTB)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Sustainability & ESG",
+    sector: ["banking", "other"],
+    summary: "Lead the bank's sustainability plan: bring ESG rules into lending and daily work, track carbon emissions and green loans, and report to the Board and regulators.",
+    requirements: [
+      "Degree from a recognised university",
+      "Environmental or GRI (Global Reporting Initiative) certification is required",
+      "Experience working in a sustainability team",
+      "Strong report writing, teamwork and problem-solving skills"
+    ],
+    howToApply: "Email a 1-2 page CV and a one-page cover letter to recruitment2026@diamondtrust.co.tz before 6 January 2027. Use the subject: Sustainability Manager at Diamond Trust Bank (DTB) December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "International Consultant - Displacement Management",
     org: "IOM Tanzania",
     location: "Kigoma",
