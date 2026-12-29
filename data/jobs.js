@@ -48,6 +48,181 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Senior Finance Associate",
+    org: "Sun King Tanzania",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-09",
+    link: "https://sunking.pinpointhq.com/en/postings/f9437a0f-7833-4f88-a8ae-5159dac301d7",
+    field: "Accounting & Finance",
+    sector: ["banking", "mining"],
+    summary: "Keep the books of a solar energy company accurate, lead month-end and year-end reporting and handle all TRA tax filings and audits.",
+    requirements: [
+      "Bachelor's degree in Accounting, Finance or similar",
+      "CPA (T), ACCA or an equal professional qualification",
+      "5 to 7 years in finance and accounting in Tanzania",
+      "Knows IFRS and TFRS; has used an ERP such as SAP or Oracle",
+      "Strong Excel and financial analysis skills"
+    ],
+    howToApply: "Apply online on the Sun King careers portal (link above), quoting Job ID 156754, by 9 January 2027. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Data Officer",
+    org: "Kilimanjaro Christian Medical Centre (KCMC)",
+    location: "Moshi, Kilimanjaro",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-10",
+    link: "",
+    field: "Monitoring & Evaluation / Data",
+    sector: ["health", "ict"],
+    summary: "Run data collection, databases and reports for a one-year renewable eye health project in the Ophthalmology Department.",
+    requirements: [
+      "Diploma or degree in Statistics, Information Management, Public Health or similar",
+      "2 to 3 years in data management or M&E",
+      "Good with Excel, Access and SPSS, STATA or similar",
+      "Clear report writer in English and Kiswahili",
+      "Donor project or health data experience is a plus"
+    ],
+    howToApply: "Address your application to The Executive Director, KCMC, with a short CV, brief cover letter, certified certificates and referees' names and phone numbers. Email it to kcmcadmin@kcmc.ac.tz or hand it in at the KCMC Administration Office, Moshi, before 10 January 2027 at 3:30 PM. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Sales Channel Performance & Insights Analyst",
+    org: "Halotel Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-01",
+    link: "",
+    field: "Sales Analysis & Research",
+    sector: ["ict", "sales"],
+    summary: "Study how Halotel's agents, dealers and other sales channels perform, track telecom policy changes and turn the data into reports for management.",
+    requirements: [
+      "Bachelor's degree in Business, Sales, Marketing, Economics or similar",
+      "Experience in market research, sales channel or policy analysis",
+      "Comfortable with large data sets and tools such as Excel or SPSS",
+      "Strong reports and presentations in Word and PowerPoint",
+      "Ready to travel to regions and branches"
+    ],
+    howToApply: "Email your CV to hr@halotel.co.tz and krisgamba@gmail.com before 1 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Civil Engineer",
+    org: "Northern Engineering Works Limited (NEWL)",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Civil Engineering",
+    sector: "engineering",
+    summary: "Design projects, inspect sites, prepare estimates and manage budgets and schedules in the company's Projects department.",
+    requirements: [
+      "Tanzanian citizen",
+      "Diploma or degree in Civil Engineering",
+      "Registered as a Professional Engineer with ERB",
+      "Around 10 years of experience strongly preferred",
+      "Uses AutoCAD Civil 3D, MicroStation or similar design software"
+    ],
+    howToApply: "Email an application letter addressed to the Managing Director, with your CV and copies of certificates, to hr@newl.co.tz before 5 January 2027. Postal address: Managing Director, P.O. Box 7026, Arusha. If you hear nothing within 5 days after the deadline, take it that you were not selected. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "IT Officer",
+    org: "BMG Group",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-03",
+    link: "",
+    field: "ICT",
+    sector: "ict",
+    summary: "Look after the company's computers, networks, servers and Microsoft 365, give user support and keep systems secure and backed up.",
+    requirements: [
+      "Tanzanian citizen",
+      "Degree in IT, Computer Science, Information Systems or Computer Engineering",
+      "At least 2 years in IT operations and support",
+      "Hands-on with Windows, Microsoft 365 and network administration",
+      "CCNA, CompTIA, Microsoft or ITIL certificates are a plus"
+    ],
+    howToApply: "Email your CV to recruitment@bmggroup.co.tz by 3 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "CFS Data Clerk",
+    org: "Maersk Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-04",
+    link: "https://maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/Tanzania-Dar-Es-Salaam-80491/CFS-Data-Clerk_R206987-1",
+    field: "Operations & Data Entry",
+    sector: ["logistics", "admin"],
+    summary: "Support daily container freight station and warehouse work by entering data, keeping records and preparing operations reports.",
+    requirements: [
+      "Accurate with data entry and record keeping",
+      "Good at organising documents and reports",
+      "Experience in admin or warehouse operations support is useful"
+    ],
+    howToApply: "Apply online on the Maersk careers portal (link above) with a tailored CV and a one-page cover letter before 4 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Coordinator of Development Partners Group (DPG) Secretariat",
+    org: "UNDP Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-05",
+    link: "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38830",
+    field: "Development Cooperation",
+    sector: "ngo",
+    summary: "Run the secretariat that links development partners with the Government of Tanzania, advising on aid effectiveness and organising high-level meetings.",
+    requirements: [
+      "Master's degree in Social Sciences, Economics or International Development (or a Bachelor's plus 2 more years of experience)",
+      "5 years of experience with a Master's, or 7 with a Bachelor's",
+      "Has worked with donors and government, ideally Ministries of Finance",
+      "Fluent in English and Swahili",
+      "Open to internal and external applicants"
+    ],
+    howToApply: "Apply online on the UNDP careers portal (link above) with your CV or P11, a one-page cover letter and copies of certificates before 5 January 2027. UNDP never charges a fee at any stage."
+  },
+  {
+    title: "Head Billing & Provisioning",
+    org: "Airtel Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-31",
+    link: "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/972",
+    field: "Telecom Operations",
+    sector: ["ict", "admin"],
+    summary: "Lead prepaid and post-paid line activation, enterprise billing and complaint handling, improving processes and controls across the business.",
+    requirements: [
+      "Degree or postgraduate degree in an operations field (MBA preferred)",
+      "7 years of relevant experience",
+      "At least 4 years in telecom or BPO (a must)"
+    ],
+    howToApply: "Apply online on the Airtel Tanzania careers portal (link above) with a CV and short cover letter before 31 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Head Distribution",
+    org: "Airtel Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-31",
+    link: "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/967",
+    field: "Sales & Distribution",
+    sector: ["ict", "sales"],
+    summary: "Plan and lead Airtel's nationwide distribution network, managing distributors and dealers, tracking sales KPIs and keeping the network compliant.",
+    requirements: [
+      "Bachelor's degree in Business Administration or Commerce",
+      "10+ years in distribution, sales or channel management in FMCG, telecom or retail",
+      "Proven team leader with strong business sense",
+      "Strong analytical and relationship-building skills"
+    ],
+    howToApply: "Apply online on the Airtel Tanzania careers portal (link above) with a CV and short cover letter before 31 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "AI Creative & Visual Storyteller",
     org: "Promptly Innovations Ltd",
     location: "Kijitonyama, Dar es Salaam",
@@ -2708,22 +2883,6 @@ window.KAZI_JOBS = [
     howToApply: "Apply online on the World Vision careers site: worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Zonal%20Technical%20and%20Programming%20Manager, before 25 December 2026. depends on donor approval. Applying is free: never pay anyone for a job."
   },
   {
-    title: "Chief Executive Officer (CEO)",
-    org: "Benjamin William Mkapa Foundation (BMF)",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-18",
-    deadline: "2026-12-21",
-    link: "",
-    field: "Executive Leadership / Health Systems",
-    sector: ["health", "ngo"],
-    summary: "Lead the whole foundation on a five-year renewable contract, reporting to the Board of Trustees, managing a budget of about USD 15 million and growing its health-workforce work across Africa.",
-    requirements: [
-      "Ready for frequent travel within Tanzania, the region and abroad"
-    ],
-    howToApply: "Email your application to impact@impactacademy.co.tz before 21 December 2026."
-  },
-  {
     title: "Senior Finance Grants Officer - Faith and Community Initiative (3 posts)",
     org: "World Vision Tanzania (WVT)",
     location: "Arusha, Dar es Salaam, Mbeya, Mwanza, Tabora, Zanzibar",
@@ -3146,26 +3305,6 @@ window.KAZI_JOBS = [
     howToApply: "Email a short motivation letter and an English CV with a photo to Mr. Pierre Bertels, Head of Administration, at pierre.bertels@diplobel.fed.be before 29 December 2026. Shortlisted candidates will be invited for an interview and a test."
   },
   {
-    title: "Driver",
-    org: "Mwiba Holdings Limited",
-    location: "Serengeti",
-    type: "job",
-    posted: "2026-12-17",
-    deadline: "2026-12-21",
-    link: "",
-    field: "Driving & Transport",
-    sector: ["logistics", "hospitality"],
-    summary: "Drive guests, staff and supplies for a hospitality company, based in Serengeti and moving to other company sites when needed.",
-    requirements: [
-      "A valid driving licence",
-      "At least 3 years of driving experience",
-      "Training or knowledge in driving or vehicle mechanics",
-      "Can do basic vehicle maintenance and use GPS and map apps",
-      "Reliable, on time and good with customers"
-    ],
-    howToApply: "Email your CV to recruitment@kdtl.co.tz with the subject \"Application - Driver\" before 21 December 2026. If you hear nothing within 30 days after the deadline, take it that you were not selected."
-  },
-  {
     title: "Accounts Payable Technician (VAT and Admin)",
     org: "U.S. Embassy in Tanzania",
     location: "Dar es Salaam",
@@ -3478,87 +3617,6 @@ window.KAZI_JOBS = [
     howToApply: "Email a signed application letter, CV with two referees, copies of certificates, proof of registration, practising licence and a copy of your National ID or passport to info@ttcih.ac.tz with the subject \"Optometry Tutor\" before 25 December 2026 at 5:00 PM. No fee is charged."
   },
   {
-    title: "Dumper Operator",
-    org: "Watumishi Housing Investments (WHI)",
-    location: "Dodoma",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-21",
-    link: "",
-    field: "Plant & Equipment Operation",
-    sector: ["engineering", "logistics"],
-    gov: true,
-    summary: "Drive a dumper truck on a 12-month building project, moving soil, sand and other materials safely around the site.",
-    requirements: [
-      "Form IV certificate",
-      "Valid driving licence of the right class for the dumper truck",
-      "Training or certificate in heavy vehicle or construction machine operation",
-      "At least 3 years operating dumper trucks or similar heavy vehicles",
-      "Tanzanian citizen aged 45 or below"
-    ],
-    howToApply: "Send a CV (1-2 pages), short cover letter, certified certificates and three referees to the Chief Executive Officer, Watumishi Housing Investments, 6th Floor Golden Jubilee Tower, P.O. Box 5119, Dar es Salaam, or by email to info@whi.go.tz with the subject \"Dumper Operator job at Watumishi Housing Investments (WHI) - December 2026\" before 21 December 2026 at 4:00 PM."
-  },
-  {
-    title: "Safety Officer",
-    org: "Watumishi Housing Investments (WHI)",
-    location: "Dodoma",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-21",
-    link: "",
-    field: "Health & Safety",
-    sector: "engineering",
-    gov: true,
-    summary: "Keep a 12-month building project safe: inspect the site daily, assess risks, train workers and report on accidents.",
-    requirements: [
-      "Diploma in Occupational Health and Safety, Environmental Health, Civil or Mechanical Engineering or Construction Management",
-      "OSHA Tanzania health and safety training certificate",
-      "Valid First Aid and Fire Safety certificates",
-      "At least 3 years in health and safety, ideally on multi-storey building projects",
-      "Tanzanian citizen aged 45 or below"
-    ],
-    howToApply: "Send a CV, certified certificates and three referees to the Chief Executive Officer, Watumishi Housing Investments, 6th Floor Golden Jubilee Tower, P.O. Box 5119, Dar es Salaam, or by email to info@whi.go.tz with the subject \"Safety Officer job at Watumishi Housing Investments (WHI) - December 2026\" before 21 December 2026 at 4:00 PM."
-  },
-  {
-    title: "Storekeeper",
-    org: "Watumishi Housing Investments (WHI)",
-    location: "Dodoma",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-21",
-    link: "",
-    field: "Stores & Supply Chain",
-    sector: ["engineering", "logistics"],
-    gov: true,
-    summary: "Receive, store and issue materials for a 12-month building project and keep stock records accurate.",
-    requirements: [
-      "Ordinary Diploma in Storekeeping, Procurement, Supply Chain or similar",
-      "At least 2 years of relevant work",
-      "Tanzanian citizen aged 45 or below"
-    ],
-    howToApply: "Send a short CV, brief cover letter, certified certificates and three referees to the Chief Executive Officer, Watumishi Housing Investments, 6th Floor Golden Jubilee Tower, P.O. Box 5119, Dar es Salaam, or by email to info@whi.go.tz with the subject \"Storekeeper job at Watumishi Housing Investments (WHI) - December 2026\" before 21 December 2026 at 4:00 PM."
-  },
-  {
-    title: "Technician (Civil)",
-    org: "Watumishi Housing Investments (WHI)",
-    location: "Dodoma",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-21",
-    link: "",
-    field: "Civil Engineering",
-    sector: "engineering",
-    gov: true,
-    summary: "Help coordinate daily work on a 12-month building project, handle site paperwork and write weekly progress reports.",
-    requirements: [
-      "Form IV certificate (CSEE)",
-      "Ordinary Diploma or FTC in Civil or Structural Engineering",
-      "At least 2 years of relevant work",
-      "Tanzanian citizen aged 45 or below"
-    ],
-    howToApply: "Send a brief cover letter, CV, certified certificates and three referees to the Chief Executive Officer, Watumishi Housing Investments, 6th Floor Golden Jubilee Tower, P.O. Box 5119, Dar es Salaam, or by email to info@whi.go.tz with the subject \"Technician (Civil) job at Watumishi Housing Investments (WHI) - December 2026\" before 21 December 2026 at 4:00 PM."
-  },
-  {
     title: "Group Credit Controller",
     org: "Karimjee Group",
     location: "Dar es Salaam",
@@ -3615,66 +3673,6 @@ window.KAZI_JOBS = [
       "Professional membership such as KISM or CIPS is an advantage"
     ],
     howToApply: "Email your CV, copies of certificates, contact details and references to career@lancet.co.tz before 27 December 2026. Only shortlisted candidates will be contacted."
-  },
-  {
-    title: "Quality Assurance Documentation Assistant",
-    org: "Tanzania Pharmaceutical Industries Ltd (TPIL)",
-    location: "Arusha",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-21",
-    link: "",
-    field: "Pharmacy / Quality Assurance",
-    sector: ["health", "admin"],
-    summary: "Keep the factory's quality documents and records in order, up to date and ready for TMDA and WHO inspections.",
-    requirements: [
-      "Diploma in Pharmacy",
-      "Registered with the Pharmacy Council",
-      "Understands WHO GMP and TMDA rules",
-      "Careful with detail, version control and record keeping",
-      "Trustworthy with confidential records; women are encouraged to apply"
-    ],
-    howToApply: "Email a CV (1-2 pages) and a one-page application letter to hr@auditaxinternational.co.tz with the subject \"Quality Assurance Documentation Assistant at Tanzania Pharmaceutical Industries Ltd, December 2026\" before 21 December 2026. No fee is charged."
-  },
-  {
-    title: "Production Operators (6 posts)",
-    org: "Tanzania Pharmaceutical Industries Ltd (TPIL)",
-    location: "Arusha",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-21",
-    link: "",
-    field: "Pharmaceutical Manufacturing",
-    sector: ["health", "engineering"],
-    summary: "Set up and run medicine-making machines on shift, carry out quality checks and keep accurate batch records.",
-    requirements: [
-      "Form IV with science passes (Form VI science is a plus)",
-      "Ordinary Diploma (NTA 6) in pharmaceutical sciences, process technology, mechanical, electrical or mechatronics engineering",
-      "Experience with machines such as granulators, tablet presses, coaters or blister packers",
-      "Able to follow SOPs and keep clean, accurate production records",
-      "Strong on hygiene, safety and quality"
-    ],
-    howToApply: "Email a CV (1-2 pages) and a one-page application letter to hr@auditaxinternational.co.tz with the subject \"Production Operators (6 Posts) at Tanzania Pharmaceutical Industries Ltd, December 2026\" before 21 December 2026. No fee is charged."
-  },
-  {
-    title: "Electrical Technician",
-    org: "Tanzania Pharmaceutical Industries Ltd (TPIL)",
-    location: "Arusha",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-21",
-    link: "",
-    field: "Electrical Maintenance",
-    sector: ["engineering", "health"],
-    summary: "Maintain, repair and install the electrical systems that keep a medicine factory and its utilities running safely.",
-    requirements: [
-      "Diploma or Advanced Diploma in electrical engineering, installation or industrial maintenance",
-      "Full technical certificates",
-      "Knows motors, control panels, PLCs and VFDs",
-      "Good at finding and fixing electrical faults",
-      "Follows safety rules such as lockout/tagout"
-    ],
-    howToApply: "Email a CV, a short application letter and copies of your certificates to hr@auditaxinternational.co.tz with the subject \"Electrical Technician at Tanzania Pharmaceutical Industries Ltd, December 2026\" before 21 December 2026. No fee is charged."
   },
   {
     title: "Fleet Manager",
@@ -4165,26 +4163,6 @@ window.KAZI_JOBS = [
     howToApply: "Email your application to recruitment@twcc-tz.org before 23 December 2026. More information at www.twcc-tz.org or 0757 823 982."
   },
   {
-    title: "Accounts Officer (Graduate Opportunity)",
-    org: "Toyota Tanzania Ltd",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-15",
-    deadline: "2026-12-21",
-    link: "https://forms.cloud.microsoft/r/S20kNTy3V3",
-    field: "Accounting & Finance",
-    sector: ["sales", "banking"],
-    summary: "Entry-level accounts job for fresh graduates: data entry, posting payments and expenses, bank reconciliations and helping with month-end closing.",
-    requirements: [
-      "Fresh graduate in Actuarial Science, Accounts with IT, or B.Com in Accounting or Finance only",
-      "GPA of 4 or above",
-      "Good Excel skills, including VLOOKUP/XLOOKUP and pivot tables",
-      "Good communication, attention to detail and eager to learn",
-      "CPA (T) studies are an advantage but not required"
-    ],
-    howToApply: "Fill the online form at https://forms.cloud.microsoft/r/S20kNTy3V3 before 21 December 2026, 5:00 PM."
-  },
-  {
     title: "Office Secretary",
     org: "HK Business and Technology Consultants",
     location: "Dar es Salaam",
@@ -4372,27 +4350,6 @@ window.KAZI_JOBS = [
       "Outstanding academic record and genuine financial need"
     ],
     howToApply: "Get the application packet from www.hopac.sc.tz and apply before 26 February 2027."
-  },
-  {
-    title: "Director for Taxpayer Education and Communication",
-    org: "Tanzania Revenue Authority (TRA)",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-14",
-    deadline: "2026-12-21",
-    link: "",
-    field: "Communication & Public Relations",
-    sector: ["banking", "media"],
-    gov: true,
-    summary: "Head TRA's Taxpayer Education and Communication Department, acting as spokesperson and leading taxpayer education, customer care, media relations and the authority's public image.",
-    requirements: [
-      "Master's degree in Taxation, Finance, Accountancy, Economics, Business Administration, Journalism, Public Relations, Mass Communication or a related field",
-      "At least 12 years of relevant experience, 5 of them at managerial level",
-      "Registered with the relevant professional board where applicable",
-      "Excellent written and spoken English and Swahili",
-      "Age limit of 45 years for applicants who are not public servants"
-    ],
-    howToApply: "Send a hard copy application letter by EMS with an updated CV, certified copies of academic and professional certificates and contacts of three referees. Address it to the Commissioner General, Tanzania Revenue Authority, P.O. Box 11491, 28 Edward Sokoine Drive, 11105 Mchafukoge Ilala CBD, Dar es Salaam, before 21 December 2026. Only shortlisted candidates will be contacted."
   },
   {
     title: "Security Operations Officer",
@@ -4714,18 +4671,5 @@ window.KAZI_JOBS = [
       "Fluent in Kiswahili and English"
     ],
     howToApply: "Deliver a signed application letter, CV, certified copies of certificates and birth certificate to UDART Depot Offices, Ubungo, Dar es Salaam. Address it to The Director General, UDA Rapid Transit Plc, P.O. Box 872, Dar es Salaam, before 22 December 2026."
-  },
-  {
-    title: "Digital Content Officer",
-    org: "DCB Commercial Bank",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-21",
-    link: "https://www.dcb.co.tz/careers",
-    field: "Marketing & Communications",
-    sector: ["banking", "media"],
-    summary: "Create and manage the bank's digital content across social media and online channels.",
-    howToApply: "Email a detailed CV, copies of academic certificates and three referees with contacts to recruitment@dcb.co.tz. Write reference DCB/M/DCO-12/2026 in the email subject."
   }
 ];
