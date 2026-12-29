@@ -48,6 +48,66 @@
 
 window.KAZI_JOBS = [
   {
+    title: "International Consultant - Displacement Management",
+    org: "IOM Tanzania",
+    location: "Kigoma",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-10",
+    link: "https://fa-evlj-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/24769",
+    field: "Humanitarian & Disaster Management",
+    sector: ["ngo", "admin"],
+    summary: "A 9-month consultancy helping national and Kigoma authorities improve how they plan for, manage and respond to climate-related displacement and evacuations.",
+    requirements: [
+      "Master's in disaster risk, humanitarian, development or a related field with 5+ years' experience (or a Bachelor's with 7+ years)",
+      "Hands-on field experience in camp or displacement management and evacuation planning",
+      "Experience running capacity assessments, trainings and simulations",
+      "Fluent English; working Swahili is a plus",
+      "Own non-work medical insurance before starting"
+    ],
+    howToApply: "Apply online through the IOM e-Recruitment portal (link above) before 10 January 2027 with a 1-2 page CV, a short cover letter and copies of your certificates. Late applications are not accepted. IOM never charges any fee."
+  },
+  {
+    title: "Executive Chef",
+    org: "AKO Catering & Facilities Management (Ako Group Limited)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2027-01-15",
+    link: "",
+    field: "Catering & Hospitality",
+    sector: "hospitality",
+    summary: "Run the kitchens at assigned sites: plan menus, lead the cooking team, control food costs and stock, and keep hygiene standards high.",
+    requirements: [
+      "Diploma or degree in Culinary Arts, Catering, Hotel Management or a related field",
+      "At least 5 years in professional kitchens, 3 of them as a senior or supervising chef",
+      "Good command of local and international dishes and menu planning",
+      "Skilled in food costing, stock control and food safety",
+      "Large-scale or mining camp catering experience is a plus"
+    ],
+    howToApply: "Email a short CV, cover letter and copies of certificates to recruitment@akogroup.co.tz before 15 January 2027. Use the subject: Executive Chef at AKO Catering & Facilities Management December 2026. Only shortlisted candidates will be contacted."
+  },
+  {
+    title: "Admin Officer (2 Posts)",
+    org: "Zijin Mining",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Administration",
+    sector: ["mining", "admin"],
+    summary: "Keep office files and schedules in order, handle secretarial work, deal with government offices and process work permits and business visas.",
+    requirements: [
+      "Open to female Tanzanian citizens aged 33 or below",
+      "Bachelor's degree in Law or Public Administration from UDSM or UDOM",
+      "2-3 years of administrative work experience",
+      "Experience dealing with government institutions",
+      "Good communication skills and able to work with little supervision"
+    ],
+    howToApply: "Send your updated CV by email to josephat_joakim@zijinmining.com or by WhatsApp to 0628 841 921 before 31 December 2026. Salary: TSh 600,000 per month (gross). Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Upper Primary Mathematics & Science Teacher",
     org: "Archer Pre & Primary School",
     location: "Dar es Salaam",
