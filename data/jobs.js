@@ -48,6 +48,44 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Nursing Officer (5 posts)",
+    org: "Kitonka Medical Hospital",
+    location: "Gongo la Mboto, Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Nursing",
+    sector: "health",
+    summary: "Plan and give daily nursing care to patients, handle medicines and emergencies, and guide other nurses on the ward at a hospital in Ukonga, Ilala.",
+    requirements: [
+      "Bachelor's degree in Nursing",
+      "Registered with TNMC and holding a valid practising licence",
+      "At least 2 years of work experience",
+      "Good communication and teamwork"
+    ],
+    howToApply: "Address an application letter (naming the post) to The Human Resources Manager, Kitonka Medical Hospital, P.O. Box 46438, Dar es Salaam. Email it with your CV, copies of academic and professional certificates and your TNMC registration and licence to Kitonkamedicalhospital@gmail.com before 31 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Anesthesiology Doctor",
+    org: "Kitonka Medical Hospital",
+    location: "Gongo la Mboto, Dar es Salaam",
+    type: "job",
+    posted: "2026-12-29",
+    deadline: "2026-12-31",
+    link: "",
+    field: "Anaesthesia & Critical Care",
+    sector: "health",
+    summary: "Assess patients before surgery, give safe anaesthesia and sedation, watch them through recovery and help in the ICU when needed.",
+    requirements: [
+      "Doctor of Medicine (MD) or equivalent; a postgraduate qualification in anaesthesia is a plus",
+      "Registered with the Medical Council of Tanganyika (MCT) with a valid licence",
+      "Clinical experience in anaesthesia, critical care and surgery support",
+      "BLS or ACLS certificate is an advantage"
+    ],
+    howToApply: "Address an application letter (naming the post) to The Human Resources Manager, Kitonka Medical Hospital, P.O. Box 46438, Dar es Salaam. Email it with your CV, copies of academic and professional certificates and your MCT registration and licence to Kitonkamedicalhospital@gmail.com before 31 December 2026. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Credit Analyst",
     org: "United Bank for Africa (UBA) Tanzania",
     location: "Dar es Salaam",
