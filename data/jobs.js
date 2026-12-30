@@ -48,6 +48,45 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Auto Electrician",
+    org: "Barrick Gold Corporation",
+    location: "Tarime, Mara",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-12",
+    link: "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/243706",
+    field: "Electrical Maintenance",
+    sector: ["mining", "engineering"],
+    summary: "Find and fix electrical, electronic and air-conditioning faults on mining machines and mobile equipment at the Tarime mine, and keep them running through planned maintenance.",
+    requirements: [
+      "Trade training such as FTC, VETA or an IMTT Trade Test (a diploma or degree in electrical or mechatronics is a bonus)",
+      "At least 3 years of auto-electrical work on mine equipment",
+      "Experience repairing vehicle air-conditioning systems",
+      "Valid driving licence",
+      "Good fault-finding skills and strong safety habits"
+    ],
+    howToApply: "Apply online on the Barrick careers portal (job 243706, use the link) with an updated CV and a short cover letter by 12 January 2027. Barrick does not charge any fee to apply."
+  },
+  {
+    title: "Digital Sales Intern",
+    org: "World Vision Tanzania / VisionFund Tanzania",
+    location: "Arusha",
+    type: "internship",
+    posted: "2026-12-30",
+    deadline: "2027-01-06",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Arusha-VF-Office-Tanzania/Digital-Sales-Intern_JR54927",
+    field: "Sales",
+    sector: ["sales", "banking"],
+    summary: "Bring new savings groups and customers to VisionFund in Arusha and help them sign up for its mobile banking and group savings and loan services.",
+    requirements: [
+      "Open to local applicants only",
+      "Comfortable working in the community and meeting customers",
+      "Able to explain savings and loan products simply",
+      "Pay is linked to results: check the stipend and commission terms on the Workday posting"
+    ],
+    howToApply: "Apply online through the World Vision Workday portal (job JR54927, use the link) with a 1-2 page CV, a short cover letter and copies of your certificates by 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Field Officer (20 Positions)",
     org: "World Vision Tanzania / VisionFund Tanzania",
     location: "Kasulu & Handeni",
