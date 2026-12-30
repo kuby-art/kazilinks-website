@@ -48,6 +48,44 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Barista",
+    org: "Maisha Supermarket (Maisha Coffee Shop)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Hospitality",
+    sector: ["hospitality", "sales"],
+    summary: "Prepare and serve a range of coffee drinks at the Maisha Coffee Shop and give customers friendly, quick service.",
+    requirements: [
+      "Past work as a barista or in coffee service",
+      "Know how to make different kinds of coffee",
+      "Good communication and customer care",
+      "Honest, disciplined and willing to learn"
+    ],
+    howToApply: "Email your CV to hr@maishasupermarket.co.tz before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Cashier",
+    org: "Maisha Supermarket",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Sales & Customer Service",
+    sector: "sales",
+    summary: "Handle customer payments at the supermarket till using a POS system and keep cash records accurate.",
+    requirements: [
+      "Past work as a cashier or in customer service",
+      "Able to use a POS (point of sale) system",
+      "Honest, disciplined and responsible",
+      "Good communication and teamwork"
+    ],
+    howToApply: "Email your CV to hr@maishasupermarket.co.tz before 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Graduate Trainee",
     org: "KCB Bank Tanzania",
     location: "Tanzania",
