@@ -48,6 +48,46 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Finance Manager",
+    org: "Habari Node Limited",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-15",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["ict", "banking"],
+    summary: "Run the finance team of an Arusha-based internet provider, covering budgets, cash flow forecasts, audits, tax compliance and management reports.",
+    requirements: [
+      "Bachelor's degree in finance, accounting or business, plus CPA or an equivalent",
+      "At least 6 years in finance, 3 of them in a senior or controlling role",
+      "Strong IFRS knowledge and month-end and year-end closing experience",
+      "Good with ERP systems (such as SAP, Oracle or QuickBooks) and advanced Excel",
+      "Able to lead a team and lead audits"
+    ],
+    howToApply: "Email your application letter, CV and certificates as one PDF named with your full name to applications@habari.co.tz by 15 January 2027. Address it to the People and Culture Business Partner, Habari Node Limited, P.O. Box 1215, Arusha. Applications delivered by hand are not accepted."
+  },
+  {
+    title: "Export Declaration Officer",
+    org: "Alistair Group",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-12",
+    link: "https://ajc.applytojob.com/apply/qCBnSj0VEp/Export-Declaration-Officer",
+    field: "Clearing & Forwarding",
+    sector: "logistics",
+    summary: "Prepare, check and lodge customs declarations for imports, exports and transit cargo, and follow each shipment until TRA releases it.",
+    requirements: [
+      "Diploma in clearing and forwarding, customs, logistics or a related subject",
+      "At least 2 years of hands-on customs declaration work",
+      "Experience with TANCIS and TRA rules",
+      "Good Excel and Microsoft Office skills",
+      "Careful with detail and good at managing time"
+    ],
+    howToApply: "Apply online on the Alistair Group portal (use the link) with an updated CV and a cover letter that mentions Job ID 157037 and your TANCIS experience, by 12 January 2027."
+  },
+  {
     title: "Auto Electrician",
     org: "Barrick Gold Corporation",
     location: "Tarime, Mara",
