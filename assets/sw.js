@@ -480,6 +480,7 @@ window.KAZI_SW = (function () {
   var R = [
     [/^(\d+) openings?$/, function (m) { return 'Nafasi ' + m[1]; }],
     [/^(\d+) openings? in (.+)$/, function (m) { return 'Nafasi ' + m[1] + ': ' + m[2].split(', ').map(tr).join(', '); }],
+    [/^Tanzania, region not stated \((\d+)\)$/, function (m) { return 'Tanzania, mkoa haujatajwa (' + m[1] + ')'; }],
     [/^(\d+) new openings?$/, function (m) { return 'Nafasi ' + m[1] + ' mpya'; }],
     [/^(\d+) openings, first one closes (.+)$/, function (m) { var d = m[2], k = /^in (\d+) days$/.exec(d);
       return 'Nafasi ' + m[1] + ', ya kwanza inafungwa ' + (k ? 'baada ya siku ' + k[1] : d === 'today' ? 'leo' : d === 'tomorrow' ? 'kesho' : month(d)); }],

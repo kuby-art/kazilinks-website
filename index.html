@@ -491,7 +491,28 @@
     savedBtn.querySelector('.n').textContent = saved.size;
   }
 
-  [...new Set(all.map(j => j.location))].sort().forEach(l => whereIn.add(new Option(l, l)));
+  /* ── Regions: "Dodoma / Dar es Salaam" counts under both, "Ifakara, Morogoro" under Morogoro ── */
+  const REGIONS = {
+    'Arusha': 'Karatu|Monduli|Arumeru|Longido|Ngorongoro|Loliondo', 'Dar es Salaam': 'Kigamboni|Kinondoni|Ilala|Temeke|Ubungo|Mbagala|Mikocheni|Kijitonyama|Tabata',
+    'Dodoma': 'Kondoa|Mpwapwa|Kongwa|Bahi|Chamwino', 'Geita': 'Chato|Bukombe|Katoro', 'Iringa': 'Mufindi|Mafinga|Kilolo', 'Kagera': 'Bukoba|Muleba|Karagwe|Ngara|Biharamulo|Missenyi|Kyerwa',
+    'Katavi': 'Mpanda', 'Kigoma': 'Kasulu|Kibondo|Kakonko|Uvinza|Buhigwe', 'Kilimanjaro': 'Moshi|Hai|Rombo|Mwanga|Siha', 'Lindi': 'Kilwa|Nachingwea|Ruangwa|Liwale',
+    'Manyara': 'Babati|Mbulu|Hanang|Kiteto|Simanjiro', 'Mara': 'Musoma|Tarime|Bunda|Serengeti|Rorya|Butiama', 'Mbeya': 'Kyela|Rungwe|Chunya|Mbarali|Tukuyu', 'Morogoro': 'Ifakara|Kilosa|Kilombero|Mvomero|Ulanga|Malinyi|Gairo',
+    'Mtwara': 'Masasi|Newala|Tandahimba|Nanyumbu', 'Mwanza': 'Ilemela|Nyamagana|Magu|Misungwi|Sengerema|Kwimba|Ukerewe|Malya', 'Njombe': 'Makambako|Ludewa|Makete', 'Pwani': 'Coast|Kibaha|Bagamoyo|Mkuranga|Mlandizi|Rufiji|Ikwiriri|Kisarawe|Mafia|Chalinze|Kibiti',
+    'Rukwa': 'Sumbawanga|Nkasi|Kalambo', 'Ruvuma': 'Songea|Mbinga|Tunduru|Namtumbo|Nyasa', 'Shinyanga': 'Kahama|Kishapu|Bulyanhulu', 'Simiyu': 'Bariadi|Maswa|Meatu|Itilima|Busega', 'Singida': 'Manyoni|Iramba|Ikungi|Mkalama',
+    'Songwe': 'Tunduma|Mbozi|Vwawa|Momba|Ileje', 'Tabora': 'Nzega|Igunga|Urambo|Sikonge|Kaliua|Uyui', 'Tanga': 'Handeni|Korogwe|Lushoto|Muheza|Pangani|Kilindi|Mkinga', 'Zanzibar': 'Unguja|Pemba'
+  };
+  const REGION_RE = Object.keys(REGIONS).map(r => [r, new RegExp('\\b(' + r + '|' + REGIONS[r] + ')\\b', 'i')]);
+  const whereCount = {};
+  all.forEach(j => {
+    const loc = String(j.location);
+    const hit = j.type === 'abroad' ? [] : REGION_RE.filter(([, re]) => re.test(loc)).map(([r]) => r);
+    j.places = hit.length ? hit : [loc];
+    j.places.forEach(p => { whereCount[p] = (whereCount[p] || 0) + 1; });
+  });
+  // regions A to Z, then jobs that only say "Tanzania", then other countries
+  const rank = p => REGIONS[p] ? 0 : p === 'Tanzania' ? 1 : 2;
+  Object.keys(whereCount).sort((a, b) => rank(a) - rank(b) || a.localeCompare(b)).forEach(p =>
+    whereIn.add(new Option(`${p === 'Tanzania' ? 'Tanzania, region not stated' : p} (${whereCount[p]})`, p)));
 
   // employer mark: logo if we have one, otherwise the first letter on a colour picked from the name
   const TINTS = [['#e8f0fb', '#004aad'], ['#e7f7f0', '#047857'], ['#fff3d6', '#8a5a00'], ['#efeafd', '#5b3fc4'], ['#fde8ec', '#b4234a'], ['#e3f3f7', '#0e6f8a']];
@@ -553,7 +574,7 @@
     const items = all.filter(j =>
       inFilter(j, current) &&
       (!sector || j.secs.includes(sector)) &&
-      (!where || j.location === where) &&
+      (!where || j.places.includes(where)) &&
       (!q || norm([j.title, j.org, j.field, j.location, j.summary].concat(j.secs.map(k => SECTORS[k][0])).join(' ')).includes(q)));
     if (sortBy === 'soon') items.sort((a, b) => day(a.deadline) - day(b.deadline) || a.order - b.order);
 
@@ -604,8 +625,7 @@
   });
 
   /* ── Browse by location: places with the most openings ── */
-  const counts = {};
-  all.forEach(j => { counts[j.location] = (counts[j.location] || 0) + 1; });
+  const counts = whereCount;
   const places = Object.keys(counts).sort((a, b) => counts[b] - counts[a] || a.localeCompare(b)).slice(0, 10);
   if (places.length > 1) {
     document.getElementById('region-chips').innerHTML = places.map(p =>
