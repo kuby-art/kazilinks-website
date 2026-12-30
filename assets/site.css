@@ -883,3 +883,24 @@ button, input, select, textarea { font: inherit; letter-spacing: inherit; color:
   .jc-icons .btn-icon { width: 32px; height: 32px; }
   .jc-icons .btn-icon svg { width: 15px; height: 15px; }
 }
+
+/* ── add to home screen ── */
+.menu-app { display: none; }
+@media (max-width: 1080px) { .menu-app { display: list-item; } }
+.foot-app {
+  display: inline-flex; align-items: center; gap: .6rem; margin-top: .75rem; padding: .55rem .9rem;
+  font: 600 .92rem/1.2 var(--font); color: #fff; background: transparent; border: 1px solid rgba(255,255,255,.35); border-radius: 10px; cursor: pointer;
+}
+.foot-app:hover { background: rgba(255,255,255,.1); }
+.foot-app img { width: 24px; height: 24px; }
+.app-card { display: flex; align-items: center; gap: 1rem; margin-top: 1.75rem; padding: 1.1rem 1.25rem; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
+.app-card img { width: 56px; height: 56px; flex-shrink: 0; }
+.app-card div { flex: 1; min-width: 0; }
+.app-card h3 { font-size: 1.1rem; }
+.app-card p { margin-top: .25rem; font-size: .93rem; color: var(--ink-soft); }
+.app-dlg { margin: auto; width: min(92vw, 400px); padding: 1.75rem 1.5rem 1.5rem; border: 0; border-radius: 18px; color: var(--ink); }
+.app-dlg::backdrop { background: rgba(13,27,61,.6); }
+.app-dlg h2 { margin-top: .9rem; font-size: 1.3rem; }
+.app-dlg ol { margin: 1rem 0 1.4rem; padding-left: 1.3rem; }
+.app-dlg li { margin-top: .5rem; }
+@media (max-width: 560px) { .app-card { flex-wrap: wrap; } .app-card .btn { width: 100%; } }

@@ -126,3 +126,69 @@
   };
   document.head.appendChild(s);
 })();
+
+/* ── KaziLinks on the home screen: opens like an app, with our icon ──
+   Android and computers with Chrome or Edge: the browser's own install box.
+   iPhone and other browsers: short steps, because they have no such box. */
+(function () {
+  if (location.protocol === 'file:') return;
+  var standalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('/app-sw.js').catch(function () {});
+  if (standalone) return;
+
+  var ua = navigator.userAgent;
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  var inApp = /FBAN|FBAV|FB_IAB|Instagram|TikTok|musical_ly|BytedanceWebview/i.test(ua);
+  var android = /Android/.test(ua);
+  var ask = null, dlg = null, spots = [];
+  var count = function (p, t) { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: p, title: t, event: true }); };
+  var show = function (on) { spots.forEach(function (s) { s.hidden = !on; }); };
+
+  function steps() {
+    if (inApp) return ios
+      ? ['Tap the menu on this page and choose to open it in Safari.', 'Then tap "Add to home screen" on our page again.']
+      : ['Tap the menu on this page and choose to open it in Chrome.', 'Then tap "Add to home screen" on our page again.'];
+    if (ios) return ['Tap the Share button of your browser.', 'Scroll down and tap "Add to Home Screen".', 'Tap "Add".'];
+    if (android) return ['Tap the menu of your browser (the three dots).', 'Tap "Add to Home screen" or "Install app".', 'Confirm, and the KaziLinks icon appears on your phone.'];
+    return ['Open this page in Chrome or Edge.', 'Click the install icon in the address bar.', 'Click "Install".'];
+  }
+  function help() {
+    if (!dlg) {
+      dlg = document.createElement('dialog');
+      dlg.className = 'app-dlg'; dlg.setAttribute('aria-labelledby', 'app-dlg-t');
+      dlg.innerHTML = '<img src="/assets/icon-192.png" alt="" width="64" height="64"><h2 id="app-dlg-t">Add KaziLinks to your phone</h2><ol>'
+        + steps().map(function (s) { return '<li>' + s + '</li>'; }).join('') + '</ol><button type="button" class="btn btn-primary">Got it</button>';
+      dlg.addEventListener('click', function (e) { if (e.target === dlg || e.target.closest('button')) dlg.close(); });
+      document.body.appendChild(dlg);
+    }
+    dlg.showModal();
+  }
+  function add() {
+    count('app/click', 'Add to home screen');
+    if (!ask) return help();
+    var a = ask; ask = null; // the browser allows each prompt only once
+    a.prompt();
+  }
+
+  // the menu on phones, the footer of every page, and the card under the jobs list
+  var menu = document.getElementById('menu');
+  if (menu) {
+    var li = document.createElement('li'); li.className = 'menu-app';
+    li.innerHTML = '<a href="#" role="button" data-app>Add to home screen</a>';
+    menu.insertBefore(li, menu.lastElementChild); spots.push(li);
+  }
+  var wa = document.querySelector('.foot-wa');
+  if (wa) {
+    wa.insertAdjacentHTML('afterend', '<button type="button" class="foot-app" data-app><img src="/assets/icon-192.png" alt="" width="24" height="24"><span>Add to home screen</span></button>');
+    spots.push(wa.nextElementSibling);
+  }
+  var card = document.getElementById('app-card'); if (card) spots.push(card);
+  show(true);
+
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('[data-app]'); if (!b) return;
+    e.preventDefault(); add();
+  });
+  addEventListener('beforeinstallprompt', function (e) { e.preventDefault(); ask = e; show(true); });
+  addEventListener('appinstalled', function () { ask = null; show(false); count('app/installed', 'KaziLinks installed'); });
+})();
