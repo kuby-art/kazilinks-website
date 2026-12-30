@@ -48,6 +48,25 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Field Officer (20 Positions)",
+    org: "World Vision Tanzania / VisionFund Tanzania",
+    location: "Kasulu & Handeni",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-13",
+    link: "https://worldvision.wd1.myworkdayjobs.com/WorldVisionInternational/job/Head-Office-VF-Office-Tanzania/Field-Officer-20_JR54928",
+    field: "Microfinance",
+    sector: ["banking", "ngo"],
+    summary: "Work with village savings groups in Kasulu and Handeni, teach them money management and help them use VisionFund savings, loan and insurance services.",
+    requirements: [
+      "Open to local Tanzanian applicants only",
+      "Able to train community groups on financial literacy",
+      "Comfortable doing field work and following up on loan repayments",
+      "See the full Workday posting for education and experience details"
+    ],
+    howToApply: "Apply online through the World Vision Workday portal (job JR54928) with your CV and a one-page cover letter before 13 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Barista",
     org: "Maisha Supermarket (Maisha Coffee Shop)",
     location: "Tanzania",
