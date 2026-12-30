@@ -48,6 +48,86 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Industrial Practical Training (IPT) Student",
+    org: "Barrick Gold Corporation (Bulyanhulu Gold Mine)",
+    location: "Bulyanhulu, Shinyanga",
+    type: "internship",
+    posted: "2026-12-30",
+    deadline: "2027-04-30",
+    link: "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/243735",
+    field: "Field Attachment",
+    sector: ["mining", "education"],
+    summary: "An eight-week field attachment at Bulyanhulu Gold Mine in 2027 that gives continuing college and university students real hands-on industry experience.",
+    requirements: [
+      "Currently studying at a university or recognised college",
+      "Not in your first or final year of study, and not yet a graduate",
+      "Introduction letter from your institution with the IPT coordinator's phone number",
+      "Examination results stamped by your institution",
+      "Working phone number and email address"
+    ],
+    howToApply: "Apply online on the official Barrick portal (use the link) by 30 April 2027. Attach only your introduction letter and stamped exam results (no CV needed), name the file \"IPT - YOUR FULL NAME\" and write \"IPT STUDENT\" as the role. Hand-delivered applications are not accepted. Barrick does not charge any fee: never pay anyone for a placement."
+  },
+  {
+    title: "Front Desk Receptionist",
+    org: "Whistling Woods",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-02",
+    link: "",
+    field: "Hospitality",
+    sector: "hospitality",
+    summary: "Welcome and look after guests as the first contact at a serviced apartments and hotel company, giving every visitor a warm and professional stay.",
+    requirements: [
+      "Diploma or certificate in hotel management, tourism or a related field",
+      "Earlier work at a front desk or in customer service",
+      "Good spoken and written English and people skills",
+      "Able to use a computer",
+      "Neat, presentable and customer-minded; Ezee PMS or Oracle Cloud knowledge is a plus"
+    ],
+    howToApply: "Email your CV to hr@whistlingwoods.co.tz by 2 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Housekeeping Attendant",
+    org: "Whistling Woods",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-02",
+    link: "",
+    field: "Hospitality",
+    sector: "hospitality",
+    summary: "Keep guest rooms and apartments clean, tidy and comfortable for a hospitality and serviced apartments company.",
+    requirements: [
+      "Certificate in housekeeping or a related field",
+      "Earlier housekeeping work in a hotel or apartments",
+      "Good communication and customer care",
+      "Careful eye for cleanliness and detail",
+      "Honest, hardworking and able to work with little supervision"
+    ],
+    howToApply: "Email your CV to hr@whistlingwoods.co.tz by 2 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Finance Officer",
+    org: "Whistling Woods",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2026-12-30",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["hospitality", "banking"],
+    summary: "Handle daily bookkeeping, payments, reconciliations and monthly reports for a property and hospitality company.",
+    requirements: [
+      "Bachelor's degree in accounting, finance or a related field",
+      "At least 2 years of work in finance or accounting",
+      "Good grasp of bookkeeping, reconciliations and financial reports",
+      "Strong Excel skills and a careful eye for detail",
+      "CPA (T) and Oracle Cloud or Ezee PMS knowledge is a plus"
+    ],
+    howToApply: "Email your CV to hr@whistlingwoods.co.tz today, 30 December 2026 (last day). Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Finance Officer",
     org: "Fountain Gate Academy",
     location: "Dodoma",
