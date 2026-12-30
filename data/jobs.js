@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Finance Officer",
+    org: "Fountain Gate Academy",
+    location: "Dodoma",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-10",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["education", "banking"],
+    summary: "Keep the school's books in order, help with budgets and tax matters, and prepare accurate financial reports for management.",
+    requirements: [
+      "Bachelor's degree in accounting, finance, banking or a related business field",
+      "3 to 5 years of hands-on finance and accounting work",
+      "Good grasp of financial reporting, budgeting and tax",
+      "Comfortable with Excel and accounting software",
+      "Honest, careful and discreet; sports finance experience is a plus"
+    ],
+    howToApply: "Email your CV, cover letter and copies of your academic certificates to hr@fountaingateacademy.com, quoting Job ID 156952, by 10 January 2027. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Nursing Officer (5 posts)",
     org: "Kitonka Medical Hospital",
     location: "Gongo la Mboto, Dar es Salaam",
