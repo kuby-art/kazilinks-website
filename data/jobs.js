@@ -48,6 +48,124 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Graduate Trainee",
+    org: "KCB Bank Tanzania",
+    location: "Tanzania",
+    type: "internship",
+    posted: "2026-12-30",
+    deadline: "2027-01-13",
+    link: "https://eoin.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/job/7055",
+    field: "Banking & Finance",
+    sector: "banking",
+    summary: "A structured trainee role where fresh graduates learn branch banking by handling cash, transactions, compliance checks and customer questions under supervision.",
+    requirements: [
+      "A bachelor's degree in any field",
+      "O-Level and A-Level certificates with at least a C in Mathematics and English",
+      "A master's degree or professional qualification is a plus"
+    ],
+    howToApply: "Apply online on the KCB Group careers portal (use the link) with an updated CV and a short cover letter before 13 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Call Centre Agent (2 Posts)",
+    org: "Simplepay Capital Financial Services Tanzania Ltd",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-05",
+    link: "",
+    field: "Debt Collection",
+    sector: ["banking", "sales"],
+    summary: "An entry-level phone role following up customers with overdue loans, agreeing repayment plans and keeping clear records of every call.",
+    requirements: [
+      "Diploma or degree in business, finance or a similar field",
+      "Previous debt collection experience is a must",
+      "Fluent in Kiswahili and English",
+      "Good negotiation skills and basic computer skills",
+      "Able to meet daily targets under pressure"
+    ],
+    howToApply: "Email your CV and a one-page cover letter to recruitment.tz@simplepay.capital with the subject \"Job Application – Call Center Agent Position\" by 5 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Team Lead (Tanya YES! Program)",
+    org: "EngenderHealth Tanzania",
+    location: "Tanga",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-05",
+    link: "https://fs-3701.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN779&portal=USA",
+    field: "Public Health",
+    sector: ["health", "ngo"],
+    summary: "Leads a new GIZ-funded youth health and gender program in Tanga, managing the whole team, the budget and the main relationship with the donor.",
+    requirements: [
+      "Degree in medicine, nursing, public health or social science plus a postgraduate degree",
+      "7+ years running large youth health programs",
+      "5+ years in gender work and 5+ years managing staff and big budgets in an international organisation",
+      "Very good English and Kiswahili",
+      "Open to Tanzanian citizens only"
+    ],
+    howToApply: "Apply online on the EngenderHealth careers portal (use the link) with your CV and a short cover letter before 5 January 2027. The job starts around June 2027 if funding is approved. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "SRHR Expert (Tanya YES! Program)",
+    org: "EngenderHealth Tanzania",
+    location: "Tanga",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-05",
+    link: "https://fs-3701.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN780&portal=USA",
+    field: "Public Health",
+    sector: ["health", "ngo"],
+    summary: "Runs reproductive health and life-skills activities in schools and youth clubs in Tanga, trains teachers and links young people to health services.",
+    requirements: [
+      "Master's degree in public health, medicine, nursing, education, social science or gender",
+      "5+ years in adolescent or youth reproductive health programs",
+      "Good knowledge of Tanzania's school health and youth-friendly service guidelines",
+      "Very good English and Kiswahili",
+      "Open to Tanzanian citizens only"
+    ],
+    howToApply: "Apply online on the EngenderHealth careers portal (use the link) with your CV, a short cover letter and certificates before 5 January 2027. The job starts around June 2027 if funding is approved. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Community Engagement and Gender Officer",
+    org: "EngenderHealth Tanzania",
+    location: "Tanga",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-05",
+    link: "https://fs-3701.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN781&portal=USA",
+    field: "Gender & Community Development",
+    sector: ["ngo", "health"],
+    summary: "Helps local civil society groups in Tanga grow their skills and manages a small-grants scheme within a youth health and gender program.",
+    requirements: [
+      "Degree in gender studies, social science, public health or development studies",
+      "5+ years in community engagement or gender equality work",
+      "3+ years with gender-transformative projects and 3+ years in an international organisation",
+      "Very good English and Kiswahili",
+      "Open to Tanzanian citizens only"
+    ],
+    howToApply: "Apply online on the EngenderHealth careers portal (use the link) before 5 January 2027. The job starts around June 2027 if funding is approved. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Youth Engagement Officer",
+    org: "EngenderHealth Tanzania",
+    location: "Tanga",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-05",
+    link: "https://fs-3701.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN782&portal=USA",
+    field: "Youth Development",
+    sector: ["ngo", "health"],
+    summary: "Brings the voice of young people into a Tanga youth health program, helping with school and youth club activities and youth-friendly materials.",
+    requirements: [
+      "Form Six certificate (ACSEE)",
+      "2+ years in youth clubs, community groups, advocacy or volunteering",
+      "Experience making social media content on youth, health or gender topics",
+      "Good English and fluent Kiswahili",
+      "Open to Tanzanian citizens only"
+    ],
+    howToApply: "Apply online on the EngenderHealth careers portal (use the link) with a 1-2 page CV, a short cover letter and certificates before 5 January 2027. The job starts around June 2027 if funding is approved. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Process Plant Commissioning Trainer",
     org: "Perseus Mining (Tanzania) Limited",
     location: "Nyanzaga Mine Site, Mwanza",
