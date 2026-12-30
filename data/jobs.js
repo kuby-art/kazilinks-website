@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Process Plant Commissioning Trainer",
+    org: "Perseus Mining (Tanzania) Limited",
+    location: "Nyanzaga Mine Site, Mwanza",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-03",
+    link: "https://perseusmining.com/process-plant-commissioning-trainer/",
+    field: "Mineral Processing",
+    sector: "mining",
+    summary: "A three-month contract to coach plant operators and help bring the new Nyanzaga gold processing plant safely up to full production.",
+    requirements: [
+      "Around 10 years or more working in gold processing plants, including hands-on operator roles",
+      "Experience commissioning, ramping up and stabilising a processing plant",
+      "Practical knowledge of crushing, grinding, CIL/CIP leaching, elution and tailings",
+      "Working knowledge of DCS/SCADA control systems",
+      "Ready for call-outs, long shifts and pre-employment checks, including a medical"
+    ],
+    howToApply: "Apply online on the official Perseus Mining job page (use the link) before 3 January 2027. Other openings are listed at https://perseusmining.com/current-opportunities/. Never pay anyone to apply or get hired."
+  },
+  {
     title: "Industrial Practical Training (IPT) Student",
     org: "Barrick Gold Corporation (Bulyanhulu Gold Mine)",
     location: "Bulyanhulu, Shinyanga",
