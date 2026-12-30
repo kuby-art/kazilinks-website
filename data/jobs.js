@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Endpoints Engineer / IT Deskside Support",
+    org: "I&M Bank Tanzania",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-30",
+    deadline: "2027-01-15",
+    link: "",
+    field: "ICT",
+    sector: ["banking", "ict"],
+    summary: "Keep the bank's computers, servers and virtual systems running safely, and give staff hands-on IT support.",
+    requirements: [
+      "Bachelor's degree in computer science or a related field",
+      "4 to 6 years running IT infrastructure",
+      "Experience managing endpoints and Windows or Linux servers",
+      "Good knowledge of networks, hardware and system monitoring",
+      "Certifications such as Microsoft Windows Server or Red Hat are a plus"
+    ],
+    howToApply: "Email your CV to Recruitment@imbank.co.tz before 15 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Finance Manager",
     org: "Habari Node Limited",
     location: "Arusha",
