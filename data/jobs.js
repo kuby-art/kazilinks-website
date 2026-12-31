@@ -48,6 +48,19 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Human Resource Officer (2 posts)",
+    org: "Bagamoyo African Institute of Science and Technology (BIST)",
+    location: "Bagamoyo, Pwani",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-31",
+    link: "",
+    field: "Human Resources",
+    sector: ["education", "admin"],
+    summary: "Two openings to help a science and technology institute in Bagamoyo run its staff matters and day-to-day administration.",
+    howToApply: "Email your application, addressed to the Deputy Principal - Planning, Finance and Administration, BIST, P.O. Box 72745, Dar es Salaam, to dp-pfa@bist.ac.tz by 31 January 2027. The advert does not list detailed qualifications; you can ask at the same email. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Endpoints Engineer / IT Deskside Support",
     org: "I&M Bank Tanzania",
     location: "Tanzania",
@@ -3047,26 +3060,6 @@ window.KAZI_JOBS = [
     howToApply: "Email your CV to jobs@megabeverages.net with the subject \"Assistant Procurement Officer\" by 31 December 2026. Office: Plot 408 & 462, Kirika B Street, Mbauda, Arusha (P.O. Box 14134). Recruitment is free."
   },
   {
-    title: "Marketing Executive - Sales Operations",
-    org: "Kioo Glass",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-21",
-    deadline: "2026-12-23",
-    link: "",
-    field: "Sales & Marketing",
-    sector: ["sales", "media"],
-    summary: "Handle customer orders from start to finish: quotes, proforma invoices, SAP entry, delivery papers and payment follow-up.",
-    requirements: [
-      "Bachelor's degree in business, marketing, sales or a related field",
-      "3 to 5 years in sales operations, sales admin, customer service or order handling",
-      "Good Excel and MS Office skills; SAP or another ERP is a plus",
-      "Organised, detail-minded and able to meet deadlines",
-      "Clear communicator who follows up with customers"
-    ],
-    howToApply: "Email your CV and application to careers@kiooglass.co.tz with the subject \"Marketing Executive - Sales Operations\" by 23 December 2026. Only shortlisted candidates will be contacted. Recruitment is free."
-  },
-  {
     title: "National Finance Associate (G6)",
     org: "United Nations Population Fund (UNFPA)",
     location: "Dar es Salaam",
@@ -3357,26 +3350,6 @@ window.KAZI_JOBS = [
     howToApply: "Email your CV and a short cover letter to hr@raddyelectronics.co.tz on or before 28 December 2026. No fee is charged."
   },
   {
-    title: "Serviced Property / Apartment Supervisor",
-    org: "BMG Group",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-19",
-    deadline: "2026-12-23",
-    link: "",
-    field: "Hospitality / Property Management",
-    sector: "hospitality",
-    summary: "Run the daily operations of serviced apartments, supervising front office, housekeeping, food and maintenance teams while keeping guests happy and costs under control.",
-    requirements: [
-      "Tanzanian citizen living in Dar es Salaam",
-      "Degree or diploma in Hospitality Management, Business Administration, Culinary or similar",
-      "1 to 4 years of experience in hotel or hospitality operations",
-      "Knowledge of food costing, stock and inventory control",
-      "Good leadership and team management skills"
-    ],
-    howToApply: "Put your CV, cover letter and certificates in one PDF file and email it to dngalula@bmggroup.co.tz between 19 and 23 December 2026. No fee is charged."
-  },
-  {
     title: "Media Sales",
     org: "Showorld Optoelectronic Tanzania Co., Ltd",
     location: "Dar es Salaam",
@@ -3618,26 +3591,6 @@ window.KAZI_JOBS = [
     howToApply: "Apply online on the World Vision careers site: worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Driver, before 25 December 2026. depends on donor approval. Applying is free: never pay anyone for a job."
   },
   {
-    title: "Process Plant Operator I (2 posts)",
-    org: "Barrick Gold Corporation",
-    location: "Tarime, Mara",
-    type: "job",
-    posted: "2026-12-18",
-    deadline: "2026-12-23",
-    link: "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/243614",
-    field: "Mining / Plant Operations",
-    sector: ["mining", "engineering"],
-    summary: "Run the water treatment plant at North Mara Gold Mine on shift, using the SCADA system, mixing chemicals, taking samples and reporting faults.",
-    requirements: [
-      "Form IV certificate; a diploma, FTC or trade certificate in Mineral Processing is a plus",
-      "At least 2 years running a process plant, including 1 year in water treatment",
-      "Experience handling and mixing chemicals and reagents",
-      "Knows reverse osmosis, filtration and SCADA operations",
-      "Valid Tanzanian driving licence"
-    ],
-    howToApply: "Apply online on the Barrick careers portal (use the link) with an updated CV, a one-page cover letter and copies of your certificates before 23 December 2026."
-  },
-  {
     title: "Senior Accountant",
     org: "SBC Tanzania Limited",
     location: "Arusha",
@@ -3716,26 +3669,6 @@ window.KAZI_JOBS = [
       "Strong skills in Outlook, Word, Excel and PowerPoint"
     ],
     howToApply: "Email daressalaam.jobapplication@eda.admin.ch to ask for the official application form, then fill it in and follow the embassy's instructions before 25 January 2027. Open to Tanzanians; only shortlisted candidates will be contacted."
-  },
-  {
-    title: "Accountant",
-    org: "Amacha Credit",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-17",
-    deadline: "2026-12-23",
-    link: "https://amachacredit.co.tz/job-application-form/",
-    field: "Accounting & Finance",
-    sector: "banking",
-    summary: "Keep the company's books, reports, payroll, taxes and budgets accurate at its head office, on a contract basis.",
-    requirements: [
-      "Bachelor's degree in Accounting, Finance or a similar field",
-      "CPA (T), ACCA or a similar professional qualification is a plus",
-      "At least 3 years of relevant work experience",
-      "Good analytical and computer skills",
-      "Shortlisted candidates will present projects they have worked on"
-    ],
-    howToApply: "Apply online through the company's job application form, attaching an application letter, CV and copies of academic and professional certificates, by 23 December 2026. Only shortlisted candidates will be contacted."
   },
   {
     title: "IT Support Associate 1",
@@ -4306,46 +4239,6 @@ window.KAZI_JOBS = [
     howToApply: "Email your CV, copies of certificates, contact details and references to career@lancet.co.tz before 27 December 2026. Only shortlisted candidates will be contacted."
   },
   {
-    title: "Fleet Manager",
-    org: "Tabono Consult Limited (for a client company)",
-    location: "Kibaha, Pwani",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-23",
-    link: "https://apps.truebitstech.com/abantu/symfony/web/index.php/recruitmentApply/applyVacancy/id/130",
-    field: "Logistics & Transport",
-    sector: "logistics",
-    summary: "12-month contract running a cargo truck fleet on local and cross-border routes, covering maintenance, fuel costs, drivers and permits.",
-    requirements: [
-      "Bachelor's degree or Higher Diploma in logistics, transport, mechanical or automotive engineering",
-      "At least 4 years managing a commercial fleet",
-      "Experience with long-haul heavy trucks in East or Southern Africa is a strong plus",
-      "Knows GPS tracking, workshop management and cost control",
-      "Strong leader of mixed teams"
-    ],
-    howToApply: "Put your CV, a short application letter and copies of your certificates into one PDF and apply online on the recruitment portal (role listed as \"Fleet Manager - Kibaha\") before 23 December 2026. Tabono does not charge any fee."
-  },
-  {
-    title: "Bonded Warehouse Supervisor",
-    org: "Tabono Consult Limited (for a client company)",
-    location: "Kisarawe, Pwani",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-23",
-    link: "https://apps.truebitstech.com/abantu/symfony/web/index.php/recruitmentApply/applyVacancy/id/131",
-    field: "Logistics & Warehousing",
-    sector: "logistics",
-    summary: "12-month contract running a large bonded warehouse at Kisarawe for a logistics company, from cargo coming off the port to customs papers, stock records and the warehouse team.",
-    requirements: [
-      "Diploma or Bachelor's degree in supply chain, logistics, customs and tax or similar",
-      "At least 4 years managing or supervising a bonded warehouse",
-      "Hands-on experience moving cargo from the port into a warehouse",
-      "Good knowledge of TRA customs rules and stock control",
-      "Valid Tanzanian driving licence, able to drive a pickup"
-    ],
-    howToApply: "Put your CV, a short application letter and copies of your certificates into one PDF and apply online on the recruitment portal (role listed as \"Bonded Warehouse Supervisor - Kisarawe\") before 23 December 2026. Tabono does not charge any fee."
-  },
-  {
     title: "Finance Personnel",
     org: "Defreeh Logistics Company Ltd",
     location: "Dar es Salaam, Mwanza",
@@ -4659,39 +4552,6 @@ window.KAZI_JOBS = [
       "Strong evaluation, communication and reporting skills"
     ],
     howToApply: "Email your application letter and CV to recruitment2026@diamondtrust.co.tz before 29 December 2026."
-  },
-  {
-    title: "Youth Engagement Officer (Internship)",
-    org: "Tanzania Women Chamber of Commerce (TWCC)",
-    location: "Dar es Salaam",
-    type: "internship",
-    posted: "2026-12-15",
-    deadline: "2026-12-23",
-    link: "",
-    field: "Youth Programmes",
-    sector: "ngo",
-    summary: "Internship helping a women's business chamber plan and run youth programmes, build partnerships, raise funds, report on results and lead advocacy work.",
-    howToApply: "Email your application to recruitment@twcc-tz.org before 23 December 2026. More information at www.twcc-tz.org or 0757 823 982."
-  },
-  {
-    title: "Office Secretary",
-    org: "HK Business and Technology Consultants",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-15",
-    deadline: "2026-12-23",
-    link: "",
-    field: "Secretarial & Office Administration",
-    sector: "admin",
-    summary: "Secretary for a growing business and technology consultancy at Sinza Vatican, Dar es Salaam.",
-    requirements: [
-      "Good computer and office skills",
-      "Able to use AI tools",
-      "Content creation skills",
-      "Aged 20 to 30 years",
-      "A law, accounting or finance background is an advantage"
-    ],
-    howToApply: "Email your CV and cover letter to hkbusinesstechconsultancy@gmail.com before 23 December 2026. Phone: +255 763 800 939."
   },
   {
     title: "Youth Engagement Specialist: Gender Justice and Feminist Leadership",
@@ -5030,25 +4890,6 @@ window.KAZI_JOBS = [
       "Experience managing large multi-disciplinary site teams"
     ],
     howToApply: "Apply online through Niajiri at https://match.niajiri.africa/ before 13 January 2027."
-  },
-  {
-    title: "Head of Human Resources and Administration",
-    org: "AML Finance Limited",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-09",
-    deadline: "2026-12-23",
-    link: "https://amlfinance.co.tz",
-    field: "Human Resources",
-    sector: ["banking", "admin"],
-    summary: "Senior leadership role on the Executive Management Committee, leading HR, staff productivity, administration and management of AML Tower.",
-    requirements: [
-      "At least 10 years of relevant experience, 5 of them in management",
-      "Relevant bachelor's degree",
-      "Proven record of turning people strategy into business results",
-      "Strong HR expertise and knowledge of Tanzanian employment law"
-    ],
-    howToApply: "Email your CV and a short cover letter with two examples of how your leadership improved business performance to reginald.m@amlfinance.co.tz, subject \"Head of Human Resources and Administration\", before 23 December 2026."
   },
   {
     title: "Business Studies Teacher",
