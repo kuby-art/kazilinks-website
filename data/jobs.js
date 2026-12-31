@@ -48,6 +48,103 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Customer Success Engineer - Level 2 (Yas Fiber)",
+    org: "Yas Tanzania (Axian Group)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-08",
+    link: "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6110?c=axian-group&referralToken=E5xIkhzBo0edROZbd3BhPw",
+    field: "ICT",
+    sector: "ict",
+    summary: "Handle support requests from business fibre customers, fix network faults, watch alarms and pass harder problems to the right team.",
+    requirements: [
+      "Degree in telecoms, electronics, computer science, IT or similar",
+      "3 years in ISP or telecom support or network operations",
+      "At least 1 year fixing Level 2 business faults",
+      "Practical work with GPON/FTTx and MikroTik, Cisco or Huawei kit",
+      "CCNA or MTCNA certificate"
+    ],
+    howToApply: "Apply online on the Axian Group careers portal (Req 6110) before 8 January 2027. Only shortlisted people will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Retention & Onboarding Specialist (Yas Fiber)",
+    org: "Yas Tanzania (Axian Group)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-08",
+    link: "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6109?c=axian-group&referralToken=E5xIkhzBo0edROZbd3BhPw",
+    field: "Customer Success",
+    sector: ["sales", "ict"],
+    summary: "Guide new business fibre customers from signing to steady service, track how happy they are and work to keep them from leaving.",
+    requirements: [
+      "Degree in business, marketing, telecoms, IT or similar",
+      "3 years in business customer success, account management or onboarding",
+      "Careful, consistent use of a CRM",
+      "NPS or customer satisfaction work is a plus"
+    ],
+    howToApply: "Apply online on the Axian Group careers portal (Req 6109) before 8 January 2027. Only shortlisted people will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Sales Area Manager - Fiber (Yas Fiber)",
+    org: "Yas Tanzania (Axian Group)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-08",
+    link: "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6108?c=axian-group&referralToken=E5xIkhzBo0edROZbd3BhPw",
+    field: "Sales",
+    sector: ["sales", "ict"],
+    summary: "Build and lead a regional team selling home and business fibre, hitting install and revenue targets and opening new areas.",
+    requirements: [
+      "Degree in business, commerce, telecoms engineering or similar",
+      "At least 6 years in business or telecom/fibre sales",
+      "Ready to live in or travel widely across the assigned region",
+      "Valid driving licence",
+      "Good knowledge of fibre products and customer processes"
+    ],
+    howToApply: "Apply online on the Axian Group careers portal (Req 6108) before 8 January 2027. Only shortlisted people will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Service Delivery Dispatcher (Yas Fiber)",
+    org: "Yas Tanzania (Axian Group)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-08",
+    link: "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6111?c=axian-group&referralToken=E5xIkhzBo0edROZbd3BhPw",
+    field: "Operations",
+    sector: ["ict", "logistics"],
+    summary: "Hand out fibre work orders to field teams and contractors, book customer visits on time and chase any delays.",
+    requirements: [
+      "Degree in business, commerce, telecoms engineering or similar",
+      "1-2 years in dispatch, scheduling or customer service coordination",
+      "Comfortable with ticketing or work order systems",
+      "Basic understanding of service time targets (SLAs) and fibre services"
+    ],
+    howToApply: "Apply online on the Axian Group careers portal (Req 6111) before 8 January 2027. Only shortlisted people will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Senior Supply Chain Specialist",
+    org: "Stellarix (Axian Group)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-11",
+    link: "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6094?c=axian-group&lq=Tanzania&pl=ChIJEaFpSDFRSxgRMMTBSzEXWog&referralToken=E5xIkhzBo0edROZbd3BhPw",
+    field: "Procurement & Supply Chain",
+    sector: "logistics",
+    summary: "Run the full buying process, from purchase plans and supplier vetting to contracts, imports and warehouse records.",
+    requirements: [
+      "Degree in procurement, supply chain, logistics, business, engineering, finance or similar",
+      "3-5 years in procurement, supply chain, logistics or contract work",
+      "Hands-on tendering, purchase orders, contracts and ERP buying systems",
+      "Strong negotiation, reporting and communication skills"
+    ],
+    howToApply: "Apply online on the Axian Group careers portal (Req 6094) before 11 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "National Consultant - Executive Assistant",
     org: "UN Women",
     location: "Dar es Salaam",
