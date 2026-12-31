@@ -48,6 +48,107 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Policy and Regulation Officer (Grade P2)",
+    org: "Pan African Postal Union (PAPU)",
+    location: "Arusha",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-25",
+    link: "https://www.tcra.go.tz/careers",
+    field: "Policy & Regulation",
+    sector: ["legal", "admin"],
+    gov: true,
+    summary: "Work at the PAPU head office in Arusha on postal policy and regulation across African member states, analysing service quality data and acting as secretariat for postal regulator meetings.",
+    requirements: [
+      "Bachelor's degree in business, economics, public policy, regulation or a similar field",
+      "At least 5 years of experience in postal or economic regulation",
+      "Good analysis, negotiation, report writing and computer skills",
+      "Fluent in English or French",
+      "Tanzanian citizen aged 50 or below with no criminal record"
+    ],
+    howToApply: "TCRA is recruiting for this post on behalf of Tanzania. Get the required forms from the TCRA vacancies notice (use the link), then email your tailored CV, a one-page cover letter and supporting documents to vacancy@tcra.go.tz on or before 25 January 2027 (reference PAPU/GS/AF/H/049). Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Audit Manager ICT",
+    org: "NMB Bank Plc",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-15",
+    link: "https://careers.nmbbank.co.tz/nmb_career/career.aspx",
+    field: "ICT Audit & Cybersecurity",
+    sector: ["banking", "ict"],
+    summary: "Plan and lead ICT, cybersecurity and project audits in NMB's internal audit team, checking IT controls, security testing and supplier risk.",
+    requirements: [
+      "Degree in IT, computer science, cybersecurity or a related field",
+      "At least 4 years in IT, IT audit, cybersecurity audit or IT risk",
+      "Hands-on use of security monitoring and vulnerability scanning tools",
+      "Good knowledge of frameworks such as COBIT, NIST and ISO 27001",
+      "CISA, CISSP, CISM or similar certificates are an advantage"
+    ],
+    howToApply: "Apply online on the NMB Bank careers portal (use the link) with a short, up-to-date CV and a brief cover letter before 15 January 2027. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Data Analyst",
+    org: "NMB Bank Plc",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-15",
+    link: "https://careers.nmbbank.co.tz/nmb_career/career.aspx",
+    field: "Data Analytics",
+    sector: ["banking", "ict"],
+    summary: "Turn the bank's data into clear dashboards and insights that help the strategy team and other departments make business decisions.",
+    requirements: [
+      "Degree in statistics, economics, mathematics, data science, computer science or similar",
+      "At least 2 years in data analysis or a similar role",
+      "Strong SQL, Power BI and Excel skills",
+      "Python or R for analysis and automation",
+      "Able to explain findings clearly to non-technical colleagues"
+    ],
+    howToApply: "Apply online on the NMB Bank careers portal (use the link) with a 1-2 page CV and a short cover letter before 15 January 2027. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Relationship Manager; Mass Affluent",
+    org: "NMB Bank Plc",
+    location: "Katoro, Geita",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-15",
+    link: "https://careers.nmbbank.co.tz/nmb_career/career.aspx",
+    field: "Banking & Finance",
+    sector: ["banking", "sales"],
+    summary: "Grow and look after a portfolio of higher-income clients at NMB in Katoro, selling loans, savings, investment and insurance products while keeping to KYC and AML rules.",
+    requirements: [
+      "Bachelor's degree in a business field",
+      "At least 4 years serving private banking clients",
+      "Experience in credit analysis and appraisal",
+      "Good knowledge of banking products and regulations",
+      "Strong communication, networking and problem-solving skills"
+    ],
+    howToApply: "Apply online on the NMB Bank careers portal (use the link) with an updated CV and a short cover letter before 15 January 2027. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Administrative Support & Communications Officer",
+    org: "Embassy of Belgium in Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-15",
+    link: "",
+    field: "Administration & Communications",
+    sector: ["admin", "media"],
+    summary: "Run the embassy's social media and public communications, organise meetings, events and official visits, and support the Head of Mission's office. One-year full-time contract starting around March 2027.",
+    requirements: [
+      "Short-cycle higher education or a bachelor's degree, with solid experience in communications and events",
+      "Fluent English and Kiswahili; French or Dutch is a big plus",
+      "Good with MS Office, social media and Canva or similar design tools",
+      "Well organised, good writer and able to handle many tasks",
+      "Non-Tanzanians need a Tanzanian work permit"
+    ],
+    howToApply: "Email an up-to-date CV, a short motivation letter in English and one proof of experience or reference to DarEsSalaam@diplobel.fed.be with the subject \"Application Admin Support & Communications Officer + First Name LAST NAME\" before 15 January 2027, 12:00 noon EAT. Late applications are not accepted. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Programme Policy Officer (Food Systems & Market Access)",
     org: "World Food Programme (WFP)",
     location: "Dodoma",
