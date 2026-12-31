@@ -48,6 +48,78 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Matron",
+    org: "Macedonia Nursery and Primary School",
+    location: "Tabata Segerea, Dar es Salaam",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Childcare & Pupil Welfare",
+    sector: ["education", "health"],
+    summary: "Look after the health, care and wellbeing of pupils at a day and boarding nursery and primary school in Tabata Segerea (Bonyokwa), Dar es Salaam.",
+    requirements: [
+      "Diploma or degree in nursing or basic healthcare, early childhood care, childcare and child protection, social work, or education and counselling",
+      "At least 2 years of relevant experience",
+      "Good communication skills"
+    ],
+    howToApply: "Email your CV, cover letter and academic certificates to info@macedoniaschools.ac.tz by 6 January 2027. For questions call 0677 047 699 or 0677 047 701. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Digital Marketing Officer (Internship)",
+    org: "Lycus Technologies Inc.",
+    location: "Tanzania",
+    type: "internship",
+    posted: "2026-12-31",
+    deadline: "2027-01-09",
+    link: "",
+    field: "Digital Marketing",
+    sector: ["ict", "media"],
+    summary: "Internship helping a technology company plan and run its online marketing and social media campaigns.",
+    requirements: [
+      "At least a diploma in marketing or a related field",
+      "Some experience in digital marketing",
+      "Basic computer and technical skills"
+    ],
+    howToApply: "Send your CV and portfolio by email to hr@lycustechnologies.co.tz or on WhatsApp +255 675 898 156 by 9 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Graphics Designer Officer (Internship)",
+    org: "Lycus Technologies Inc.",
+    location: "Tanzania",
+    type: "internship",
+    posted: "2026-12-31",
+    deadline: "2027-01-09",
+    link: "",
+    field: "Graphic Design",
+    sector: ["ict", "media"],
+    summary: "Internship creating visual designs and graphics for a technology company and its clients.",
+    requirements: [
+      "At least a diploma in graphic design or a related field",
+      "Some experience in graphic design, with a portfolio",
+      "Basic computer and technical skills"
+    ],
+    howToApply: "Send your CV and portfolio by email to hr@lycustechnologies.co.tz or on WhatsApp +255 675 898 156 by 9 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Accountant Officer (Internship)",
+    org: "Lycus Technologies Inc.",
+    location: "Tanzania",
+    type: "internship",
+    posted: "2026-12-31",
+    deadline: "2027-01-09",
+    link: "",
+    field: "Accounting & Finance",
+    sector: ["ict", "banking"],
+    summary: "Internship supporting the accounts and day-to-day finance work of a technology company.",
+    requirements: [
+      "At least a diploma in accounting or a related field",
+      "Some experience in accounting work",
+      "Basic computer and technical skills"
+    ],
+    howToApply: "Send your CV and portfolio by email to hr@lycustechnologies.co.tz or on WhatsApp +255 675 898 156 by 9 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Finance Officer (Transactional Accounting - Cash & Banking)",
     org: "Save the Children International Tanzania",
     location: "Dar es Salaam",
