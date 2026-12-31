@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Programme Policy Officer (Food Systems & Market Access)",
+    org: "World Food Programme (WFP)",
+    location: "Dodoma",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-14",
+    link: "https://wd3.myworkdaysite.com/recruiting/wfp/job_openings/job/Dodoma-Tanzania-The-United-Rep/Programme-Policy-Officer--Food-Systems---Market-Access-_JR129698",
+    field: "Agriculture & Food Systems",
+    sector: ["ngo", "agriculture"],
+    summary: "Help WFP Tanzania grow farmer productivity, reduce post-harvest losses and link smallholder farmers to buyers, finance and private-sector partners, on a 12-month service contract in Dodoma.",
+    requirements: [
+      "University degree in agricultural economics, agribusiness, agriculture, rural development, economics or a related field",
+      "At least 6 years of growing experience in food systems, value chains, agribusiness or market systems",
+      "Good knowledge of farming and agricultural markets in Tanzania",
+      "Strong analysis, report writing and partner management skills, plus Microsoft Office",
+      "Fluent in English and Kiswahili"
+    ],
+    howToApply: "Create a profile on the WFP Workday careers portal and apply online (job JR129698) with an up-to-date CV and cover letter before 14 January 2027, 23:59 EAT. CVs sent by email or LinkedIn are not accepted. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Matron",
     org: "Macedonia Nursery and Primary School",
     location: "Tabata Segerea, Dar es Salaam",
