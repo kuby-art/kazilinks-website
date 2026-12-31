@@ -48,6 +48,25 @@
 
 window.KAZI_JOBS = [
   {
+    title: "National Consultant - Executive Assistant",
+    org: "UN Women",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-12",
+    link: "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/38685",
+    field: "Administration",
+    sector: ["ngo", "admin"],
+    summary: "A consultancy supporting the UN Women Country Representative in Dar es Salaam with diary, travel, meetings, correspondence and protocol for senior visitors.",
+    requirements: [
+      "Secondary education; a degree in business or public administration is a plus",
+      "At least 6 years of admin, secretarial or programme work",
+      "Strong skills in Microsoft Office and online office systems",
+      "Fluent English and Swahili, spoken and written"
+    ],
+    howToApply: "Apply online on the UN Women careers portal (Job 38685) with a 1-2 page CV and a short cover letter before 12 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Human Resource Officer (2 posts)",
     org: "Bagamoyo African Institute of Science and Technology (BIST)",
     location: "Bagamoyo, Pwani",
