@@ -48,6 +48,26 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Finance Officer (Transactional Accounting - Cash & Banking)",
+    org: "Save the Children International Tanzania",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2026-12-31",
+    deadline: "2027-01-06",
+    link: "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18566",
+    field: "Accounting & Finance",
+    sector: ["ngo", "banking"],
+    summary: "Process payments correctly, keep treasury records and internal controls strong, and keep cash and bank reconciliations up to date and ready for audit.",
+    requirements: [
+      "Background in accounting or finance",
+      "Hands-on work with cash, banking and reconciliations",
+      "Good knowledge of internal controls and statutory compliance",
+      "NGO or donor-funded finance work is a plus",
+      "Careful, accurate and organised"
+    ],
+    howToApply: "Apply online on the Save the Children careers portal (Job 18566) with your CV and a short cover letter before 6 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Customer Success Engineer - Level 2 (Yas Fiber)",
     org: "Yas Tanzania (Axian Group)",
     location: "Tanzania",
