@@ -48,6 +48,46 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Chief Coordinator - CPA(T) Review Programme",
+    org: "Golden Eagle Institute of Business and Technology (GEIBT)",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2027-01-01",
+    deadline: "2027-01-31",
+    link: "",
+    field: "Accounting / Education",
+    sector: ["education", "banking"],
+    summary: "Run the institute's CPA(T) review classes: guide students through NBAA registration and exams, manage tutors and timetables, and keep teaching quality high.",
+    requirements: [
+      "Bachelor's degree in Accounting, Finance or a related subject",
+      "CPA(T) or an equivalent qualification recognised by NBAA",
+      "At least 3 years of relevant work experience",
+      "Good understanding of NBAA syllabuses and exam procedures",
+      "Teaching or academic coordination experience is a plus"
+    ],
+    howToApply: "Email your application letter, CV and copies of academic and professional certificates to recruitment@goldeneagle.ac.tz with the subject \"Chief Coordinator - CPA Review\" before 31 January 2027. Phone: +255 756 145 576. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Site Engineer",
+    org: "Nilric General Traders",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2027-01-01",
+    deadline: "2027-01-07",
+    link: "",
+    field: "ICT & Telecommunications Engineering",
+    sector: ["engineering", "ict"],
+    summary: "Work on site as an engineer for a Dar es Salaam company, in a role open to fresh graduates in ICT, electronics or telecoms.",
+    requirements: [
+      "BSc in ICT, Electronics, Telecommunication Engineering or similar",
+      "GPA of 3.0 or higher",
+      "At least a B in Basic Mathematics (CSEE) and a C in ACSEE",
+      "Good computer, communication and problem-solving skills",
+      "Fresh graduates are welcome"
+    ],
+    howToApply: "Combine your application letter, CV, academic certificates and transcripts, CSEE and ACSEE certificates and National ID into one PDF and email it to recruitment@nilric.co.tz by 7 January 2027. Office: Samora Road, Plot No. 163/129, Dar es Salaam. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Regional Technical Officer, TB Services",
     org: "FHI 360",
     location: "Mbeya",
