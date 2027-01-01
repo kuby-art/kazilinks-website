@@ -48,6 +48,46 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Regional Technical Officer, TB Services",
+    org: "FHI 360",
+    location: "Mbeya",
+    type: "job",
+    posted: "2027-01-01",
+    deadline: "2027-01-14",
+    link: "https://fhi.wd1.myworkdayjobs.com/fhi_360_external_career_portal/job/Tanzania-Any/Regional-Technical-Officer--TB-services-Mbeya_Requisition-2026201828",
+    field: "Public Health",
+    sector: ["health", "ngo"],
+    summary: "Give technical support to health facilities, prisons, police clinics and communities in the Mbeya region so more people are screened, diagnosed and treated for TB, under the EpiC project.",
+    requirements: [
+      "Medical degree (MD) or nursing degree; a Master's in Public Health is a plus",
+      "At least 4 years working on TB and TB/HIV programmes, ideally donor-funded",
+      "Good knowledge of national TB guidelines and quality improvement",
+      "Skilled in data review, mentoring and training health workers",
+      "Fluent in English and Kiswahili; ready to travel within the region"
+    ],
+    howToApply: "Apply online on the FHI 360 Workday careers portal (use the link, requisition 2026201828) with your application letter, CV, copies of certificates and three referees before 14 January 2027. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Hospital Administrator",
+    org: "Alexia Hospital",
+    location: "Dar es Salaam",
+    type: "job",
+    posted: "2027-01-01",
+    deadline: "2027-01-10",
+    link: "",
+    field: "Hospital Administration",
+    sector: ["health", "admin"],
+    summary: "Run the daily administration of a Dar es Salaam hospital: staff, budgets, resources and compliance with health rules.",
+    requirements: [
+      "Degree or Master's in Hospital Administration, Healthcare Management, Business Administration or similar",
+      "Work experience in hospital or healthcare administration",
+      "Good understanding of health regulations and how a hospital runs",
+      "Strong leadership, planning and problem-solving skills",
+      "Clear communicator who makes sound decisions"
+    ],
+    howToApply: "Email your CV, application letter and academic certificates to recruitment@alexiamedical.co.tz on or before 10 January 2027. Website: www.alexiamedical.co.tz. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Policy and Regulation Officer (Grade P2)",
     org: "Pan African Postal Union (PAPU)",
     location: "Arusha",
@@ -3734,26 +3774,6 @@ window.KAZI_JOBS = [
     howToApply: "Email your CV and a short cover letter to yang@showorldtz.com before 15 January 2027."
   },
   {
-    title: "Sales Associates (100 posts)",
-    org: "Hope Holding (Amal Home)",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-18",
-    deadline: "2026-12-24",
-    link: "",
-    field: "Sales",
-    sector: "sales",
-    summary: "Entry-level sales roles for recent graduates, starting with company training and exams; the advert is open to women only.",
-    requirements: [
-      "Bachelor's degree in Business Administration, Marketing, Economics or a related field",
-      "Upper second class degree (GPA 3.5 or above)",
-      "Aged 24 to 30 years",
-      "Strong communication and persuasion skills",
-      "Graduates of UDSM, IFM and CBE are especially encouraged"
-    ],
-    howToApply: "Email your CV to hr@hopeholding.co.tz before 24 December 2026. For enquiries call 0657 199 662."
-  },
-  {
     title: "Chief Executive Officer (CEO)",
     org: "Epvate & Fortune International Consulting (for a client in the sports industry)",
     location: "Tanzania",
@@ -3918,26 +3938,6 @@ window.KAZI_JOBS = [
       "Must be a committed Christian"
     ],
     howToApply: "Apply online on the World Vision careers site: worldvision.wd1.myworkdayjobs.com/WorldVisionInternational?q=Driver, before 25 December 2026. depends on donor approval. Applying is free: never pay anyone for a job."
-  },
-  {
-    title: "Senior Accountant",
-    org: "SBC Tanzania Limited",
-    location: "Arusha",
-    type: "job",
-    posted: "2026-12-18",
-    deadline: "2026-12-24",
-    link: "",
-    field: "Accounting & Finance",
-    sector: ["banking", "other"],
-    summary: "Keep the books of the beverage maker's Arusha plant accurate and up to date, close the accounts each month on time and support tax work and audits.",
-    requirements: [
-      "Degree or Master's degree in Accounting, Finance or a related field",
-      "At least 5 years of work in the FMCG industry",
-      "Must hold CPA modules",
-      "Skilled in financial reports, month-end closing and tax compliance",
-      "Able to meet deadlines with little supervision"
-    ],
-    howToApply: "Combine your CV and copies of your certificates into one PDF and email it to sbc-recruitment@sbc.co.tz with the subject \"Senior Accountant\" before 24 December 2026. Only shortlisted candidates will be contacted."
   },
   {
     title: "Driver",
@@ -4258,26 +4258,6 @@ window.KAZI_JOBS = [
     howToApply: "Apply online on the RSM Tanzania recruitment page before 31 December 2026. Only shortlisted candidates will be contacted."
   },
   {
-    title: "Business Finance Controller",
-    org: "Karimjee Group",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-17",
-    deadline: "2026-12-24",
-    link: "",
-    field: "Finance & Accounting",
-    sector: "banking",
-    summary: "Lead the finance side of a Karimjee business: accounts, tax, financial controls and reports, while working closely with the operations teams.",
-    requirements: [
-      "Bachelor's degree in Commerce, Finance or Accounting; CPA, CA or ACCA strongly preferred",
-      "8 to 10 years in finance, including work as a Financial Controller or similar",
-      "Good knowledge of IFRS, local accounting rules and tax law",
-      "Experience with ERP systems and making finance work less manual",
-      "Background in automotive, distribution or manufacturing is an advantage"
-    ],
-    howToApply: "Email your application to recruitment@karimjee.com before 24 December 2026 at 5:00 PM."
-  },
-  {
     title: "Sales Engineer - Mechanical",
     org: "Mizztech Tanzania Limited",
     location: "Mwanza",
@@ -4508,26 +4488,6 @@ window.KAZI_JOBS = [
       "A teaching qualification is an advantage"
     ],
     howToApply: "Email a signed application letter, CV with two referees, copies of certificates, proof of registration, practising licence and a copy of your National ID or passport to info@ttcih.ac.tz with the subject \"Optometry Tutor\" before 25 December 2026 at 5:00 PM. No fee is charged."
-  },
-  {
-    title: "Group Credit Controller",
-    org: "Karimjee Group",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-16",
-    deadline: "2026-12-24",
-    link: "",
-    field: "Finance & Accounting",
-    sector: "banking",
-    summary: "Lead credit control for all Karimjee companies: check customers' credit risk, recover debts and manage money owed to the Group.",
-    requirements: [
-      "Bachelor's degree in Accounting, Finance, Business or similar; CPA (T) or ACCA preferred",
-      "At least 9 years in credit control or receivables, 5 of them as a supervisor or manager",
-      "Strong financial analysis, reporting and advanced Excel; ERP experience",
-      "Able to write credit policies and SOPs",
-      "Good leader and negotiator who can deal with senior managers"
-    ],
-    howToApply: "Email your application to recruitment@karimjee.com before 24 December 2026 at 5:00 PM."
   },
   {
     title: "Billing Officer",
@@ -5163,43 +5123,6 @@ window.KAZI_JOBS = [
       "Able to give logistical and technical support for training"
     ],
     howToApply: "Apply online on the ECSA-HC jobs page: ecsahc.org/opportunities/jobs, then open this vacancy, before 29 January 2027. Applying is free: never pay anyone for a job."
-  },
-  {
-    title: "Compliance Officer",
-    org: "GCA Pay Limited",
-    location: "Tanzania",
-    type: "job",
-    posted: "2026-12-10",
-    deadline: "2026-12-24",
-    link: "https://match.niajiri.africa/",
-    field: "Banking & Finance",
-    sector: ["banking", "legal"],
-    summary: "Handle KYC, sanctions screening, transaction monitoring and document checks for a payments and foreign exchange company.",
-    requirements: [
-      "Bachelor's degree in Law, Finance, Accounting, Banking, Economics, Risk or related field",
-      "At least 5 years in compliance, AML/CFT, financial crime or risk",
-      "2 years in fintech, payments, banking, forex or remittances preferred"
-    ],
-    howToApply: "Apply online through Niajiri at https://match.niajiri.africa/ before 24 December 2026."
-  },
-  {
-    title: "Full Stack Developer",
-    org: "GCA Pay Limited",
-    location: "Dar es Salaam",
-    type: "job",
-    posted: "2026-12-10",
-    deadline: "2026-12-24",
-    link: "https://match.niajiri.africa/",
-    field: "ICT",
-    sector: ["banking", "ict"],
-    summary: "Build and maintain secure web apps and backend services for a digital payments company, from design to deployment.",
-    requirements: [
-      "Qualification in Computer Science, Software Engineering, IT or equivalent experience",
-      "Proven work with React and TypeScript",
-      "Strong in Node.js/NestJS, Java/Spring Boot or PHP/Laravel",
-      "5 years with REST APIs, databases, authentication and automated testing"
-    ],
-    howToApply: "Apply online through Niajiri at https://match.niajiri.africa/ before 24 December 2026."
   },
   {
     title: "Site Operations Manager",
