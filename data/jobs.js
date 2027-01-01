@@ -48,6 +48,94 @@
 
 window.KAZI_JOBS = [
   {
+    title: "Digital & Creative Manager",
+    org: "Main FM (Mainstream Group)",
+    location: "Tanzania",
+    type: "job",
+    posted: "2027-01-01",
+    deadline: "2027-01-12",
+    link: "https://mainstreamgroup.co.tz/career/0V1PAePn5j",
+    field: "Media & Digital Marketing",
+    sector: ["media", "ict"],
+    summary: "Lead the radio station's digital side: social media, graphics, video and online content, with the aim of growing the audience and earning revenue online.",
+    requirements: [
+      "Diploma or degree in graphic design, digital media, multimedia, communication, ICT or a related subject",
+      "Work experience at a radio, TV or digital media house is an advantage",
+      "Practical skills in design, video editing and running social media pages",
+      "Understanding of digital marketing, SEO and online monetisation"
+    ],
+    howToApply: "Apply online on the Mainstream Group careers portal (use the link) and upload your CV as a PDF of no more than 2 MB before 12 January 2027. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Manager",
+    org: "NiLHA Microfinance Limited",
+    location: "Tanzania",
+    type: "job",
+    posted: "2027-01-01",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Banking & Finance",
+    sector: "banking",
+    summary: "Run the day-to-day work of a growing microfinance company that lends to women, youth and small businesses.",
+    requirements: [
+      "Diploma in business administration, marketing, banking and finance or accounting",
+      "2 to 3 years of experience managing a microfinance institution"
+    ],
+    howToApply: "Email your application letter, updated CV and copies of academic certificates to director@nilhamicrofinance.co.tz (copy nasramrutu@gmail.com) before 6 January 2027. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Loan Officer",
+    org: "NiLHA Microfinance Limited",
+    location: "Tanzania",
+    type: "job",
+    posted: "2027-01-01",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Banking & Finance",
+    sector: "banking",
+    summary: "Give out and follow up small loans for a microfinance company serving women, youth and micro businesses.",
+    requirements: [
+      "Diploma or certificate in business administration, microfinance, accounting, banking or a related subject",
+      "At least 1 year of relevant experience"
+    ],
+    howToApply: "Email your application letter, updated CV and copies of academic certificates to director@nilhamicrofinance.co.tz (copy nasramrutu@gmail.com) before 6 January 2027. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Accountant",
+    org: "NiLHA Microfinance Limited",
+    location: "Tanzania",
+    type: "job",
+    posted: "2027-01-01",
+    deadline: "2027-01-06",
+    link: "",
+    field: "Accounting",
+    sector: "banking",
+    summary: "Keep the books and financial records of a growing microfinance company.",
+    requirements: [
+      "Diploma in accounting from a recognised institution",
+      "At least 1 year of relevant experience"
+    ],
+    howToApply: "Email your application letter, updated CV and copies of academic certificates to director@nilhamicrofinance.co.tz (copy nasramrutu@gmail.com) before 6 January 2027. Only shortlisted candidates will be contacted. Applying is free: never pay anyone for a job."
+  },
+  {
+    title: "Daycare Teacher",
+    org: "KwaBibi Kids' Care Grounds",
+    location: "Mbeya",
+    type: "job",
+    posted: "2027-01-01",
+    deadline: "2027-01-10",
+    link: "",
+    field: "Early Childhood Education",
+    sector: "education",
+    summary: "Care for and teach children aged 2 to 5 at a daycare in Mbeya city, running daily play and learning activities and keeping parents updated.",
+    requirements: [
+      "Certificate or diploma in early childhood education, or similar skills",
+      "At least 1 year of experience working with young children",
+      "Patience, love for children and good communication skills"
+    ],
+    howToApply: "Send your CV or call 0713 619 531, 0629 494 350 or 0734 043 042 before 10 January 2027. The daycare is at Shewa Relini Ivumwe, Mbeya city. Applying is free: never pay anyone for a job."
+  },
+  {
     title: "Chief Coordinator - CPA(T) Review Programme",
     org: "Golden Eagle Institute of Business and Technology (GEIBT)",
     location: "Dar es Salaam",
